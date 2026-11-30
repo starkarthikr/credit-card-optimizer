@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-11-29 20:03:23 IST
+**Last Updated:** 2026-11-30 06:50:45 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -22,40 +22,68 @@
 
 ---
 
-#### 2. [Wife sought Rs 1.80 lakh monthly maintenance, husband claims she earns Rs 1.30 lakh per month; Calcutta HC finds 'personal vengeance', penalises wife](https://economictimes.indiatimes.com/wealth/legal/will/wife-sought-rs-1-80-lakh-monthly-maintenance-husband-claims-she-earns-rs-1-30-lakh-per-month-calcutta-hc-finds-personal-vengeance-penalises-wife/articleshow/136237484.cms)
+#### 2. [RBL Bank Credit Cards to Offer Rewards on Utility and Rental Payments from December 1, 2026](https://cardinsider.com/blog/rbl-bank-credit-cards-utility-rental-payment-rewards/)
 
-**📡 Source:** Economic Times  
-**📅 Published:** Sat, 28 Nov 2026 11:22:38 +0530  
+**📡 Source:** Cardinsider  
+**📅 Published:** Sat, 28 Nov 2026 09:00:29 +0000  
 
-**📝 Summary:** Mr Ghosh was ordered to pay Rs 45,000 per month in maintenance to his wife Mrs Ghosh.
-
----
-
-#### 3. [Gold rate today: Check 24K, 22K, 20K, 18K gold prices in Chennai, Delhi, Mumbai, Hyderabad &amp; other cities](https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-check-24k-22k-20k-18k-gold-prices-in-chennai-delhi-mumbai-hyderabad-other-cities/slideshow/136217252.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Fri, 27 Nov 2026 15:14:02 +0530  
-**🏦 Bank:** CITI  
-
-**📝 Summary:** As of November 27, 2026, Tanishq's price of 22k gold jewellery is Rs 11,650 per gram across Chennai showrooms.
+**📝 Summary:** RBL Bank has announced changes to the benefits applicable to utility and rental transactions made using its credit cards.
 
 ---
 
-#### 4. [EPFO SWP: How to get monthly income from ₹50 lakh EPF corpus for life?](https://economictimes.indiatimes.com/wealth/invest/epfo-swp-how-to-get-monthly-income-from-50-lakh-epf-corpus-for-life/slideshow/136213883.cms)
+#### 3. [8th Pay Commission salary calculator: Will 67% pension raise monthly payout by Rs 65,000 for Level 10 retirees?](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-salary-calculator-will-67-pension-raise-monthly-payout-by-rs-65000-for-level-10-retirees/slideshow/136283407.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Fri, 27 Nov 2026 13:14:31 +0530  
+**📅 Published:** Mon, 30 Nov 2026 11:08:36 +0530  
 
-**📝 Summary:** The Employees' Provident Fund Organisation (EPFO) has approved a proposal to introduce a Systematic Withdrawal Plan (SWP) for retiring members.
+**📝 Summary:** The Bharatiya Pratiraksha Mazdoor Sangh (BPMS) has urged the 8th Pay Commission to bring back the Old Pension Scheme (OPS) for all central government employees.
 
 ---
 
-#### 5. [Do employees really value work and company loyalty? 3 workplace paradoxes reveal surprising truths](https://economictimes.indiatimes.com/wealth/earn/do-employees-really-value-work-and-company-loyalty-3-workplace-paradoxes-reveal-surprising-truths/slideshow/136212961.cms)
+#### 4. [Buying, gifting or inheriting property? 6 registration deeds you must know](https://economictimes.indiatimes.com/wealth/real-estate/buying-gifting-or-inheriting-property-6-registration-deeds-you-must-know/slideshow/136281095.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Fri, 27 Nov 2026 12:34:14 +0530  
+**📅 Published:** Mon, 30 Nov 2026 09:33:21 +0530  
 
-**📝 Summary:** Rising living costs are putting pressure on Indian employees, but that has not dampened their enthusiasm for technology.
+**📝 Summary:** Buying a house, gifting property to your child or dividing family assets involves different legal documents.
+
+---
+
+#### 5. [Sales up, margins down: What H1 results reveal about cement, chemicals, paints and FMCG stocks](https://economictimes.indiatimes.com/wealth/invest/sales-up-margins-down-what-h1-results-reveal-about-cement-chemicals-paints-and-fmcg-stocks/slideshow/136280739.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Mon, 30 Nov 2026 09:12:30 +0530  
+
+**📝 Summary:** India’s Q2 FY27 earnings season shows strong demand almost everywhere, but rising costs cut into profits in many sectors.
+
+---
+
+
+### 🎁 New Offer
+
+#### 1. [Axis Bank Grab Deals Offers – December 2026](https://cardinsider.com/blog/axis-bank-grab-deals/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Sat, 28 Nov 2026 10:30:25 +0000  
+**🏦 Bank:** HDFC  
+**💳 Card:** debit and credit card  
+**💰 Reward:** 5% cashback  
+
+**📝 Summary:** Axis Bank has an online shopping portal for its customers.
+
+---
+
+#### 2. [PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time](https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 26 Nov 2026 10:00:41 +0000  
+**🏦 Bank:** HDFC  
+**💳 Card:** and Ultimo Credit Card  
+**💵 Fee:** ₹499  
+
+**📝 Summary:** PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available w...
+
+**✨ Benefits:** Lounge Access, Complimentary
 
 ---
 
@@ -138,6 +166,47 @@
 **🏦 Bank:** AU  
 
 **📝 Summary:** Most hotel loyalty offers give you a small benefit, including most Marriott offers these days.
+
+---
+
+#### 2. [JCB Cardholders Get 50% Off UAE Tourist Visa and 30% Off Burj Khalifa Tickets & More](https://cardinsider.com/blog/jcb-cardholders-uae-visa-burj-khalifa-discounts/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Sat, 28 Nov 2026 10:00:21 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** JCB Card  
+
+**📝 Summary:** JCB cardholders can now enjoy exclusive discounts on popular attractions and travel essentials in the UAE.
+
+---
+
+#### 3. [BOBCARD Etihad Guest Credit Cardholders Can Earn Up to 1,500 Bonus Miles on Etihad Airways Spends and 1,000 Miles on EMI Transactions](https://cardinsider.com/blog/bobcard-etihad-credit-card-bonus-miles-offer/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 26 Nov 2026 11:15:29 +0000  
+**💳 Card:** Etihad Guest Credit Card  
+
+**📝 Summary:** BOBCARD has announced two limited-period promotional offers for selected BOBCARD Etihad Guest and BOBCARD Etihad Guest Premium Credit Cardholders.
+
+---
+
+#### 4. [Get 30% Off at Participating Fairmont Hotels with Black Friday Sale](https://cardinsider.com/blog/fairmont-hotels-black-friday-sale/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 26 Nov 2026 10:20:03 +0000  
+**🏦 Bank:** AU  
+
+**📝 Summary:** Fairmont Hotels &#38; Resorts has announced its Black Friday sale, offering guests up to 30% off stays at participating hotels and resorts worldwide.
+
+---
+
+#### 5. [Get Discounts on Paytm Metro Bookings and Bill Payments with Visa Credit Cards](https://cardinsider.com/blog/paytm-metro-bill-payments-visa-card-discounts/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 26 Nov 2026 09:15:39 +0000  
+**💳 Card:** with Visa Credit Card  
+
+**📝 Summary:** Visa cardholders can save on everyday transactions through promotional offers available on Paytm.
 
 ---
 
