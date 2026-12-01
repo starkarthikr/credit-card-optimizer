@@ -200,6 +200,49 @@
   },
   {
     "source": "Cardinsider",
+    "title": "IndusInd Bank Avios Credit Card Changes New ₹4 Lakh Milestone Benefit, Meet & Greet Benefit Discontinued",
+    "link": "https://cardinsider.com/blog/indusind-avios-credit-card-changes-2026/",
+    "published": "Mon, 30 Nov 2026 11:20:48 +0000",
+    "summary": "For the longest time, the IndusInd Bank Avios Credit Card has been a go-to choice for those looking for a dedicated co-branded airline credit card.",
+    "card_info": {
+      "card_name": "Bank Avios Credit Card",
+      "bank": "INDUSIND",
+      "offer_type": null,
+      "cashback_rate": null,
+      "annual_fee": null,
+      "reward_rate": null,
+      "benefits": [
+        "Milestone Benefit",
+        "Complimentary"
+      ],
+      "optimization_tips": [],
+      "redemption_info": null,
+      "category": "Devaluation"
+    }
+  },
+  {
+    "source": "Cardinsider",
+    "title": "Win a Luxury Thailand Holiday Worth THB 1 Million With Your Mastercard Credit Card",
+    "link": "https://cardinsider.com/blog/mastercard-thailand-travel-offer-2026/",
+    "published": "Mon, 30 Nov 2026 06:30:55 +0000",
+    "summary": "Everyone has been going on and on about Visa Power Travel, making Visa credit cards the go-to choice for international travelers.",
+    "card_info": {
+      "card_name": "Your Mastercard Credit Card",
+      "bank": null,
+      "offer_type": null,
+      "cashback_rate": null,
+      "annual_fee": null,
+      "reward_rate": null,
+      "benefits": [
+        "Complimentary"
+      ],
+      "optimization_tips": [],
+      "redemption_info": null,
+      "category": "Travel Benefits"
+    }
+  },
+  {
+    "source": "Cardinsider",
     "title": "Axis Bank Grab Deals Offers – December 2026",
     "link": "https://cardinsider.com/blog/axis-bank-grab-deals/",
     "published": "Sat, 28 Nov 2026 10:30:25 +0000",
@@ -264,7 +307,22 @@
     "title": "RBL Bank Credit Cards to Offer Rewards on Utility and Rental Payments from December 1, 2026",
     "link": "https://cardinsider.com/blog/rbl-bank-credit-cards-utility-rental-payment-rewards/",
     "published": "Sat, 28 Nov 2026 09:00:29 +0000",
-    "summary": "RBL Bank has announced changes to the benefits applicable to utility and rental transactions made using its credit cards."
+    "summary": "RBL Bank has announced changes to the benefits applicable to utility and rental transactions made using its credit cards.",
+    "card_info": {
+      "card_name": "RBL Bank Credit Card",
+      "bank": "RBL",
+      "offer_type": null,
+      "cashback_rate": null,
+      "annual_fee": null,
+      "reward_rate": null,
+      "benefits": [
+        "Lounge Access",
+        "Milestone Benefit"
+      ],
+      "optimization_tips": [],
+      "redemption_info": null,
+      "category": "Reward Points"
+    }
   },
   {
     "source": "Cardinsider",
@@ -390,14 +448,14 @@
     }
   },
   {
-    "source": "Cardinsider",
-    "title": "Get Up to 10% Off on Qatar Airways Flights With Visa Credit Cards",
-    "link": "https://cardinsider.com/blog/qatar-airways-flights-visa-card-discount/",
-    "published": "Fri, 20 Nov 2026 04:20:44 +0000",
-    "summary": "Qatar Airways is a popular choice among frequent flyers, especially credit card enthusiasts, as its Avios loyalty program is a transfer partner of several credit cards.",
+    "source": "Economic Times",
+    "title": "December 2026 financial changes: Higher credit card charges, revised bank fees, NPS updates and ITR filing deadlines",
+    "link": "https://economictimes.indiatimes.com/wealth/save/december-2026-financial-changes-higher-credit-card-charges-revised-bank-fees-nps-updates-and-itr-filing-deadlines/slideshow/136295548.cms",
+    "published": "Mon, 30 Nov 2026 17:47:46 +0530",
+    "summary": "December 2026 will see a lot of financial changes such as credit card rule changes for SBI Card, HDFC Bank and ICICI Bank; National Pension System (NPS) changes; advance tax and belated income tax ...",
     "card_info": {
-      "card_name": "With Visa Credit Card",
-      "bank": "INDUSIND",
+      "card_name": "such as credit card",
+      "bank": "HDFC",
       "offer_type": null,
       "cashback_rate": null,
       "annual_fee": null,
@@ -405,28 +463,64 @@
       "benefits": [],
       "optimization_tips": [],
       "redemption_info": null,
-      "category": "Travel Benefits"
+      "category": "General Updates"
     }
   },
   {
-    "source": "Cardinsider",
-    "title": "Complimentary Fastrack Vibes 4.0 Smart Eyewear on New Titan SBI Credit Card Applications",
-    "link": "https://cardinsider.com/blog/titan-sbi-credit-card-fastrack-smart-eyewear-offer/",
-    "published": "Thu, 19 Nov 2026 04:30:16 +0000",
-    "summary": "When looking for a credit card that offers benefits on jewellery purchases, many people often overlook the Titan SBI Credit Card.",
+    "source": "Economic Times",
+    "title": "From American dream to a debt trap: Why Indian students in the US are struggling to build wealth",
+    "link": "https://economictimes.indiatimes.com/wealth/spend/from-american-dream-to-a-debt-trap-why-indian-students-in-the-us-are-struggling-to-build-wealth/slideshow/136286219.cms",
+    "published": "Mon, 30 Nov 2026 12:52:50 +0530",
+    "summary": "Rising living costs, uncertain jobs and mounting education loans are squeezing young US graduates.",
     "card_info": {
-      "card_name": "Titan SBI Credit Card",
-      "bank": "SBI",
+      "card_name": null,
+      "bank": null,
       "offer_type": null,
       "cashback_rate": null,
-      "annual_fee": "₹2",
+      "annual_fee": null,
       "reward_rate": null,
-      "benefits": [
-        "Complimentary"
-      ],
+      "benefits": [],
       "optimization_tips": [],
-      "redemption_info": "The smart eyewear is fully sponsored by Titan, and eligible customers will receive a gift voucher that can be redeemed at Titan Eyeplus stores across India",
-      "category": "Reward Points"
+      "redemption_info": null,
+      "category": "General Updates"
+    }
+  },
+  {
+    "source": "Economic Times",
+    "title": "₹1.5 lakh monthly pension: Is a ₹1.5 crore retirement corpus enough for 20 years?",
+    "link": "https://economictimes.indiatimes.com/wealth/invest/1-5-lakh-monthly-pension-is-a-1-5-crore-retirement-corpus-enough-for-20-years/slideshow/136285669.cms",
+    "published": "Mon, 30 Nov 2026 12:32:43 +0530",
+    "summary": "Generating a regular income from your retirement savings is important, but withdrawing too much can exhaust your corpus before your retirement ends.",
+    "card_info": {
+      "card_name": null,
+      "bank": "AU",
+      "offer_type": null,
+      "cashback_rate": null,
+      "annual_fee": null,
+      "reward_rate": null,
+      "benefits": [],
+      "optimization_tips": [],
+      "redemption_info": null,
+      "category": "General Updates"
+    }
+  },
+  {
+    "source": "Economic Times",
+    "title": "Gold &amp; silver rates today: Check 24K, 22K, 20K, 18K gold prices at IBJA, Malabar Gold &amp; Diamonds, Joyalukkas, Kalyan Jewellers, Tanishq",
+    "link": "https://economictimes.indiatimes.com/wealth/invest/gold-silver-rates-today-check-24k-22k-20k-18k-gold-prices-at-ibja-malabar-gold-amp-diamonds-joyalukkas-kalyan-jewellers-tanishq/slideshow/136285055.cms",
+    "published": "Mon, 30 Nov 2026 12:12:32 +0530",
+    "summary": "As of November 30, 2026, Tanishq is selling 22k gold jewellery at Rs 11,795 per gram across New Delhi, Mumbai, Chennai, Kolkata, Hyderabad, Thiruvananthapuram, and Bengaluru.",
+    "card_info": {
+      "card_name": null,
+      "bank": null,
+      "offer_type": null,
+      "cashback_rate": null,
+      "annual_fee": null,
+      "reward_rate": null,
+      "benefits": [],
+      "optimization_tips": [],
+      "redemption_info": null,
+      "category": "General Updates"
     }
   },
   {
@@ -625,82 +719,6 @@
     "link": "https://economictimes.indiatimes.com/wealth/legal/will/who-is-eligible-for-compassionate-appointment-5-cap-100-point-score-5-year-myth-more/slideshow/136209498.cms",
     "published": "Fri, 27 Nov 2026 10:17:43 +0530",
     "summary": "Who is eligible, which relatives can apply, how the 100-point merit score works and what the five-year deadline really means.",
-    "card_info": {
-      "card_name": null,
-      "bank": null,
-      "offer_type": null,
-      "cashback_rate": null,
-      "annual_fee": null,
-      "reward_rate": null,
-      "benefits": [],
-      "optimization_tips": [],
-      "redemption_info": null,
-      "category": "General Updates"
-    }
-  },
-  {
-    "source": "Economic Times",
-    "title": "Own a vacant plot in India? 8 property tax rules every landowner must know",
-    "link": "https://economictimes.indiatimes.com/wealth/real-estate/own-a-vacant-plot-in-india-8-property-tax-rules-every-landowner-must-know/slideshow/136208932.cms",
-    "published": "Fri, 27 Nov 2026 09:54:41 +0530",
-    "summary": "Buying a plot and waiting for its value to rise can be a good long-term investment.",
-    "card_info": {
-      "card_name": null,
-      "bank": "CITI",
-      "offer_type": null,
-      "cashback_rate": null,
-      "annual_fee": null,
-      "reward_rate": null,
-      "benefits": [],
-      "optimization_tips": [],
-      "redemption_info": null,
-      "category": "General Updates"
-    }
-  },
-  {
-    "source": "Economic Times",
-    "title": "Food prices surge up to 100% in one year: Can your 10% salary hike keep up with rising grocery bills?",
-    "link": "https://economictimes.indiatimes.com/wealth/spend/food-prices-surge-up-to-100-in-one-year-can-your-10-salary-hike-keep-up-with-rising-grocery-bills/slideshow/136183748.cms",
-    "published": "Thu, 26 Nov 2026 13:34:07 +0530",
-    "summary": "There’s a chance that you might get a decent salary hike this year, and maybe even a promotion.",
-    "card_info": {
-      "card_name": null,
-      "bank": null,
-      "offer_type": null,
-      "cashback_rate": null,
-      "annual_fee": null,
-      "reward_rate": null,
-      "benefits": [],
-      "optimization_tips": [],
-      "redemption_info": null,
-      "category": "General Updates"
-    }
-  },
-  {
-    "source": "Economic Times",
-    "title": "My 3 Lakh/Month Passive Income System | Harsh Vira",
-    "link": "https://economictimes.indiatimes.com/wealth/earn/my-3-lakh/month-passive-income-system-harsh-vira/videoshow/136182960.cms",
-    "published": "Thu, 26 Nov 2026 13:03:53 +0530",
-    "summary": "Harsh Vira breaks down the system he says earns him ₹3 lakh a month in passive income, and the four assets behind it: REITs, InvITs, bonds and P2P lending.",
-    "card_info": {
-      "card_name": null,
-      "bank": null,
-      "offer_type": null,
-      "cashback_rate": null,
-      "annual_fee": null,
-      "reward_rate": null,
-      "benefits": [],
-      "optimization_tips": [],
-      "redemption_info": null,
-      "category": "General Updates"
-    }
-  },
-  {
-    "source": "Economic Times",
-    "title": "I am retired and live on rent. Am I eligible for any income tax deduction or exemption like HRA?",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/i-am-retired-and-live-on-rent-am-i-eligible-for-any-income-tax-deduction-or-exemption-like-hra/articleshow/136179997.cms",
-    "published": "Thu, 26 Nov 2026 11:47:20 +0530",
-    "summary": "ET Wealth Reader's Query: I am a retired defence pensioner living in a rented house.",
     "card_info": {
       "card_name": null,
       "bank": null,

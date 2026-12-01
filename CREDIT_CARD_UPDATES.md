@@ -1,8 +1,24 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-11-30 06:50:45 IST
+**Last Updated:** 2026-12-01 01:21:22 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
+
+
+### ⚠️ Devaluation
+
+#### 1. [IndusInd Bank Avios Credit Card Changes New ₹4 Lakh Milestone Benefit, Meet & Greet Benefit Discontinued](https://cardinsider.com/blog/indusind-avios-credit-card-changes-2026/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 30 Nov 2026 11:20:48 +0000  
+**🏦 Bank:** INDUSIND  
+**💳 Card:** Bank Avios Credit Card  
+
+**📝 Summary:** For the longest time, the IndusInd Bank Avios Credit Card has been a go-to choice for those looking for a dedicated co-branded airline credit card.
+
+**✨ Benefits:** Milestone Benefit, Complimentary
+
+---
 
 
 ### 📰 General Updates
@@ -22,39 +38,42 @@
 
 ---
 
-#### 2. [RBL Bank Credit Cards to Offer Rewards on Utility and Rental Payments from December 1, 2026](https://cardinsider.com/blog/rbl-bank-credit-cards-utility-rental-payment-rewards/)
+#### 2. [December 2026 financial changes: Higher credit card charges, revised bank fees, NPS updates and ITR filing deadlines](https://economictimes.indiatimes.com/wealth/save/december-2026-financial-changes-higher-credit-card-charges-revised-bank-fees-nps-updates-and-itr-filing-deadlines/slideshow/136295548.cms)
 
-**📡 Source:** Cardinsider  
-**📅 Published:** Sat, 28 Nov 2026 09:00:29 +0000  
+**📡 Source:** Economic Times  
+**📅 Published:** Mon, 30 Nov 2026 17:47:46 +0530  
+**🏦 Bank:** HDFC  
+**💳 Card:** such as credit card  
 
-**📝 Summary:** RBL Bank has announced changes to the benefits applicable to utility and rental transactions made using its credit cards.
+**📝 Summary:** December 2026 will see a lot of financial changes such as credit card rule changes for SBI Card, HDFC Bank and ICICI Bank; National Pension System (NPS) changes; advance tax and belated income tax ...
 
 ---
 
-#### 3. [8th Pay Commission salary calculator: Will 67% pension raise monthly payout by Rs 65,000 for Level 10 retirees?](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-salary-calculator-will-67-pension-raise-monthly-payout-by-rs-65000-for-level-10-retirees/slideshow/136283407.cms)
+#### 3. [From American dream to a debt trap: Why Indian students in the US are struggling to build wealth](https://economictimes.indiatimes.com/wealth/spend/from-american-dream-to-a-debt-trap-why-indian-students-in-the-us-are-struggling-to-build-wealth/slideshow/136286219.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 30 Nov 2026 11:08:36 +0530  
+**📅 Published:** Mon, 30 Nov 2026 12:52:50 +0530  
 
-**📝 Summary:** The Bharatiya Pratiraksha Mazdoor Sangh (BPMS) has urged the 8th Pay Commission to bring back the Old Pension Scheme (OPS) for all central government employees.
+**📝 Summary:** Rising living costs, uncertain jobs and mounting education loans are squeezing young US graduates.
 
 ---
 
-#### 4. [Buying, gifting or inheriting property? 6 registration deeds you must know](https://economictimes.indiatimes.com/wealth/real-estate/buying-gifting-or-inheriting-property-6-registration-deeds-you-must-know/slideshow/136281095.cms)
+#### 4. [₹1.5 lakh monthly pension: Is a ₹1.5 crore retirement corpus enough for 20 years?](https://economictimes.indiatimes.com/wealth/invest/1-5-lakh-monthly-pension-is-a-1-5-crore-retirement-corpus-enough-for-20-years/slideshow/136285669.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 30 Nov 2026 09:33:21 +0530  
+**📅 Published:** Mon, 30 Nov 2026 12:32:43 +0530  
+**🏦 Bank:** AU  
 
-**📝 Summary:** Buying a house, gifting property to your child or dividing family assets involves different legal documents.
+**📝 Summary:** Generating a regular income from your retirement savings is important, but withdrawing too much can exhaust your corpus before your retirement ends.
 
 ---
 
-#### 5. [Sales up, margins down: What H1 results reveal about cement, chemicals, paints and FMCG stocks](https://economictimes.indiatimes.com/wealth/invest/sales-up-margins-down-what-h1-results-reveal-about-cement-chemicals-paints-and-fmcg-stocks/slideshow/136280739.cms)
+#### 5. [Gold &amp; silver rates today: Check 24K, 22K, 20K, 18K gold prices at IBJA, Malabar Gold &amp; Diamonds, Joyalukkas, Kalyan Jewellers, Tanishq](https://economictimes.indiatimes.com/wealth/invest/gold-silver-rates-today-check-24k-22k-20k-18k-gold-prices-at-ibja-malabar-gold-amp-diamonds-joyalukkas-kalyan-jewellers-tanishq/slideshow/136285055.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 30 Nov 2026 09:12:30 +0530  
+**📅 Published:** Mon, 30 Nov 2026 12:12:32 +0530  
 
-**📝 Summary:** India’s Q2 FY27 earnings season shows strong demand almost everywhere, but rising costs cut into profits in many sectors.
+**📝 Summary:** As of November 30, 2026, Tanishq is selling 22k gold jewellery at Rs 11,795 per gram across New Delhi, Mumbai, Chennai, Kolkata, Hyderabad, Thiruvananthapuram, and Bengaluru.
 
 ---
 
@@ -169,7 +188,19 @@
 
 ---
 
-#### 2. [JCB Cardholders Get 50% Off UAE Tourist Visa and 30% Off Burj Khalifa Tickets & More](https://cardinsider.com/blog/jcb-cardholders-uae-visa-burj-khalifa-discounts/)
+#### 2. [Win a Luxury Thailand Holiday Worth THB 1 Million With Your Mastercard Credit Card](https://cardinsider.com/blog/mastercard-thailand-travel-offer-2026/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 30 Nov 2026 06:30:55 +0000  
+**💳 Card:** Your Mastercard Credit Card  
+
+**📝 Summary:** Everyone has been going on and on about Visa Power Travel, making Visa credit cards the go-to choice for international travelers.
+
+**✨ Benefits:** Complimentary
+
+---
+
+#### 3. [JCB Cardholders Get 50% Off UAE Tourist Visa and 30% Off Burj Khalifa Tickets & More](https://cardinsider.com/blog/jcb-cardholders-uae-visa-burj-khalifa-discounts/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Sat, 28 Nov 2026 10:00:21 +0000  
@@ -180,7 +211,7 @@
 
 ---
 
-#### 3. [BOBCARD Etihad Guest Credit Cardholders Can Earn Up to 1,500 Bonus Miles on Etihad Airways Spends and 1,000 Miles on EMI Transactions](https://cardinsider.com/blog/bobcard-etihad-credit-card-bonus-miles-offer/)
+#### 4. [BOBCARD Etihad Guest Credit Cardholders Can Earn Up to 1,500 Bonus Miles on Etihad Airways Spends and 1,000 Miles on EMI Transactions](https://cardinsider.com/blog/bobcard-etihad-credit-card-bonus-miles-offer/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 26 Nov 2026 11:15:29 +0000  
@@ -190,23 +221,13 @@
 
 ---
 
-#### 4. [Get 30% Off at Participating Fairmont Hotels with Black Friday Sale](https://cardinsider.com/blog/fairmont-hotels-black-friday-sale/)
+#### 5. [Get 30% Off at Participating Fairmont Hotels with Black Friday Sale](https://cardinsider.com/blog/fairmont-hotels-black-friday-sale/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 26 Nov 2026 10:20:03 +0000  
 **🏦 Bank:** AU  
 
 **📝 Summary:** Fairmont Hotels &#38; Resorts has announced its Black Friday sale, offering guests up to 30% off stays at participating hotels and resorts worldwide.
-
----
-
-#### 5. [Get Discounts on Paytm Metro Bookings and Bill Payments with Visa Credit Cards](https://cardinsider.com/blog/paytm-metro-bill-payments-visa-card-discounts/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 26 Nov 2026 09:15:39 +0000  
-**💳 Card:** with Visa Credit Card  
-
-**📝 Summary:** Visa cardholders can save on everyday transactions through promotional offers available on Paytm.
 
 ---
 
