@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-01 01:21:22 IST
+**Last Updated:** 2026-12-02 01:31:49 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -38,42 +38,39 @@
 
 ---
 
-#### 2. [December 2026 financial changes: Higher credit card charges, revised bank fees, NPS updates and ITR filing deadlines](https://economictimes.indiatimes.com/wealth/save/december-2026-financial-changes-higher-credit-card-charges-revised-bank-fees-nps-updates-and-itr-filing-deadlines/slideshow/136295548.cms)
+#### 2. [I am 77. Should I exit SCSS and PMVVY and invest Rs 30 lakh for my 46-year old son with no income?](https://economictimes.indiatimes.com/wealth/tax/i-am-77-should-i-exit-scss-and-pmvvy-and-invest-rs-30-lakh-for-my-46-year-old-son-with-no-income/articleshow/136318128.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 30 Nov 2026 17:47:46 +0530  
-**🏦 Bank:** HDFC  
-**💳 Card:** such as credit card  
+**📅 Published:** Tue, 01 Dec 2026 12:50:49 +0530  
 
-**📝 Summary:** December 2026 will see a lot of financial changes such as credit card rule changes for SBI Card, HDFC Bank and ICICI Bank; National Pension System (NPS) changes; advance tax and belated income tax ...
+**📝 Summary:** ET Wealth Reader's Query: I am 77 and have invested Rs 30 lakh in the Senior Citizens’ Savings Scheme and Pradhan Mantri Vaya Vandana Yojana.
 
 ---
 
-#### 3. [From American dream to a debt trap: Why Indian students in the US are struggling to build wealth](https://economictimes.indiatimes.com/wealth/spend/from-american-dream-to-a-debt-trap-why-indian-students-in-the-us-are-struggling-to-build-wealth/slideshow/136286219.cms)
+#### 3. [₹10 lakh to ₹1 crore: Can your lump sum investment achieve this target in 15 years?](https://economictimes.indiatimes.com/wealth/invest/10-lakh-to-1-crore-can-your-lump-sum-investment-achieve-this-target-in-15-years/slideshow/136316664.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 30 Nov 2026 12:52:50 +0530  
+**📅 Published:** Tue, 01 Dec 2026 12:01:56 +0530  
 
-**📝 Summary:** Rising living costs, uncertain jobs and mounting education loans are squeezing young US graduates.
+**📝 Summary:** Building a Rs 1 crore investment corpus is a financial goal for many investors.
 
 ---
 
-#### 4. [₹1.5 lakh monthly pension: Is a ₹1.5 crore retirement corpus enough for 20 years?](https://economictimes.indiatimes.com/wealth/invest/1-5-lakh-monthly-pension-is-a-1-5-crore-retirement-corpus-enough-for-20-years/slideshow/136285669.cms)
+#### 4. [Gold &amp; silver rates today: Check 24K, 22K, 20K, 18K gold prices at IBJA, Malabar Gold &amp; Diamonds, Joyalukkas, Kalyan Jewellers, Tanishq](https://economictimes.indiatimes.com/wealth/invest/gold-silver-rates-today-check-24k-22k-20k-18k-gold-prices-at-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-tanishq/slideshow/136315370.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 30 Nov 2026 12:32:43 +0530  
-**🏦 Bank:** AU  
+**📅 Published:** Tue, 01 Dec 2026 11:07:38 +0530  
 
-**📝 Summary:** Generating a regular income from your retirement savings is important, but withdrawing too much can exhaust your corpus before your retirement ends.
+**📝 Summary:** As of December 1, 2026, Tanishq is selling 22k gold jewellery at Rs 11,695 per gram across New Delhi, Mumbai, Chennai, Kolkata, Hyderabad, Thiruvananthapuram, and Bengaluru.
 
 ---
 
-#### 5. [Gold &amp; silver rates today: Check 24K, 22K, 20K, 18K gold prices at IBJA, Malabar Gold &amp; Diamonds, Joyalukkas, Kalyan Jewellers, Tanishq](https://economictimes.indiatimes.com/wealth/invest/gold-silver-rates-today-check-24k-22k-20k-18k-gold-prices-at-ibja-malabar-gold-amp-diamonds-joyalukkas-kalyan-jewellers-tanishq/slideshow/136285055.cms)
+#### 5. [Latest news on 8th Pay Commission: JP Morgan sees 1.83 fitment factor, Rs 7.2 lakh crore payout and Rs 4 lakh crore arrears](https://economictimes.indiatimes.com/wealth/save/latest-news-on-8th-pay-commission-jp-morgan-sees-1-83-fitment-factor-rs-7-2-lakh-crore-payout-and-rs-4-lakh-crore-arrears/slideshow/136314912.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 30 Nov 2026 12:12:32 +0530  
+**📅 Published:** Tue, 01 Dec 2026 10:48:20 +0530  
 
-**📝 Summary:** As of November 30, 2026, Tanishq is selling 22k gold jewellery at Rs 11,795 per gram across New Delhi, Mumbai, Chennai, Kolkata, Hyderabad, Thiruvananthapuram, and Bengaluru.
+**📝 Summary:** Central government employees may get an average 14% increase in gross pay under the 8th Pay Commission, according to a JP Morgan report.
 
 ---
 
@@ -89,20 +86,6 @@
 **💰 Reward:** 5% cashback  
 
 **📝 Summary:** Axis Bank has an online shopping portal for its customers.
-
----
-
-#### 2. [PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time](https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 26 Nov 2026 10:00:41 +0000  
-**🏦 Bank:** HDFC  
-**💳 Card:** and Ultimo Credit Card  
-**💵 Fee:** ₹499  
-
-**📝 Summary:** PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available w...
-
-**✨ Benefits:** Lounge Access, Complimentary
 
 ---
 
@@ -218,16 +201,6 @@
 **💳 Card:** Etihad Guest Credit Card  
 
 **📝 Summary:** BOBCARD has announced two limited-period promotional offers for selected BOBCARD Etihad Guest and BOBCARD Etihad Guest Premium Credit Cardholders.
-
----
-
-#### 5. [Get 30% Off at Participating Fairmont Hotels with Black Friday Sale](https://cardinsider.com/blog/fairmont-hotels-black-friday-sale/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 26 Nov 2026 10:20:03 +0000  
-**🏦 Bank:** AU  
-
-**📝 Summary:** Fairmont Hotels &#38; Resorts has announced its Black Friday sale, offering guests up to 30% off stays at participating hotels and resorts worldwide.
 
 ---
 
