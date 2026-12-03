@@ -1,13 +1,59 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-02 01:31:49 IST
+**Last Updated:** 2026-12-03 06:30:47 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
 
 ### ⚠️ Devaluation
 
-#### 1. [IndusInd Bank Avios Credit Card Changes New ₹4 Lakh Milestone Benefit, Meet & Greet Benefit Discontinued](https://cardinsider.com/blog/indusind-avios-credit-card-changes-2026/)
+#### 1. [Axis Magnus Credit Card Devaluation 2027: Major Changes Announced](https://cardinsider.com/blog/axis-magnus-credit-card-devaluation-2027/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Wed, 02 Dec 2026 11:00:13 +0000  
+**🏦 Bank:** AXIS  
+**💳 Card:** Axis Magnus Credit Card  
+**💰 Reward:** 5X reward  
+**💵 Fee:** ₹200  
+
+**📝 Summary:** Axis Bank has devalued three of its popular credit cards – Axis Atlas, Axis Magnus and Axis Magnus for Burgundy – with major changes coming into effect from 2027.
+
+**🔄 Redemption:** The changes will impact accelerated reward earnings, Travel EDGE bookings, EDGE REWARD Points redemption, and annual fee waiver criteria
+
+---
+
+#### 2. [Axis Magnus for Burgundy Credit Card Major Devaluation 2027](https://cardinsider.com/blog/axis-magnus-for-burgundy-credit-card-devaluation-2027/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Wed, 02 Dec 2026 06:30:36 +0000  
+**🏦 Bank:** AXIS  
+**💳 Card:** for Burgundy Credit Card  
+**💰 Reward:** 5X reward  
+**💵 Fee:** ₹30  
+
+**📝 Summary:** The Axis Magnus for Burgundy Credit Card has long been the go-to choice for high-net-worth individuals looking for a premium credit card.
+
+**🔄 Redemption:** These changes will impact accelerated reward earnings, Travel EDGE bookings, miles transfer ratios, annual transfer limits, and the way cardholders can redeem their accumulated EDGE REWARD Points
+
+---
+
+#### 3. [Axis Atlas Credit Card Massive Devaluation 2027](https://cardinsider.com/blog/axis-atlas-credit-card-devaluation-2027/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Wed, 02 Dec 2026 06:00:56 +0000  
+**🏦 Bank:** AXIS  
+**💳 Card:** Axis Atlas Credit Card  
+**💵 Fee:** ₹5  
+
+**📝 Summary:** The Axis Atlas Credit Card has long been regarded as one of the best travel credit cards in India.
+
+**✨ Benefits:** Lounge Access, Milestone Benefit
+
+**🔄 Redemption:** With a good reward rate, free airport lounge access, milestone benefits, and one of the best redemption ratios, the Atlas card was a go-to option for many users
+
+---
+
+#### 4. [IndusInd Bank Avios Credit Card Changes New ₹4 Lakh Milestone Benefit, Meet & Greet Benefit Discontinued](https://cardinsider.com/blog/indusind-avios-credit-card-changes-2026/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Mon, 30 Nov 2026 11:20:48 +0000  
@@ -38,39 +84,41 @@
 
 ---
 
-#### 2. [I am 77. Should I exit SCSS and PMVVY and invest Rs 30 lakh for my 46-year old son with no income?](https://economictimes.indiatimes.com/wealth/tax/i-am-77-should-i-exit-scss-and-pmvvy-and-invest-rs-30-lakh-for-my-46-year-old-son-with-no-income/articleshow/136318128.cms)
+#### 2. [Bond cut Into pieces: What are STRIPS and how to buy them from ₹10,000](https://economictimes.indiatimes.com/wealth/invest/bond-cut-into-pieces-what-are-strips-and-how-to-buy-them-from-10000/slideshow/136399070.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Tue, 01 Dec 2026 12:50:49 +0530  
+**📅 Published:** Thu, 03 Dec 2026 08:45:03 +0530  
 
-**📝 Summary:** ET Wealth Reader's Query: I am 77 and have invested Rs 30 lakh in the Senior Citizens’ Savings Scheme and Pradhan Mantri Vaya Vandana Yojana.
+**📝 Summary:** A normal government bond pays you interest (a coupon) every six months and returns your principal at the end.
 
 ---
 
-#### 3. [₹10 lakh to ₹1 crore: Can your lump sum investment achieve this target in 15 years?](https://economictimes.indiatimes.com/wealth/invest/10-lakh-to-1-crore-can-your-lump-sum-investment-achieve-this-target-in-15-years/slideshow/136316664.cms)
+#### 3. [Becoming a loan guarantor? How it can hurt your credit score and block your own loans](https://economictimes.indiatimes.com/wealth/borrow/becoming-a-loan-guarantor-how-it-can-hurt-your-credit-score-and-block-your-own-loans/slideshow/136398797.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Tue, 01 Dec 2026 12:01:56 +0530  
+**📅 Published:** Thu, 03 Dec 2026 08:30:59 +0530  
+**🏦 Bank:** AU  
 
-**📝 Summary:** Building a Rs 1 crore investment corpus is a financial goal for many investors.
+**📝 Summary:** Agreeing to guarantee a loan can look like a small favour for a friend or relative.
 
 ---
 
-#### 4. [Gold &amp; silver rates today: Check 24K, 22K, 20K, 18K gold prices at IBJA, Malabar Gold &amp; Diamonds, Joyalukkas, Kalyan Jewellers, Tanishq](https://economictimes.indiatimes.com/wealth/invest/gold-silver-rates-today-check-24k-22k-20k-18k-gold-prices-at-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-tanishq/slideshow/136315370.cms)
+#### 4. [Lowest home loan interest rates ahead of RBI MPC meeting on December 4: Check cheapest offers from SBI, HDFC Bank, BoB and other banks](https://economictimes.indiatimes.com/wealth/borrow/lowest-home-loan-interest-rates-ahead-of-rbi-mpc-meeting-on-december-4-check-cheapest-offers-from-sbi-hdfc-bank-bob-and-other-banks/slideshow/136375224.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Tue, 01 Dec 2026 11:07:38 +0530  
+**📅 Published:** Wed, 02 Dec 2026 18:06:01 +0530  
+**🏦 Bank:** HDFC  
 
-**📝 Summary:** As of December 1, 2026, Tanishq is selling 22k gold jewellery at Rs 11,695 per gram across New Delhi, Mumbai, Chennai, Kolkata, Hyderabad, Thiruvananthapuram, and Bengaluru.
+**📝 Summary:** The Reserve Bank of India (RBI), in its Monetary Policy Committee (MPC) on Friday (December 4, 2026) is set to announce its decision on the repo rate.
 
 ---
 
-#### 5. [Latest news on 8th Pay Commission: JP Morgan sees 1.83 fitment factor, Rs 7.2 lakh crore payout and Rs 4 lakh crore arrears](https://economictimes.indiatimes.com/wealth/save/latest-news-on-8th-pay-commission-jp-morgan-sees-1-83-fitment-factor-rs-7-2-lakh-crore-payout-and-rs-4-lakh-crore-arrears/slideshow/136314912.cms)
+#### 5. [Gold rate today, December 2, 2026: Check rates in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold &amp; Diamonds and Kalyan Jewellers](https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-2-2026-check-rates-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136372024.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Tue, 01 Dec 2026 10:48:20 +0530  
+**📅 Published:** Wed, 02 Dec 2026 16:57:30 +0530  
 
-**📝 Summary:** Central government employees may get an average 14% increase in gross pay under the 8th Pay Commission, according to a JP Morgan report.
+**📝 Summary:** Here is a look at 22k gold jewellery prices from Tanishq, Malabar Gold & Diamonds, Kalyan Jewellers and Joyalukkas across New Delhi, Mumbai, Chennai, Hyderabad, Kolkata and Trivandrum.
 
 ---
 
@@ -183,24 +231,27 @@
 
 ---
 
-#### 3. [JCB Cardholders Get 50% Off UAE Tourist Visa and 30% Off Burj Khalifa Tickets & More](https://cardinsider.com/blog/jcb-cardholders-uae-visa-burj-khalifa-discounts/)
+#### 3. [Free meals, hotel stays and shopping discounts: Do shareholder perks make stocks worth buying?](https://economictimes.indiatimes.com/wealth/invest/free-meals-hotel-stays-and-shopping-discounts-do-shareholder-perks-make-stocks-worth-buying/slideshow/136401026.cms)
 
-**📡 Source:** Cardinsider  
-**📅 Published:** Sat, 28 Nov 2026 10:00:21 +0000  
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 03 Dec 2026 10:02:23 +0530  
 **🏦 Bank:** AU  
-**💳 Card:** JCB Card  
 
-**📝 Summary:** JCB cardholders can now enjoy exclusive discounts on popular attractions and travel essentials in the UAE.
+**📝 Summary:** Owning shares can offer more than dividends and capital gains.
+
+**✨ Benefits:** Complimentary
 
 ---
 
-#### 4. [BOBCARD Etihad Guest Credit Cardholders Can Earn Up to 1,500 Bonus Miles on Etihad Airways Spends and 1,000 Miles on EMI Transactions](https://cardinsider.com/blog/bobcard-etihad-credit-card-bonus-miles-offer/)
+#### 4. [India's best premium credit cards in 2026: Lounges, luxury and big rewards](https://economictimes.indiatimes.com/wealth/spend/indias-best-premium-credit-cards-in-2026-lounges-luxury-and-big-rewards/slideshow/136360882.cms)
 
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 26 Nov 2026 11:15:29 +0000  
-**💳 Card:** Etihad Guest Credit Card  
+**📡 Source:** Economic Times  
+**📅 Published:** Wed, 02 Dec 2026 11:14:27 +0530  
+**💳 Card:** best premium credit card  
 
-**📝 Summary:** BOBCARD has announced two limited-period promotional offers for selected BOBCARD Etihad Guest and BOBCARD Etihad Guest Premium Credit Cardholders.
+**📝 Summary:** Compare India's top premium credit cards for 2026, including HDFC Infinia, Axis Reserve and Amex Platinum.
+
+**✨ Benefits:** Concierge
 
 ---
 
@@ -221,6 +272,22 @@
 **💡 Optimization Tips:**
 
 - Helping Indians pick the right credit cards, maximize rewards, and travel in style for less using points and miles
+
+---
+
+#### 2. [HSBC Credit Cards Now Support Apple Pay in India](https://cardinsider.com/blog/hsbc-credit-cards-apple-pay-india/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Wed, 02 Dec 2026 07:01:18 +0000  
+**🏦 Bank:** AXIS  
+**💳 Card:** and HSBC credit card  
+
+**📝 Summary:** Apple Pay support in India is gradually expanding, and HSBC credit cardholders are the latest to benefit from it.
+
+**💡 Optimization Tips:**
+
+- This could be particularly useful for customers participating in Visa Power Travel and those looking to maximize rewards on their international spending
+- This makes the overall payment experience more seamless while giving cardholders another way to maximize rewards on their international spending
 
 ---
 
