@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-04 07:35:27 IST
+**Last Updated:** 2026-12-04 20:27:28 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -107,30 +107,30 @@
 
 ---
 
-#### 3. [Gold vs silver in 2027: Which metal could deliver better returns?](https://economictimes.indiatimes.com/wealth/invest/gold-vs-silver-in-2027-which-metal-could-deliver-better-returns/slideshow/136439984.cms)
+#### 3. [Gold rate today, December 4, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold &amp; Diamonds and Kalyan Jewellers](https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-4-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136453696.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Fri, 04 Dec 2026 09:43:54 +0530  
+**📅 Published:** Fri, 04 Dec 2026 17:51:49 +0530  
 
-**📝 Summary:** Gold or silver in 2027.
+**📝 Summary:** Gold rates dropped (Friday, December 4, 2026) today compared to the Thursday.
 
 ---
 
-#### 4. [Not just quality; growth is a defining factor for wealth creation in equity markets as well!](https://economictimes.indiatimes.com/wealth/invest/not-just-quality-growth-is-a-defining-factor-for-wealth-creation-in-equity-markets-as-well/articleshow/136413018.cms)
+#### 4. [Buying property abroad: Should Indians buy a house or invest in a real estate fund?](https://economictimes.indiatimes.com/wealth/real-estate/buying-property-abroad-should-indians-buy-a-house-or-invest-in-a-real-estate-fund/slideshow/136445646.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 03 Dec 2026 17:49:58 +0530  
+**📅 Published:** Fri, 04 Dec 2026 13:32:02 +0530  
 
-**📝 Summary:** Indian equity markets are evolving rapidly, and so are the investment opportunities.
+**📝 Summary:** More Indians are buying overseas property for rental income, wealth diversification and exposure to foreign currencies.
 
 ---
 
-#### 5. [SIPs in a falling market: Why staying the course often matters more than timing the bottom](https://economictimes.indiatimes.com/wealth/invest/sips-in-a-falling-market-why-staying-the-course-often-matters-more-than-timing-the-bottom/articleshow/136413513.cms)
+#### 5. [From holiday plans to education fees: The rise of goal-based recurring deposits among Indian families](https://economictimes.indiatimes.com/wealth/invest/from-holiday-plans-to-education-fees-the-rise-of-goal-based-recurring-deposits-among-indian-families/articleshow/136443703.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 03 Dec 2026 17:48:18 +0530  
+**📅 Published:** Fri, 04 Dec 2026 12:28:13 +0530  
 
-**📝 Summary:** When markets fall, pausing your SIP can feel like the safe thing to do.
+**📝 Summary:** With recurring deposits, individuals can make consistent contributions that grow over time, helping them meet specific financial goals.
 
 ---
 
@@ -245,18 +245,6 @@
 **📅 Published:** Thu, 03 Dec 2026 22:57:00 +0530  
 
 **📝 Summary:** Two passengers on the same flight can pay different travel insurance premiums.
-
----
-
-#### 5. [Free meals, hotel stays and shopping discounts: Do shareholder perks make stocks worth buying?](https://economictimes.indiatimes.com/wealth/invest/free-meals-hotel-stays-and-shopping-discounts-do-shareholder-perks-make-stocks-worth-buying/slideshow/136401026.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Thu, 03 Dec 2026 10:02:23 +0530  
-**🏦 Bank:** AU  
-
-**📝 Summary:** Owning shares can offer more than dividends and capital gains.
-
-**✨ Benefits:** Complimentary
 
 ---
 
