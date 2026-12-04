@@ -1,8 +1,20 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-03 06:30:47 IST
+**Last Updated:** 2026-12-04 07:35:27 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
+
+
+### 🏆 Best Card
+
+#### 1. [8th Pay Commission news: Will minimum pension rise from Rs 9,000 to Rs 45,000?](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-news-will-minimum-pension-rise-from-rs-9000-to-rs-45000/slideshow/136442686.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Fri, 04 Dec 2026 11:30:20 +0530  
+
+**📝 Summary:** The Bharat Pensioners’ Samaj (BPS) has recommended a minimum pension of Rs 45,000 in its memorandum submitted to the 8th Pay Commission.
+
+---
 
 
 ### ⚠️ Devaluation
@@ -84,56 +96,41 @@
 
 ---
 
-#### 2. [Bond cut Into pieces: What are STRIPS and how to buy them from ₹10,000](https://economictimes.indiatimes.com/wealth/invest/bond-cut-into-pieces-what-are-strips-and-how-to-buy-them-from-10000/slideshow/136399070.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Thu, 03 Dec 2026 08:45:03 +0530  
-
-**📝 Summary:** A normal government bond pays you interest (a coupon) every six months and returns your principal at the end.
-
----
-
-#### 3. [Becoming a loan guarantor? How it can hurt your credit score and block your own loans](https://economictimes.indiatimes.com/wealth/borrow/becoming-a-loan-guarantor-how-it-can-hurt-your-credit-score-and-block-your-own-loans/slideshow/136398797.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Thu, 03 Dec 2026 08:30:59 +0530  
-**🏦 Bank:** AU  
-
-**📝 Summary:** Agreeing to guarantee a loan can look like a small favour for a friend or relative.
-
----
-
-#### 4. [Lowest home loan interest rates ahead of RBI MPC meeting on December 4: Check cheapest offers from SBI, HDFC Bank, BoB and other banks](https://economictimes.indiatimes.com/wealth/borrow/lowest-home-loan-interest-rates-ahead-of-rbi-mpc-meeting-on-december-4-check-cheapest-offers-from-sbi-hdfc-bank-bob-and-other-banks/slideshow/136375224.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 02 Dec 2026 18:06:01 +0530  
-**🏦 Bank:** HDFC  
-
-**📝 Summary:** The Reserve Bank of India (RBI), in its Monetary Policy Committee (MPC) on Friday (December 4, 2026) is set to announce its decision on the repo rate.
-
----
-
-#### 5. [Gold rate today, December 2, 2026: Check rates in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold &amp; Diamonds and Kalyan Jewellers](https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-2-2026-check-rates-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136372024.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 02 Dec 2026 16:57:30 +0530  
-
-**📝 Summary:** Here is a look at 22k gold jewellery prices from Tanishq, Malabar Gold & Diamonds, Kalyan Jewellers and Joyalukkas across New Delhi, Mumbai, Chennai, Hyderabad, Kolkata and Trivandrum.
-
----
-
-
-### 🎁 New Offer
-
-#### 1. [Axis Bank Grab Deals Offers – December 2026](https://cardinsider.com/blog/axis-bank-grab-deals/)
+#### 2. [Spend ₹2 Lakh on Your ICICI Visa Credit Card for a Chance to Meet Shah Rukh Khan](https://cardinsider.com/blog/icici-bank-visa-credit-card-shah-rukh-khan-offer/)
 
 **📡 Source:** Cardinsider  
-**📅 Published:** Sat, 28 Nov 2026 10:30:25 +0000  
-**🏦 Bank:** HDFC  
-**💳 Card:** debit and credit card  
-**💰 Reward:** 5% cashback  
+**📅 Published:** Thu, 03 Dec 2026 11:30:19 +0000  
+**🏦 Bank:** ICICI  
+**💳 Card:** ICICI Visa Credit Card  
 
-**📝 Summary:** Axis Bank has an online shopping portal for its customers.
+**📝 Summary:** ICICI Bank, in partnership with Visa, has introduced an exciting campaign for eligible ICICI Bank Visa Credit Cardholders, offering them a chance to meet Bollywood superstar Shah Rukh Khan or atten...
+
+---
+
+#### 3. [Gold vs silver in 2027: Which metal could deliver better returns?](https://economictimes.indiatimes.com/wealth/invest/gold-vs-silver-in-2027-which-metal-could-deliver-better-returns/slideshow/136439984.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Fri, 04 Dec 2026 09:43:54 +0530  
+
+**📝 Summary:** Gold or silver in 2027.
+
+---
+
+#### 4. [Not just quality; growth is a defining factor for wealth creation in equity markets as well!](https://economictimes.indiatimes.com/wealth/invest/not-just-quality-growth-is-a-defining-factor-for-wealth-creation-in-equity-markets-as-well/articleshow/136413018.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 03 Dec 2026 17:49:58 +0530  
+
+**📝 Summary:** Indian equity markets are evolving rapidly, and so are the investment opportunities.
+
+---
+
+#### 5. [SIPs in a falling market: Why staying the course often matters more than timing the bottom](https://economictimes.indiatimes.com/wealth/invest/sips-in-a-falling-market-why-staying-the-course-often-matters-more-than-timing-the-bottom/articleshow/136413513.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 03 Dec 2026 17:48:18 +0530  
+
+**📝 Summary:** When markets fall, pausing your SIP can feel like the safe thing to do.
 
 ---
 
@@ -219,19 +216,39 @@
 
 ---
 
-#### 2. [Win a Luxury Thailand Holiday Worth THB 1 Million With Your Mastercard Credit Card](https://cardinsider.com/blog/mastercard-thailand-travel-offer-2026/)
+#### 2. [Up to ₹100 Instant Discount on Fuel Purchases at Select IOCL Petrol Pumps With Visa Credit Cards](https://cardinsider.com/blog/visa-100-fuel-discount-iocl-offer/)
 
 **📡 Source:** Cardinsider  
-**📅 Published:** Mon, 30 Nov 2026 06:30:55 +0000  
-**💳 Card:** Your Mastercard Credit Card  
+**📅 Published:** Thu, 03 Dec 2026 11:20:48 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** With Visa Credit Card  
 
-**📝 Summary:** Everyone has been going on and on about Visa Power Travel, making Visa credit cards the go-to choice for international travelers.
+**📝 Summary:** Visa has been coming up with new and rewarding offers for cardholders for quite some time now.
 
-**✨ Benefits:** Complimentary
+**🔄 Redemption:** Follow these steps to redeem the offer: The offer is applicable only on contactless card transactions
 
 ---
 
-#### 3. [Free meals, hotel stays and shopping discounts: Do shareholder perks make stocks worth buying?](https://economictimes.indiatimes.com/wealth/invest/free-meals-hotel-stays-and-shopping-discounts-do-shareholder-perks-make-stocks-worth-buying/slideshow/136401026.cms)
+#### 3. [Should you fly Business Class or stick to Premium Economy? Which is worth the extra cost?](https://economictimes.indiatimes.com/wealth/spend/should-you-fly-business-class-or-stick-to-premium-economy-which-is-worth-the-extra-cost/slideshow/136439758.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Fri, 04 Dec 2026 09:30:19 +0530  
+**🏦 Bank:** AU  
+
+**📝 Summary:** Is business class worth it.
+
+---
+
+#### 4. [Why Do Travel Insurance Premiums Differ for Travellers on the Same Flight?](https://economictimes.indiatimes.com/wealth/insure/why-do-travel-insurance-premiums-differ-for-travellers-on-the-same-flight/articleshow/136429635.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 03 Dec 2026 22:57:00 +0530  
+
+**📝 Summary:** Two passengers on the same flight can pay different travel insurance premiums.
+
+---
+
+#### 5. [Free meals, hotel stays and shopping discounts: Do shareholder perks make stocks worth buying?](https://economictimes.indiatimes.com/wealth/invest/free-meals-hotel-stays-and-shopping-discounts-do-shareholder-perks-make-stocks-worth-buying/slideshow/136401026.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 03 Dec 2026 10:02:23 +0530  
@@ -240,18 +257,6 @@
 **📝 Summary:** Owning shares can offer more than dividends and capital gains.
 
 **✨ Benefits:** Complimentary
-
----
-
-#### 4. [India's best premium credit cards in 2026: Lounges, luxury and big rewards](https://economictimes.indiatimes.com/wealth/spend/indias-best-premium-credit-cards-in-2026-lounges-luxury-and-big-rewards/slideshow/136360882.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 02 Dec 2026 11:14:27 +0530  
-**💳 Card:** best premium credit card  
-
-**📝 Summary:** Compare India's top premium credit cards for 2026, including HDFC Infinia, Axis Reserve and Amex Platinum.
-
-**✨ Benefits:** Concierge
 
 ---
 
