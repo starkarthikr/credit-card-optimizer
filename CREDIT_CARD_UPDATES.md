@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-06 19:59:27 IST
+**Last Updated:** 2026-12-07 06:50:26 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -107,30 +107,36 @@
 
 ---
 
-#### 3. [Gold rate today, December 4, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold &amp; Diamonds and Kalyan Jewellers](https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-4-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136453696.cms)
+#### 3. [One Nation, One KYC: No repeated KYC documents for bank accounts? What the proposal means](https://economictimes.indiatimes.com/wealth/save/one-nation-one-kyc-no-repeated-kyc-documents-for-bank-accounts-what-the-proposal-means/slideshow/136515991.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Fri, 04 Dec 2026 17:51:49 +0530  
+**📅 Published:** Mon, 07 Dec 2026 10:59:53 +0530  
 
-**📝 Summary:** Gold rates dropped (Friday, December 4, 2026) today compared to the Thursday.
+**📝 Summary:** The Ministry of Finance is discussing a simplified and digitalised Know Your Customer (KYC) process under its ‘One Nation, One KYC’ vision.
+
+**💡 Optimization Tips:**
+
+- A workshop held in New Delhi discussed how customers could use their existing KYC records to establish relationships with multiple regulated financial entities without repeatedly submitting documents
 
 ---
 
-#### 4. [Buying property abroad: Should Indians buy a house or invest in a real estate fund?](https://economictimes.indiatimes.com/wealth/real-estate/buying-property-abroad-should-indians-buy-a-house-or-invest-in-a-real-estate-fund/slideshow/136445646.cms)
+#### 4. [​ICICI, HDFC Bank, Alkem, Dr Reddy's: Banks, NBFCs, pharma &amp; brokerage scorecards post Q2 &amp; top stock picks](https://economictimes.indiatimes.com/wealth/invest/icici-hdfc-bank-alkem-dr-reddys-banks-nbfcs-pharma-amp-brokerage-scorecards-post-q2-amp-top-stock-picks/slideshow/136515404.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Fri, 04 Dec 2026 13:32:02 +0530  
+**📅 Published:** Mon, 07 Dec 2026 10:21:00 +0530  
+**🏦 Bank:** HDFC  
 
-**📝 Summary:** More Indians are buying overseas property for rental income, wealth diversification and exposure to foreign currencies.
+**📝 Summary:** The September 2026 quarter (2QFY27) is done, and the results show a clear split.
 
 ---
 
-#### 5. [From holiday plans to education fees: The rise of goal-based recurring deposits among Indian families](https://economictimes.indiatimes.com/wealth/invest/from-holiday-plans-to-education-fees-the-rise-of-goal-based-recurring-deposits-among-indian-families/articleshow/136443703.cms)
+#### 5. [8th Pay Commission employees' salary hike: What JP Morgan, MOFSL and Axis Bank estimate for fitment factor and pay rise](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-employees-salary-hike-what-jp-morgan-mofsl-and-axis-bank-estimate-for-fitment-factor-and-pay-rise/slideshow/136514456.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Fri, 04 Dec 2026 12:28:13 +0530  
+**📅 Published:** Mon, 07 Dec 2026 09:39:53 +0530  
+**🏦 Bank:** AXIS  
 
-**📝 Summary:** With recurring deposits, individuals can make consistent contributions that grow over time, helping them meet specific financial goals.
+**📝 Summary:** Central government employees are awaiting the 8th Pay Commission recommendations, expected by May 2027.
 
 ---
 
