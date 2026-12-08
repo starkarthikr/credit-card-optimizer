@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-08 01:29:53 IST
+**Last Updated:** 2026-12-08 17:49:38 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -72,22 +72,6 @@
 
 ---
 
-#### 4. [Axis Atlas Credit Card Massive Devaluation 2027](https://cardinsider.com/blog/axis-atlas-credit-card-devaluation-2027/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Wed, 02 Dec 2026 06:00:56 +0000  
-**🏦 Bank:** AXIS  
-**💳 Card:** Axis Atlas Credit Card  
-**💵 Fee:** ₹5  
-
-**📝 Summary:** The Axis Atlas Credit Card has long been regarded as one of the best travel credit cards in India.
-
-**✨ Benefits:** Lounge Access, Milestone Benefit
-
-**🔄 Redemption:** With a good reward rate, free airport lounge access, milestone benefits, and one of the best redemption ratios, the Atlas card was a go-to option for many users
-
----
-
 
 ### 📰 General Updates
 
@@ -106,7 +90,18 @@
 
 ---
 
-#### 2. [Spend ₹2 Lakh on Your ICICI Visa Credit Card for a Chance to Meet Shah Rukh Khan](https://cardinsider.com/blog/icici-bank-visa-credit-card-shah-rukh-khan-offer/)
+#### 2. [Yes Bank Credit Cards Spend-Based Offers – Up to 3,000 Bonus Yes Rewardz Points](https://cardinsider.com/blog/yes-bank-credit-cards-bonus-yes-rewardz-points-offer/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Tue, 08 Dec 2026 12:00:00 +0000  
+**🏦 Bank:** YES BANK  
+**💳 Card:** Yes Bank Credit Card  
+
+**📝 Summary:** Continuing its recent trend of innovating with cards and coming up with exciting offers, Yes Bank has introduced another lucrative deal for its existing credit card customers.
+
+---
+
+#### 3. [Spend ₹2 Lakh on Your ICICI Visa Credit Card for a Chance to Meet Shah Rukh Khan](https://cardinsider.com/blog/icici-bank-visa-credit-card-shah-rukh-khan-offer/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 03 Dec 2026 11:30:19 +0000  
@@ -117,35 +112,21 @@
 
 ---
 
-#### 3. [Has your company reviewed contract workers, worker classification and manpower agreements post New Labour Codes 2026? Why it is a must](https://economictimes.indiatimes.com/wealth/plan/has-your-company-reviewed-contract-workers-worker-classification-and-manpower-agreements-postnew-labour-codes-2026-why-it-is-a-must/slideshow/136520633.cms)
+#### 4. [Panathur property prices jump 69%: Is East Bengaluru becoming the next luxury housing hotspot?](https://economictimes.indiatimes.com/wealth/real-estate/panathur-property-prices-jump-69-is-east-bengaluru-becoming-the-next-luxury-housing-hotspot/slideshow/136552032.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 07 Dec 2026 14:03:19 +0530  
+**📅 Published:** Tue, 08 Dec 2026 12:53:22 +0530  
 
-**📝 Summary:** The new labour codes are prompting companies to take a closer look at how they classify workers and deploy contract staff.
+**📝 Summary:** Panathur property prices have surged nearly 69% since 2021.
 
 ---
 
-#### 4. [One Nation, One KYC: No repeated KYC documents for bank accounts? What the proposal means](https://economictimes.indiatimes.com/wealth/save/one-nation-one-kyc-no-repeated-kyc-documents-for-bank-accounts-what-the-proposal-means/slideshow/136515991.cms)
+#### 5. [I plan to sell my Rs 21.8 lakh 2BHK flat in Malad West. How to save LTCG tax?](https://economictimes.indiatimes.com/wealth/tax/i-plan-to-sell-my-rs-21-8-lakh-2bhk-flat-in-malad-west-how-to-save-ltcg-tax/articleshow/136551675.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 07 Dec 2026 10:59:53 +0530  
+**📅 Published:** Tue, 08 Dec 2026 12:48:09 +0530  
 
-**📝 Summary:** The Ministry of Finance is discussing a simplified and digitalised Know Your Customer (KYC) process under its ‘One Nation, One KYC’ vision.
-
-**💡 Optimization Tips:**
-
-- A workshop held in New Delhi discussed how customers could use their existing KYC records to establish relationships with multiple regulated financial entities without repeatedly submitting documents
-
----
-
-#### 5. [ICICI, HDFC Bank, Alkem, Dr Reddy's: Banks, NBFCs, pharma &amp; brokerage scorecards post Q2 &amp; top stock picks](https://economictimes.indiatimes.com/wealth/invest/icici-hdfc-bank-alkem-dr-reddys-banks-nbfcs-pharma-amp-brokerage-scorecards-post-q2-amp-top-stock-picks/slideshow/136515404.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Mon, 07 Dec 2026 10:21:00 +0530  
-**🏦 Bank:** HDFC  
-
-**📝 Summary:** The September 2026 quarter (2QFY27) is done, and the results show a clear split.
+**📝 Summary:** ET Wealth Reader's Query: I bought a 2-BHK flat in 2007 for Rs 21.
 
 ---
 
@@ -231,7 +212,20 @@
 
 ---
 
-#### 2. [Earn Up to 20% Rewards on International Spends with Your Visa Credit Card](https://cardinsider.com/blog/rewards-international-spends-visa-power-travel/)
+#### 2. [Air India Maharaja Club Partners with American Express – Convert Membership Rewards Points into Maharaja Points](https://cardinsider.com/blog/air-india-american-express-points-transfer/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Tue, 08 Dec 2026 10:45:36 +0000  
+**🏦 Bank:** AMEX  
+**💳 Card:** American Express credit card  
+
+**📝 Summary:** While American Express credit cards have been dominating everyone&#8217;s timelines and conversations recently, unfortunately, most of the attention has been for the wrong reasons.
+
+**🔄 Redemption:** From the Membership Rewards points fiasco to several changes affecting how cardholders earn and redeem rewards, it has been a rather eventful period for Amex customers
+
+---
+
+#### 3. [Earn Up to 20% Rewards on International Spends with Your Visa Credit Card](https://cardinsider.com/blog/rewards-international-spends-visa-power-travel/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Mon, 07 Dec 2026 09:30:54 +0000  
@@ -242,7 +236,7 @@
 
 ---
 
-#### 3. [Up to ₹100 Instant Discount on Fuel Purchases at Select IOCL Petrol Pumps With Visa Credit Cards](https://cardinsider.com/blog/visa-100-fuel-discount-iocl-offer/)
+#### 4. [Up to ₹100 Instant Discount on Fuel Purchases at Select IOCL Petrol Pumps With Visa Credit Cards](https://cardinsider.com/blog/visa-100-fuel-discount-iocl-offer/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 03 Dec 2026 11:20:48 +0000  
@@ -252,25 +246,6 @@
 **📝 Summary:** Visa has been coming up with new and rewarding offers for cardholders for quite some time now.
 
 **🔄 Redemption:** Follow these steps to redeem the offer: The offer is applicable only on contactless card transactions
-
----
-
-#### 4. [Should you fly Business Class or stick to Premium Economy? Which is worth the extra cost?](https://economictimes.indiatimes.com/wealth/spend/should-you-fly-business-class-or-stick-to-premium-economy-which-is-worth-the-extra-cost/slideshow/136439758.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Fri, 04 Dec 2026 09:30:19 +0530  
-**🏦 Bank:** AU  
-
-**📝 Summary:** Is business class worth it.
-
----
-
-#### 5. [Why Do Travel Insurance Premiums Differ for Travellers on the Same Flight?](https://economictimes.indiatimes.com/wealth/insure/why-do-travel-insurance-premiums-differ-for-travellers-on-the-same-flight/articleshow/136429635.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Thu, 03 Dec 2026 22:57:00 +0530  
-
-**📝 Summary:** Two passengers on the same flight can pay different travel insurance premiums.
 
 ---
 
