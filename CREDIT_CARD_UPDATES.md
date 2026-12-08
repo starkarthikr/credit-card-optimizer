@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-07 06:50:26 IST
+**Last Updated:** 2026-12-08 01:29:53 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -19,7 +19,30 @@
 
 ### ⚠️ Devaluation
 
-#### 1. [Axis Magnus Credit Card Devaluation 2027: Major Changes Announced](https://cardinsider.com/blog/axis-magnus-credit-card-devaluation-2027/)
+#### 1. [BOBCARD Credit Card Devaluation: 7 Major Changes Coming Into Effect From January 5, 2027](https://cardinsider.com/blog/bobcard-credit-card-changes-january-2027/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 07 Dec 2026 09:00:40 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** Rajat Gaur
+ Credit card  
+**💵 Fee:** ₹100  
+
+**📝 Summary:** Credit card devaluations and benefit revisions have become the norm these days, with new changes being announced almost every other day.
+
+**✨ Benefits:** Milestone Benefit
+
+**🔄 Redemption:** While the list of revisions may seem extensive, most are relatively general changes, including higher card replacement charges and the introduction of a reward redemption fee
+
+**💡 Optimization Tips:**
+
+- One such change is the revised reward point calculation method, under which eligible transaction amounts will now be rounded down to the nearest lower multiple of ₹100 instead of being considered at their full transaction value
+- Instead of calculating reward points on the entire transaction value, the bank will round down the transaction amount to the nearest lower multiple of ₹100
+- Currently, transactions are rounded up to the next multiple of ₹150
+
+---
+
+#### 2. [Axis Magnus Credit Card Devaluation 2027: Major Changes Announced](https://cardinsider.com/blog/axis-magnus-credit-card-devaluation-2027/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Wed, 02 Dec 2026 11:00:13 +0000  
@@ -34,7 +57,7 @@
 
 ---
 
-#### 2. [Axis Magnus for Burgundy Credit Card Major Devaluation 2027](https://cardinsider.com/blog/axis-magnus-for-burgundy-credit-card-devaluation-2027/)
+#### 3. [Axis Magnus for Burgundy Credit Card Major Devaluation 2027](https://cardinsider.com/blog/axis-magnus-for-burgundy-credit-card-devaluation-2027/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Wed, 02 Dec 2026 06:30:36 +0000  
@@ -49,7 +72,7 @@
 
 ---
 
-#### 3. [Axis Atlas Credit Card Massive Devaluation 2027](https://cardinsider.com/blog/axis-atlas-credit-card-devaluation-2027/)
+#### 4. [Axis Atlas Credit Card Massive Devaluation 2027](https://cardinsider.com/blog/axis-atlas-credit-card-devaluation-2027/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Wed, 02 Dec 2026 06:00:56 +0000  
@@ -62,19 +85,6 @@
 **✨ Benefits:** Lounge Access, Milestone Benefit
 
 **🔄 Redemption:** With a good reward rate, free airport lounge access, milestone benefits, and one of the best redemption ratios, the Atlas card was a go-to option for many users
-
----
-
-#### 4. [IndusInd Bank Avios Credit Card Changes New ₹4 Lakh Milestone Benefit, Meet & Greet Benefit Discontinued](https://cardinsider.com/blog/indusind-avios-credit-card-changes-2026/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 30 Nov 2026 11:20:48 +0000  
-**🏦 Bank:** INDUSIND  
-**💳 Card:** Bank Avios Credit Card  
-
-**📝 Summary:** For the longest time, the IndusInd Bank Avios Credit Card has been a go-to choice for those looking for a dedicated co-branded airline credit card.
-
-**✨ Benefits:** Milestone Benefit, Complimentary
 
 ---
 
@@ -107,7 +117,16 @@
 
 ---
 
-#### 3. [One Nation, One KYC: No repeated KYC documents for bank accounts? What the proposal means](https://economictimes.indiatimes.com/wealth/save/one-nation-one-kyc-no-repeated-kyc-documents-for-bank-accounts-what-the-proposal-means/slideshow/136515991.cms)
+#### 3. [Has your company reviewed contract workers, worker classification and manpower agreements post New Labour Codes 2026? Why it is a must](https://economictimes.indiatimes.com/wealth/plan/has-your-company-reviewed-contract-workers-worker-classification-and-manpower-agreements-postnew-labour-codes-2026-why-it-is-a-must/slideshow/136520633.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Mon, 07 Dec 2026 14:03:19 +0530  
+
+**📝 Summary:** The new labour codes are prompting companies to take a closer look at how they classify workers and deploy contract staff.
+
+---
+
+#### 4. [One Nation, One KYC: No repeated KYC documents for bank accounts? What the proposal means](https://economictimes.indiatimes.com/wealth/save/one-nation-one-kyc-no-repeated-kyc-documents-for-bank-accounts-what-the-proposal-means/slideshow/136515991.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Mon, 07 Dec 2026 10:59:53 +0530  
@@ -120,23 +139,13 @@
 
 ---
 
-#### 4. [​ICICI, HDFC Bank, Alkem, Dr Reddy's: Banks, NBFCs, pharma &amp; brokerage scorecards post Q2 &amp; top stock picks](https://economictimes.indiatimes.com/wealth/invest/icici-hdfc-bank-alkem-dr-reddys-banks-nbfcs-pharma-amp-brokerage-scorecards-post-q2-amp-top-stock-picks/slideshow/136515404.cms)
+#### 5. [ICICI, HDFC Bank, Alkem, Dr Reddy's: Banks, NBFCs, pharma &amp; brokerage scorecards post Q2 &amp; top stock picks](https://economictimes.indiatimes.com/wealth/invest/icici-hdfc-bank-alkem-dr-reddys-banks-nbfcs-pharma-amp-brokerage-scorecards-post-q2-amp-top-stock-picks/slideshow/136515404.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Mon, 07 Dec 2026 10:21:00 +0530  
 **🏦 Bank:** HDFC  
 
 **📝 Summary:** The September 2026 quarter (2QFY27) is done, and the results show a clear split.
-
----
-
-#### 5. [8th Pay Commission employees' salary hike: What JP Morgan, MOFSL and Axis Bank estimate for fitment factor and pay rise](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-employees-salary-hike-what-jp-morgan-mofsl-and-axis-bank-estimate-for-fitment-factor-and-pay-rise/slideshow/136514456.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Mon, 07 Dec 2026 09:39:53 +0530  
-**🏦 Bank:** AXIS  
-
-**📝 Summary:** Central government employees are awaiting the 8th Pay Commission recommendations, expected by May 2027.
 
 ---
 
@@ -222,7 +231,18 @@
 
 ---
 
-#### 2. [Up to ₹100 Instant Discount on Fuel Purchases at Select IOCL Petrol Pumps With Visa Credit Cards](https://cardinsider.com/blog/visa-100-fuel-discount-iocl-offer/)
+#### 2. [Earn Up to 20% Rewards on International Spends with Your Visa Credit Card](https://cardinsider.com/blog/rewards-international-spends-visa-power-travel/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 07 Dec 2026 09:30:54 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** Your Visa Credit Card  
+
+**📝 Summary:** There have hardly been any offers as rewarding as the Visa Power Travel offer in recent times.
+
+---
+
+#### 3. [Up to ₹100 Instant Discount on Fuel Purchases at Select IOCL Petrol Pumps With Visa Credit Cards](https://cardinsider.com/blog/visa-100-fuel-discount-iocl-offer/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 03 Dec 2026 11:20:48 +0000  
@@ -235,7 +255,7 @@
 
 ---
 
-#### 3. [Should you fly Business Class or stick to Premium Economy? Which is worth the extra cost?](https://economictimes.indiatimes.com/wealth/spend/should-you-fly-business-class-or-stick-to-premium-economy-which-is-worth-the-extra-cost/slideshow/136439758.cms)
+#### 4. [Should you fly Business Class or stick to Premium Economy? Which is worth the extra cost?](https://economictimes.indiatimes.com/wealth/spend/should-you-fly-business-class-or-stick-to-premium-economy-which-is-worth-the-extra-cost/slideshow/136439758.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Fri, 04 Dec 2026 09:30:19 +0530  
@@ -245,7 +265,7 @@
 
 ---
 
-#### 4. [Why Do Travel Insurance Premiums Differ for Travellers on the Same Flight?](https://economictimes.indiatimes.com/wealth/insure/why-do-travel-insurance-premiums-differ-for-travellers-on-the-same-flight/articleshow/136429635.cms)
+#### 5. [Why Do Travel Insurance Premiums Differ for Travellers on the Same Flight?](https://economictimes.indiatimes.com/wealth/insure/why-do-travel-insurance-premiums-differ-for-travellers-on-the-same-flight/articleshow/136429635.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 03 Dec 2026 22:57:00 +0530  
