@@ -1,20 +1,8 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-09 03:23:38 IST
+**Last Updated:** 2026-12-09 20:08:59 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
-
-
-### 🏆 Best Card
-
-#### 1. [8th Pay Commission news: Will minimum pension rise from Rs 9,000 to Rs 45,000?](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-news-will-minimum-pension-rise-from-rs-9000-to-rs-45000/slideshow/136442686.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Fri, 04 Dec 2026 11:30:20 +0530  
-
-**📝 Summary:** The Bharat Pensioners’ Samaj (BPS) has recommended a minimum pension of Rs 45,000 in its memorandum submitted to the 8th Pay Commission.
-
----
 
 
 ### ⚠️ Devaluation
@@ -54,21 +42,6 @@
 **📝 Summary:** Axis Bank has devalued three of its popular credit cards – Axis Atlas, Axis Magnus and Axis Magnus for Burgundy – with major changes coming into effect from 2027.
 
 **🔄 Redemption:** The changes will impact accelerated reward earnings, Travel EDGE bookings, EDGE REWARD Points redemption, and annual fee waiver criteria
-
----
-
-#### 3. [Axis Magnus for Burgundy Credit Card Major Devaluation 2027](https://cardinsider.com/blog/axis-magnus-for-burgundy-credit-card-devaluation-2027/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Wed, 02 Dec 2026 06:30:36 +0000  
-**🏦 Bank:** AXIS  
-**💳 Card:** for Burgundy Credit Card  
-**💰 Reward:** 5X reward  
-**💵 Fee:** ₹30  
-
-**📝 Summary:** The Axis Magnus for Burgundy Credit Card has long been the go-to choice for high-net-worth individuals looking for a premium credit card.
-
-**🔄 Redemption:** These changes will impact accelerated reward earnings, Travel EDGE bookings, miles transfer ratios, annual transfer limits, and the way cardholders can redeem their accumulated EDGE REWARD Points
 
 ---
 
@@ -112,21 +85,21 @@
 
 ---
 
-#### 4. [Panathur property prices jump 69%: Is East Bengaluru becoming the next luxury housing hotspot?](https://economictimes.indiatimes.com/wealth/real-estate/panathur-property-prices-jump-69-is-east-bengaluru-becoming-the-next-luxury-housing-hotspot/slideshow/136552032.cms)
+#### 4. [Market crashes: How panic selling can destroy your mutual fund returns](https://economictimes.indiatimes.com/wealth/invest/market-crashes-how-panic-selling-can-destroy-your-mutual-fund-returns/slideshow/136583212.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Tue, 08 Dec 2026 12:53:22 +0530  
+**📅 Published:** Wed, 09 Dec 2026 12:08:31 +0530  
 
-**📝 Summary:** Panathur property prices have surged nearly 69% since 2021.
+**📝 Summary:** Which overseas mutual funds are open for investment in India in December 2026.
 
 ---
 
-#### 5. [I plan to sell my Rs 21.8 lakh 2BHK flat in Malad West. How to save LTCG tax?](https://economictimes.indiatimes.com/wealth/tax/i-plan-to-sell-my-rs-21-8-lakh-2bhk-flat-in-malad-west-how-to-save-ltcg-tax/articleshow/136551675.cms)
+#### 5. [Warren Buffett: 3 timeless investing lessons to avoid costly mistakes &amp; build wealth](https://economictimes.indiatimes.com/wealth/invest/warren-buffett-3-timeless-investing-lessons-to-avoid-costly-mistakes-build-wealth/slideshow/136581646.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Tue, 08 Dec 2026 12:48:09 +0530  
+**📅 Published:** Wed, 09 Dec 2026 11:19:12 +0530  
 
-**📝 Summary:** ET Wealth Reader's Query: I bought a 2-BHK flat in 2007 for Rs 21.
+**📝 Summary:** One of Buffett's biggest advantages was that nobody could force him to sell investments during a market crisis.
 
 ---
 
@@ -212,7 +185,18 @@
 
 ---
 
-#### 2. [Air India Maharaja Club Partners with American Express – Convert Membership Rewards Points into Maharaja Points](https://cardinsider.com/blog/air-india-american-express-points-transfer/)
+#### 2. [Delhi Airport T3 Domestic Arrival Lounge Review](https://cardinsider.com/blog/delhi-airport-t3-domestic-arrival-lounge-review/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Wed, 09 Dec 2026 11:30:18 +0000  
+**🏦 Bank:** AXIS  
+**💳 Card:** explore which credit card  
+
+**📝 Summary:** Small, comfortable, and extremely popular, the Arrival Lounge at Delhi Airport is one of the most sought-after lounges in the country.
+
+---
+
+#### 3. [Air India Maharaja Club Partners with American Express – Convert Membership Rewards Points into Maharaja Points](https://cardinsider.com/blog/air-india-american-express-points-transfer/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Tue, 08 Dec 2026 10:45:36 +0000  
@@ -225,7 +209,7 @@
 
 ---
 
-#### 3. [Earn Up to 20% Rewards on International Spends with Your Visa Credit Card](https://cardinsider.com/blog/rewards-international-spends-visa-power-travel/)
+#### 4. [Earn Up to 20% Rewards on International Spends with Your Visa Credit Card](https://cardinsider.com/blog/rewards-international-spends-visa-power-travel/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Mon, 07 Dec 2026 09:30:54 +0000  
@@ -236,7 +220,7 @@
 
 ---
 
-#### 4. [Up to ₹100 Instant Discount on Fuel Purchases at Select IOCL Petrol Pumps With Visa Credit Cards](https://cardinsider.com/blog/visa-100-fuel-discount-iocl-offer/)
+#### 5. [Up to ₹100 Instant Discount on Fuel Purchases at Select IOCL Petrol Pumps With Visa Credit Cards](https://cardinsider.com/blog/visa-100-fuel-discount-iocl-offer/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 03 Dec 2026 11:20:48 +0000  
