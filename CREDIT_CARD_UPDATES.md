@@ -1,49 +1,8 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-09 20:08:59 IST
+**Last Updated:** 2026-12-10 13:31:51 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
-
-
-### ⚠️ Devaluation
-
-#### 1. [BOBCARD Credit Card Devaluation: 7 Major Changes Coming Into Effect From January 5, 2027](https://cardinsider.com/blog/bobcard-credit-card-changes-january-2027/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 07 Dec 2026 09:00:40 +0000  
-**🏦 Bank:** AU  
-**💳 Card:** Rajat Gaur
- Credit card  
-**💵 Fee:** ₹100  
-
-**📝 Summary:** Credit card devaluations and benefit revisions have become the norm these days, with new changes being announced almost every other day.
-
-**✨ Benefits:** Milestone Benefit
-
-**🔄 Redemption:** While the list of revisions may seem extensive, most are relatively general changes, including higher card replacement charges and the introduction of a reward redemption fee
-
-**💡 Optimization Tips:**
-
-- One such change is the revised reward point calculation method, under which eligible transaction amounts will now be rounded down to the nearest lower multiple of ₹100 instead of being considered at their full transaction value
-- Instead of calculating reward points on the entire transaction value, the bank will round down the transaction amount to the nearest lower multiple of ₹100
-- Currently, transactions are rounded up to the next multiple of ₹150
-
----
-
-#### 2. [Axis Magnus Credit Card Devaluation 2027: Major Changes Announced](https://cardinsider.com/blog/axis-magnus-credit-card-devaluation-2027/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Wed, 02 Dec 2026 11:00:13 +0000  
-**🏦 Bank:** AXIS  
-**💳 Card:** Axis Magnus Credit Card  
-**💰 Reward:** 5X reward  
-**💵 Fee:** ₹200  
-
-**📝 Summary:** Axis Bank has devalued three of its popular credit cards – Axis Atlas, Axis Magnus and Axis Magnus for Burgundy – with major changes coming into effect from 2027.
-
-**🔄 Redemption:** The changes will impact accelerated reward earnings, Travel EDGE bookings, EDGE REWARD Points redemption, and annual fee waiver criteria
-
----
 
 
 ### 📰 General Updates
@@ -74,32 +33,77 @@
 
 ---
 
-#### 3. [Spend ₹2 Lakh on Your ICICI Visa Credit Card for a Chance to Meet Shah Rukh Khan](https://cardinsider.com/blog/icici-bank-visa-credit-card-shah-rukh-khan-offer/)
+#### 3. [Gold and silver rate today (December 10, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold &amp; Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq](https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rate-today-december-10-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/slideshow/136614933.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 10 Dec 2026 12:49:36 +0530  
+
+**📝 Summary:** Gold prices increased today (Thursday, December 10,2026) across major jewellers compared to Wednesday’s rate.
+
+---
+
+#### 4. [How investors &amp; traders read stocks with Bajaj Broking AI Insights](https://economictimes.indiatimes.com/wealth/invest/how-investors-traders-read-stocks-with-bajaj-broking-ai-insights/articleshow/136612499.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 10 Dec 2026 11:32:31 +0530  
+
+**📝 Summary:** Bajaj Broking's AI Insights serves as a comprehensive hub for both investors and traders, consolidating essential information on a single stock page.
+
+---
+
+#### 5. [EPF corpus of ₹25 lakh to ₹1 crore: How much monthly income can you get for 20, 25 and 30 years?](https://economictimes.indiatimes.com/wealth/save/epf-corpus-of-25-lakh-to-1-crore-how-much-monthly-income-can-you-get-for-20-25-and-30-years/slideshow/136612565.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 10 Dec 2026 11:27:56 +0530  
+
+**📝 Summary:** Do you have an EPF retirement corpus of Rs 25 lakh and want to convert it into a regular income source after retirement.
+
+---
+
+
+### 🎁 New Offer
+
+#### 1. [PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time](https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/)
 
 **📡 Source:** Cardinsider  
-**📅 Published:** Thu, 03 Dec 2026 11:30:19 +0000  
-**🏦 Bank:** ICICI  
-**💳 Card:** ICICI Visa Credit Card  
+**📅 Published:** Thu, 10 Dec 2026 10:30:41 +0000  
+**🏦 Bank:** HDFC  
+**💳 Card:** and Ultimo Credit Card  
+**💵 Fee:** ₹499  
 
-**📝 Summary:** ICICI Bank, in partnership with Visa, has introduced an exciting campaign for eligible ICICI Bank Visa Credit Cardholders, offering them a chance to meet Bollywood superstar Shah Rukh Khan or atten...
+**📝 Summary:** PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available w...
 
----
+**✨ Benefits:** Lounge Access, Complimentary
 
-#### 4. [Market crashes: How panic selling can destroy your mutual fund returns](https://economictimes.indiatimes.com/wealth/invest/market-crashes-how-panic-selling-can-destroy-your-mutual-fund-returns/slideshow/136583212.cms)
+**💡 Optimization Tips:**
 
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 09 Dec 2026 12:08:31 +0530  
-
-**📝 Summary:** Which overseas mutual funds are open for investment in India in December 2026.
+- Our recommendation would be the PhonePe HDFC Ultimo Credit Card, especially for users who can maximize its monthly reward caps
 
 ---
 
-#### 5. [Warren Buffett: 3 timeless investing lessons to avoid costly mistakes &amp; build wealth](https://economictimes.indiatimes.com/wealth/invest/warren-buffett-3-timeless-investing-lessons-to-avoid-costly-mistakes-build-wealth/slideshow/136581646.cms)
+#### 2. [Axis Bank Grab Deals Offers – January 2027](https://cardinsider.com/blog/axis-bank-grab-deals/)
 
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 09 Dec 2026 11:19:12 +0530  
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 10 Dec 2026 09:05:25 +0000  
+**🏦 Bank:** HDFC  
+**💳 Card:** debit and credit card  
+**💰 Reward:** 5% cashback  
 
-**📝 Summary:** One of Buffett's biggest advantages was that nobody could force him to sell investments during a market crisis.
+**📝 Summary:** Axis Bank has an online shopping portal for its customers.
+
+---
+
+#### 3. [Axis Bank Now Offering My Zone Credit Card as LifeTime Free](https://cardinsider.com/blog/axis-bank-is-now-offering-my-zone-credit-card-as-lifetime-free/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 10 Dec 2026 09:00:02 +0000  
+**🏦 Bank:** AXIS  
+**💳 Card:** My Zone Credit Card  
+**💵 Fee:** ₹500  
+
+**📝 Summary:** The My Zone Credit Card issued by Axis Bank is one of the most popular cards in India in the basic category.
+
+**✨ Benefits:** Lounge Access
 
 ---
 
@@ -185,7 +189,18 @@
 
 ---
 
-#### 2. [Delhi Airport T3 Domestic Arrival Lounge Review](https://cardinsider.com/blog/delhi-airport-t3-domestic-arrival-lounge-review/)
+#### 2. [10% Discount on Klook Bookings with AU Bank Credit Cards](https://cardinsider.com/blog/au-bank-credit-card-klook-discount/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 10 Dec 2026 09:20:03 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** AU Bank Credit Card  
+
+**📝 Summary:** AU Bank credit cardholders can save on their travel bookings through Klook, a platform offering travel activities, tourist attractions, transportation, and experiences across popular destinations w...
+
+---
+
+#### 3. [Delhi Airport T3 Domestic Arrival Lounge Review](https://cardinsider.com/blog/delhi-airport-t3-domestic-arrival-lounge-review/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Wed, 09 Dec 2026 11:30:18 +0000  
@@ -196,7 +211,7 @@
 
 ---
 
-#### 3. [Air India Maharaja Club Partners with American Express – Convert Membership Rewards Points into Maharaja Points](https://cardinsider.com/blog/air-india-american-express-points-transfer/)
+#### 4. [Air India Maharaja Club Partners with American Express – Convert Membership Rewards Points into Maharaja Points](https://cardinsider.com/blog/air-india-american-express-points-transfer/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Tue, 08 Dec 2026 10:45:36 +0000  
@@ -206,30 +221,6 @@
 **📝 Summary:** While American Express credit cards have been dominating everyone&#8217;s timelines and conversations recently, unfortunately, most of the attention has been for the wrong reasons.
 
 **🔄 Redemption:** From the Membership Rewards points fiasco to several changes affecting how cardholders earn and redeem rewards, it has been a rather eventful period for Amex customers
-
----
-
-#### 4. [Earn Up to 20% Rewards on International Spends with Your Visa Credit Card](https://cardinsider.com/blog/rewards-international-spends-visa-power-travel/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 07 Dec 2026 09:30:54 +0000  
-**🏦 Bank:** AU  
-**💳 Card:** Your Visa Credit Card  
-
-**📝 Summary:** There have hardly been any offers as rewarding as the Visa Power Travel offer in recent times.
-
----
-
-#### 5. [Up to ₹100 Instant Discount on Fuel Purchases at Select IOCL Petrol Pumps With Visa Credit Cards](https://cardinsider.com/blog/visa-100-fuel-discount-iocl-offer/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 03 Dec 2026 11:20:48 +0000  
-**🏦 Bank:** AU  
-**💳 Card:** With Visa Credit Card  
-
-**📝 Summary:** Visa has been coming up with new and rewarding offers for cardholders for quite some time now.
-
-**🔄 Redemption:** Follow these steps to redeem the offer: The offer is applicable only on contactless card transactions
 
 ---
 
@@ -250,22 +241,6 @@
 **💡 Optimization Tips:**
 
 - Helping Indians pick the right credit cards, maximize rewards, and travel in style for less using points and miles
-
----
-
-#### 2. [HSBC Credit Cards Now Support Apple Pay in India](https://cardinsider.com/blog/hsbc-credit-cards-apple-pay-india/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Wed, 02 Dec 2026 07:01:18 +0000  
-**🏦 Bank:** AXIS  
-**💳 Card:** and HSBC credit card  
-
-**📝 Summary:** Apple Pay support in India is gradually expanding, and HSBC credit cardholders are the latest to benefit from it.
-
-**💡 Optimization Tips:**
-
-- This could be particularly useful for customers participating in Visa Power Travel and those looking to maximize rewards on their international spending
-- This makes the overall payment experience more seamless while giving cardholders another way to maximize rewards on their international spending
 
 ---
 
