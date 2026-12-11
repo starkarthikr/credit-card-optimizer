@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-10 13:31:51 IST
+**Last Updated:** 2026-12-11 08:58:21 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -33,30 +33,31 @@
 
 ---
 
-#### 3. [Gold and silver rate today (December 10, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold &amp; Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq](https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rate-today-december-10-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/slideshow/136614933.cms)
+#### 3. [Gold rate today, December 11, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold &amp; Diamonds and Kalyan Jewellers](https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-11-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136648424.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 10 Dec 2026 12:49:36 +0530  
+**📅 Published:** Fri, 11 Dec 2026 13:52:43 +0530  
+**🏦 Bank:** CITI  
 
-**📝 Summary:** Gold prices increased today (Thursday, December 10,2026) across major jewellers compared to Wednesday’s rate.
+**📝 Summary:** Gold and silver rates decreased today (Friday, December 11, 2026) across brands and cities.
 
 ---
 
-#### 4. [How investors &amp; traders read stocks with Bajaj Broking AI Insights](https://economictimes.indiatimes.com/wealth/invest/how-investors-traders-read-stocks-with-bajaj-broking-ai-insights/articleshow/136612499.cms)
+#### 4. [Overseas mutual funds in India: 10 funds open for investment, returns and SIP limits](https://economictimes.indiatimes.com/wealth/invest/overseas-mutual-funds-in-india-10-funds-open-for-investment-returns-and-sip-limits/slideshow/136645830.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 10 Dec 2026 11:32:31 +0530  
+**📅 Published:** Fri, 11 Dec 2026 12:15:16 +0530  
 
-**📝 Summary:** Bajaj Broking's AI Insights serves as a comprehensive hub for both investors and traders, consolidating essential information on a single stock page.
+**📝 Summary:** Investing in overseas markets through Indian mutual funds has become difficult as several schemes have stopped accepting fresh investments after reaching regulatory limits on overseas exposure.
 
 ---
 
-#### 5. [EPF corpus of ₹25 lakh to ₹1 crore: How much monthly income can you get for 20, 25 and 30 years?](https://economictimes.indiatimes.com/wealth/save/epf-corpus-of-25-lakh-to-1-crore-how-much-monthly-income-can-you-get-for-20-25-and-30-years/slideshow/136612565.cms)
+#### 5. [Market crashes: What investors who panic-sold lost and those who stayed invested gained](https://economictimes.indiatimes.com/wealth/invest/market-crashes-what-investors-who-panic-sold-lost-and-those-who-stayed-invested-gained/slideshow/136645470.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 10 Dec 2026 11:27:56 +0530  
+**📅 Published:** Fri, 11 Dec 2026 12:04:20 +0530  
 
-**📝 Summary:** Do you have an EPF retirement corpus of Rs 25 lakh and want to convert it into a regular income source after retirement.
+**📝 Summary:** Market crashes can test even experienced investors.
 
 ---
 
@@ -74,10 +75,6 @@
 **📝 Summary:** PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available w...
 
 **✨ Benefits:** Lounge Access, Complimentary
-
-**💡 Optimization Tips:**
-
-- Our recommendation would be the PhonePe HDFC Ultimo Credit Card, especially for users who can maximize its monthly reward caps
 
 ---
 
