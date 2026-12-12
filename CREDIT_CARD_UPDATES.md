@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-11 08:58:21 IST
+**Last Updated:** 2026-12-12 05:22:00 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -64,7 +64,25 @@
 
 ### 🎁 New Offer
 
-#### 1. [PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time](https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/)
+#### 1. [IndiGo Partners with Amazon Prime – Get Complimentary Fast Forward Service on Flight Bookings](https://cardinsider.com/blog/indigo-amazon-prime-complimentary-fast-forward-offer/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Fri, 11 Dec 2026 08:45:06 +0000  
+**💳 Card:** credit card  
+
+**📝 Summary:** IndiGo has partnered with Amazon to offer additional travel benefits to Amazon Prime members.
+
+**✨ Benefits:** Complimentary
+
+**🔄 Redemption:** While BluChips have dynamic redemption rates, partnerships and additional perks like these help strengthen the overall loyalty ecosystem
+
+**💡 Optimization Tips:**
+
+- The unlimited usage feature is another advantage, as eligible members can use the benefit across multiple bookings while their Amazon Full Prime membership remains active
+
+---
+
+#### 2. [PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time](https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 10 Dec 2026 10:30:41 +0000  
@@ -78,7 +96,7 @@
 
 ---
 
-#### 2. [Axis Bank Grab Deals Offers – January 2027](https://cardinsider.com/blog/axis-bank-grab-deals/)
+#### 3. [Axis Bank Grab Deals Offers – January 2027](https://cardinsider.com/blog/axis-bank-grab-deals/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 10 Dec 2026 09:05:25 +0000  
@@ -90,7 +108,7 @@
 
 ---
 
-#### 3. [Axis Bank Now Offering My Zone Credit Card as LifeTime Free](https://cardinsider.com/blog/axis-bank-is-now-offering-my-zone-credit-card-as-lifetime-free/)
+#### 4. [Axis Bank Now Offering My Zone Credit Card as LifeTime Free](https://cardinsider.com/blog/axis-bank-is-now-offering-my-zone-credit-card-as-lifetime-free/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 10 Dec 2026 09:00:02 +0000  
@@ -186,7 +204,17 @@
 
 ---
 
-#### 2. [10% Discount on Klook Bookings with AU Bank Credit Cards](https://cardinsider.com/blog/au-bank-credit-card-klook-discount/)
+#### 2. [IndiGo Adds Qatar Airways as New Loyalty Partner (Earn Avios on IndiGo Flights)](https://cardinsider.com/blog/indigo-qatar-airways-partnership-earn-avios-on-indigo-flights/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Fri, 11 Dec 2026 09:00:26 +0000  
+**🏦 Bank:** AMERICAN EXPRESS  
+
+**📝 Summary:** It seems both Air India and IndiGo are adding new loyalty partners left, right and center.
+
+---
+
+#### 3. [10% Discount on Klook Bookings with AU Bank Credit Cards](https://cardinsider.com/blog/au-bank-credit-card-klook-discount/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 10 Dec 2026 09:20:03 +0000  
@@ -197,7 +225,7 @@
 
 ---
 
-#### 3. [Delhi Airport T3 Domestic Arrival Lounge Review](https://cardinsider.com/blog/delhi-airport-t3-domestic-arrival-lounge-review/)
+#### 4. [Delhi Airport T3 Domestic Arrival Lounge Review](https://cardinsider.com/blog/delhi-airport-t3-domestic-arrival-lounge-review/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Wed, 09 Dec 2026 11:30:18 +0000  
@@ -205,19 +233,6 @@
 **💳 Card:** explore which credit card  
 
 **📝 Summary:** Small, comfortable, and extremely popular, the Arrival Lounge at Delhi Airport is one of the most sought-after lounges in the country.
-
----
-
-#### 4. [Air India Maharaja Club Partners with American Express – Convert Membership Rewards Points into Maharaja Points](https://cardinsider.com/blog/air-india-american-express-points-transfer/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Tue, 08 Dec 2026 10:45:36 +0000  
-**🏦 Bank:** AMEX  
-**💳 Card:** American Express credit card  
-
-**📝 Summary:** While American Express credit cards have been dominating everyone&#8217;s timelines and conversations recently, unfortunately, most of the attention has been for the wrong reasons.
-
-**🔄 Redemption:** From the Membership Rewards points fiasco to several changes affecting how cardholders earn and redeem rewards, it has been a rather eventful period for Amex customers
 
 ---
 
