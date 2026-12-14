@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-13 12:09:19 IST
+**Last Updated:** 2026-12-14 07:26:43 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -22,42 +22,41 @@
 
 ---
 
-#### 2. [Yes Bank Credit Cards Spend-Based Offers – Up to 3,000 Bonus Yes Rewardz Points](https://cardinsider.com/blog/yes-bank-credit-cards-bonus-yes-rewardz-points-offer/)
+#### 2. [Which retirement planning app companies in India are the largest? See the top 25](https://economictimes.indiatimes.com/wealth/plan/which-retirement-planning-app-companies-in-india-are-the-largest-see-the-top-25/slideshow/136717955.cms)
 
-**📡 Source:** Cardinsider  
-**📅 Published:** Tue, 08 Dec 2026 12:00:00 +0000  
-**🏦 Bank:** YES BANK  
-**💳 Card:** Yes Bank Credit Card  
+**📡 Source:** Economic Times  
+**📅 Published:** Mon, 14 Dec 2026 11:57:28 +0530  
 
-**📝 Summary:** Continuing its recent trend of innovating with cards and coming up with exciting offers, Yes Bank has introduced another lucrative deal for its existing credit card customers.
+**📝 Summary:** India has 214 companies that fit the retirement planning app description.
 
 ---
 
-#### 3. [Gold rate today, December 11, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold &amp; Diamonds and Kalyan Jewellers](https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-11-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136648424.cms)
+#### 3. [SBI RuPay debit card charges revised: Who will pay up to ₹1,200 annually from January 2027?](https://economictimes.indiatimes.com/wealth/save/sbi-rupay-debit-card-charges-revised-who-will-pay-up-to-1200-annually-from-january-2027/slideshow/136717718.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Fri, 11 Dec 2026 13:52:43 +0530  
-**🏦 Bank:** CITI  
+**📅 Published:** Mon, 14 Dec 2026 11:48:56 +0530  
+**🏦 Bank:** SBI  
+**💳 Card:** debit card  
 
-**📝 Summary:** Gold and silver rates decreased today (Friday, December 11, 2026) across brands and cities.
+**📝 Summary:** State Bank of India (SBI) has proposed changes to the Annual Maintenance Charges (AMC) for select RuPay debit cardholders.
 
 ---
 
-#### 4. [Overseas mutual funds in India: 10 funds open for investment, returns and SIP limits](https://economictimes.indiatimes.com/wealth/invest/overseas-mutual-funds-in-india-10-funds-open-for-investment-returns-and-sip-limits/slideshow/136645830.cms)
+#### 4. [8th Pay Commission latest news: Could Level 9 employees get over Rs 30k HRA? Check estimates for Levels 7-10](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-latest-news-could-level-9-employees-get-over-rs-30k-hra-check-estimates-for-levels-7-10/slideshow/136715943.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Fri, 11 Dec 2026 12:15:16 +0530  
+**📅 Published:** Mon, 14 Dec 2026 10:23:35 +0530  
 
-**📝 Summary:** Investing in overseas markets through Indian mutual funds has become difficult as several schemes have stopped accepting fresh investments after reaching regulatory limits on overseas exposure.
+**📝 Summary:** House rent allowance (HRA) could increase substantially under the 8th Pay Commission, depending on the fitment factor approved by the government.
 
 ---
 
-#### 5. [Market crashes: What investors who panic-sold lost and those who stayed invested gained](https://economictimes.indiatimes.com/wealth/invest/market-crashes-what-investors-who-panic-sold-lost-and-those-who-stayed-invested-gained/slideshow/136645470.cms)
+#### 5. [Wedding gift tax rules 2026: What's tax-free for couples?](https://economictimes.indiatimes.com/wealth/save/wedding-gift-tax-rules-2026-whats-tax-free-for-couples/slideshow/136715670.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Fri, 11 Dec 2026 12:04:20 +0530  
+**📅 Published:** Mon, 14 Dec 2026 10:05:55 +0530  
 
-**📝 Summary:** Market crashes can test even experienced investors.
+**📝 Summary:** Cash, gold, shares, a car or even a house: wedding gifts can be valuable.
 
 ---
 
@@ -204,7 +203,22 @@
 
 ---
 
-#### 2. [IndiGo Adds Qatar Airways as New Loyalty Partner (Earn Avios on IndiGo Flights)](https://cardinsider.com/blog/indigo-qatar-airways-partnership-earn-avios-on-indigo-flights/)
+#### 2. [Get Free eSIMs with Visa and Mastercard Credit Cards for Your Next International Trip](https://cardinsider.com/blog/free-esims-visa-mastercard-credit-cards-international-travel/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 14 Dec 2026 04:30:57 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** and Mastercard Credit Card  
+
+**📝 Summary:** Those who frequently travel abroad know how quickly international roaming charges, global data packs, and other connectivity costs can add up.
+
+**✨ Benefits:** Complimentary
+
+**🔄 Redemption:** Follow these simple steps to check your eligibility and redeem your GigSky benefits through the app:
+
+---
+
+#### 3. [IndiGo Adds Qatar Airways as New Loyalty Partner (Earn Avios on IndiGo Flights)](https://cardinsider.com/blog/indigo-qatar-airways-partnership-earn-avios-on-indigo-flights/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Fri, 11 Dec 2026 09:00:26 +0000  
@@ -214,7 +228,7 @@
 
 ---
 
-#### 3. [10% Discount on Klook Bookings with AU Bank Credit Cards](https://cardinsider.com/blog/au-bank-credit-card-klook-discount/)
+#### 4. [10% Discount on Klook Bookings with AU Bank Credit Cards](https://cardinsider.com/blog/au-bank-credit-card-klook-discount/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 10 Dec 2026 09:20:03 +0000  
@@ -225,7 +239,7 @@
 
 ---
 
-#### 4. [Delhi Airport T3 Domestic Arrival Lounge Review](https://cardinsider.com/blog/delhi-airport-t3-domestic-arrival-lounge-review/)
+#### 5. [Delhi Airport T3 Domestic Arrival Lounge Review](https://cardinsider.com/blog/delhi-airport-t3-domestic-arrival-lounge-review/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Wed, 09 Dec 2026 11:30:18 +0000  
