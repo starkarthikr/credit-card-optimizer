@@ -1,8 +1,30 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-14 07:26:43 IST
+**Last Updated:** 2026-12-15 09:40:25 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
+
+
+### 💵 Annual Fee
+
+#### 1. [ITQ IndusInd Co-Branded Credit Card Launched for Travel Agencies](https://cardinsider.com/blog/itq-indusind-co-branded-credit-card-launched/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 14 Dec 2026 07:00:53 +0000  
+**🏦 Bank:** INDUSIND  
+**💳 Card:** The new credit card  
+**💵 Fee:** ₹1  
+
+**📝 Summary:** IndusInd Bank has launched the ITQ IndusInd Co-branded Credit Card, a business-focused credit card designed exclusively for travel agencies, consolidators and other businesses operating in the trav...
+
+**✨ Benefits:** Insurance
+
+**💡 Optimization Tips:**
+
+- The new credit card aims to simplify business payments by bringing multiple travel-related expenses under a single credit line
+- A key highlight of the card is its unified credit facility, which lets travel businesses manage multiple supplier payments without maintaining separate deposits or payment arrangements
+
+---
 
 
 ### 📰 General Updates
@@ -22,48 +44,57 @@
 
 ---
 
-#### 2. [Which retirement planning app companies in India are the largest? See the top 25](https://economictimes.indiatimes.com/wealth/plan/which-retirement-planning-app-companies-in-india-are-the-largest-see-the-top-25/slideshow/136717955.cms)
+#### 2. [I have resigned at 52. If I remain unemployed till 58 and retain my EPF corpus, will interest earned be taxable?](https://economictimes.indiatimes.com/wealth/tax/i-have-resigned-at-52-if-i-remain-unemployed-till-58-and-retain-my-epf-corpus-will-interest-earned-be-taxable/articleshow/136749595.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 14 Dec 2026 11:57:28 +0530  
+**📅 Published:** Tue, 15 Dec 2026 12:43:07 +0530  
 
-**📝 Summary:** India has 214 companies that fit the retirement planning app description.
+**📝 Summary:** ET Wealth Reader's Query: I am 52 and have resigned from a private organisation after 27 years of service.
 
 ---
 
-#### 3. [SBI RuPay debit card charges revised: Who will pay up to ₹1,200 annually from January 2027?](https://economictimes.indiatimes.com/wealth/save/sbi-rupay-debit-card-charges-revised-who-will-pay-up-to-1200-annually-from-january-2027/slideshow/136717718.cms)
+#### 3. [8th Pay Commission news: 5 salary and pension components that may change at 2.1, 2.25 and 2.57 fitment factors](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-news-5-salary-and-pension-components-that-may-change-at-2-1-2-25-and-2-57-fitment-factors/slideshow/136749360.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 14 Dec 2026 11:48:56 +0530  
-**🏦 Bank:** SBI  
-**💳 Card:** debit card  
+**📅 Published:** Tue, 15 Dec 2026 12:24:48 +0530  
 
-**📝 Summary:** State Bank of India (SBI) has proposed changes to the Annual Maintenance Charges (AMC) for select RuPay debit cardholders.
+**📝 Summary:** The 8th Pay Commission is expected to revise several components of central government employees' salaries and pensioners' payouts.
 
 ---
 
-#### 4. [8th Pay Commission latest news: Could Level 9 employees get over Rs 30k HRA? Check estimates for Levels 7-10](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-latest-news-could-level-9-employees-get-over-rs-30k-hra-check-estimates-for-levels-7-10/slideshow/136715943.cms)
+#### 4. [How can an SIP calculator help you plan your mutual fund investments?](https://economictimes.indiatimes.com/wealth/invest/how-can-an-sip-calculator-help-you-plan-your-mutual-fund-investments/articleshow/136748728.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 14 Dec 2026 10:23:35 +0530  
+**📅 Published:** Tue, 15 Dec 2026 12:13:33 +0530  
 
-**📝 Summary:** House rent allowance (HRA) could increase substantially under the 8th Pay Commission, depending on the fitment factor approved by the government.
+**📝 Summary:** Planning a major financial goal.
 
 ---
 
-#### 5. [Wedding gift tax rules 2026: What's tax-free for couples?](https://economictimes.indiatimes.com/wealth/save/wedding-gift-tax-rules-2026-whats-tax-free-for-couples/slideshow/136715670.cms)
+#### 5. [8th Pay Commission: Will employees get 18 months of arrears and up to 40% salary hike? 6 things ICRA estimates](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-will-employees-get-18-months-of-arrears-and-up-to-40-salary-hike-6-things-icra-estimates/slideshow/136747801.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 14 Dec 2026 10:05:55 +0530  
+**📅 Published:** Tue, 15 Dec 2026 11:18:00 +0530  
 
-**📝 Summary:** Cash, gold, shares, a car or even a house: wedding gifts can be valuable.
+**📝 Summary:** Central government employees and pensioners could receive 18 months of arrears when the 8th Pay Commission recommendations are implemented, according to rating agency ICRA.
 
 ---
 
 
 ### 🎁 New Offer
 
-#### 1. [IndiGo Partners with Amazon Prime – Get Complimentary Fast Forward Service on Flight Bookings](https://cardinsider.com/blog/indigo-amazon-prime-complimentary-fast-forward-offer/)
+#### 1. [Up to ₹10,000 Off on Air India Flight Bookings With American Express Credit Cards](https://cardinsider.com/blog/discount-air-india-american-express-credit-cards/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 14 Dec 2026 12:00:31 +0000  
+**🏦 Bank:** AMEX  
+**💳 Card:** American Express Credit Card  
+
+**📝 Summary:** For a limited time, American Express Credit Cardholders can enjoy up to ₹10,000 off on flight bookings with Air India.
+
+---
+
+#### 2. [IndiGo Partners with Amazon Prime – Get Complimentary Fast Forward Service on Flight Bookings](https://cardinsider.com/blog/indigo-amazon-prime-complimentary-fast-forward-offer/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Fri, 11 Dec 2026 08:45:06 +0000  
@@ -81,7 +112,7 @@
 
 ---
 
-#### 2. [PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time](https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/)
+#### 3. [PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time](https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Thu, 10 Dec 2026 10:30:41 +0000  
@@ -92,32 +123,6 @@
 **📝 Summary:** PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available w...
 
 **✨ Benefits:** Lounge Access, Complimentary
-
----
-
-#### 3. [Axis Bank Grab Deals Offers – January 2027](https://cardinsider.com/blog/axis-bank-grab-deals/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 10 Dec 2026 09:05:25 +0000  
-**🏦 Bank:** HDFC  
-**💳 Card:** debit and credit card  
-**💰 Reward:** 5% cashback  
-
-**📝 Summary:** Axis Bank has an online shopping portal for its customers.
-
----
-
-#### 4. [Axis Bank Now Offering My Zone Credit Card as LifeTime Free](https://cardinsider.com/blog/axis-bank-is-now-offering-my-zone-credit-card-as-lifetime-free/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 10 Dec 2026 09:00:02 +0000  
-**🏦 Bank:** AXIS  
-**💳 Card:** My Zone Credit Card  
-**💵 Fee:** ₹500  
-
-**📝 Summary:** The My Zone Credit Card issued by Axis Bank is one of the most popular cards in India in the basic category.
-
-**✨ Benefits:** Lounge Access
 
 ---
 
@@ -236,17 +241,6 @@
 **💳 Card:** AU Bank Credit Card  
 
 **📝 Summary:** AU Bank credit cardholders can save on their travel bookings through Klook, a platform offering travel activities, tourist attractions, transportation, and experiences across popular destinations w...
-
----
-
-#### 5. [Delhi Airport T3 Domestic Arrival Lounge Review](https://cardinsider.com/blog/delhi-airport-t3-domestic-arrival-lounge-review/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Wed, 09 Dec 2026 11:30:18 +0000  
-**🏦 Bank:** AXIS  
-**💳 Card:** explore which credit card  
-
-**📝 Summary:** Small, comfortable, and extremely popular, the Arrival Lounge at Delhi Airport is one of the most sought-after lounges in the country.
 
 ---
 
