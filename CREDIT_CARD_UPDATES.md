@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-16 05:40:28 IST
+**Last Updated:** 2026-12-16 16:49:23 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -44,7 +44,27 @@
 
 ---
 
-#### 2. [Saving tax through family? 9 mistakes involving spouse, parents and children that can trigger income tax notices](https://economictimes.indiatimes.com/wealth/tax/saving-tax-through-family-9-mistakes-involving-spouse-parents-and-children-that-can-trigger-income-tax-notices/slideshow/136778642.cms)
+#### 2. [Contra mutual funds are making a comeback: 5 things investors must check before investing](https://economictimes.indiatimes.com/wealth/invest/contra-mutual-funds-are-making-a-comeback-5-things-investors-must-check-before-investing/slideshow/136781630.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Wed, 16 Dec 2026 12:56:59 +0530  
+**🏦 Bank:** AU  
+
+**📝 Summary:** Several mutual fund houses are launching contra schemes, betting that stocks ignored by the market today could become tomorrow's winners.
+
+---
+
+#### 3. [SCSS vs senior citizen FD: How much quarterly interest will Rs 30 lakh earn in 5 years?](https://economictimes.indiatimes.com/wealth/invest/scss-vs-senior-citizen-fd-how-much-quarterly-interest-will-rs-30-lakh-earn-in-5-years/slideshow/136778906.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Wed, 16 Dec 2026 11:10:15 +0530  
+**🏦 Bank:** CITI  
+
+**📝 Summary:** Senior citizens looking to invest Rs 30 lakh for five years and receive quarterly interest income can consider the Senior Citizens' Savings Scheme (SCSS) and bank fixed deposits (FDs).
+
+---
+
+#### 4. [Saving tax through family? 9 mistakes involving spouse, parents and children that can trigger income tax notices](https://economictimes.indiatimes.com/wealth/tax/saving-tax-through-family-9-mistakes-involving-spouse-parents-and-children-that-can-trigger-income-tax-notices/slideshow/136778642.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Wed, 16 Dec 2026 10:55:40 +0530  
@@ -54,30 +74,12 @@
 
 ---
 
-#### 3. [FIIs pour record $17.3 billion into Indian stocks: What changed?](https://economictimes.indiatimes.com/wealth/invest/fii-record-inflows-indian-stock-market-november-2026/slideshow/136776868.cms)
+#### 5. [FIIs pour record $17.3 billion into Indian stocks: What changed?](https://economictimes.indiatimes.com/wealth/invest/fii-record-inflows-indian-stock-market-november-2026/slideshow/136776868.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Wed, 16 Dec 2026 09:09:37 +0530  
 
 **📝 Summary:** FIIs invested a record $17.
-
----
-
-#### 4. [Retirement corpus calculator: Do you really need Rs 1 crore? 5 formulas to calculate your target](https://economictimes.indiatimes.com/wealth/plan/retirement-corpus-calculator-do-you-really-need-rs-1-crore-5-formulas-to-calculate-your-target/slideshow/136754740.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Tue, 15 Dec 2026 15:58:42 +0530  
-
-**📝 Summary:** How much money will I need for retirement.
-
----
-
-#### 5. [I have resigned at 52. If I remain unemployed till 58 and retain my EPF corpus, will interest earned be taxable?](https://economictimes.indiatimes.com/wealth/tax/i-have-resigned-at-52-if-i-remain-unemployed-till-58-and-retain-my-epf-corpus-will-interest-earned-be-taxable/articleshow/136749595.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Tue, 15 Dec 2026 12:43:07 +0530  
-
-**📝 Summary:** ET Wealth Reader's Query: I am 52 and have resigned from a private organisation after 27 years of service.
 
 ---
 

@@ -200,6 +200,46 @@
   },
   {
     "source": "Cardinsider",
+    "title": "50% Cashback on Forex Markup Fees for IndusInd Bank Credit Cards",
+    "link": "https://cardinsider.com/blog/indusind-bank-credit-card-forex-cashback/",
+    "published": "Wed, 16 Dec 2026 12:05:45 +0000",
+    "summary": "IndusInd Bank is offering 50% cashback on forex markup fees charged on international transactions made using its credit cards.",
+    "card_info": {
+      "card_name": "IndusInd Bank Credit Card",
+      "bank": "INDUSIND",
+      "offer_type": null,
+      "cashback_rate": "50% Cashback",
+      "annual_fee": "₹2",
+      "reward_rate": null,
+      "benefits": [],
+      "optimization_tips": [],
+      "redemption_info": null,
+      "category": "Reward Points"
+    }
+  },
+  {
+    "source": "Cardinsider",
+    "title": "Earn Up to 250 EDGE Reward Points With Axis Bank Credit Card Bill Payment Offer",
+    "link": "https://cardinsider.com/blog/axis-bank-credit-card-bill-payment-offer/",
+    "published": "Wed, 16 Dec 2026 11:55:04 +0000",
+    "summary": "One expense that is common to almost every household, yet surprisingly difficult to earn rewards on, is utility bill payments.",
+    "card_info": {
+      "card_name": "Axis Bank Credit Card",
+      "bank": "AXIS",
+      "offer_type": null,
+      "cashback_rate": null,
+      "annual_fee": null,
+      "reward_rate": null,
+      "benefits": [],
+      "optimization_tips": [
+        "The monthly cap is 250 points or miles, but customers with multiple eligible cards can participate separately on each card, subject to the offer terms"
+      ],
+      "redemption_info": null,
+      "category": "Reward Points"
+    }
+  },
+  {
+    "source": "Cardinsider",
     "title": "HDFC Bank SmartBuy Credit Card Offers",
     "link": "https://cardinsider.com/blog/hdfc-bank-smartbuy-rewards-program-offers/",
     "published": "Tue, 15 Dec 2026 07:30:46 +0000",
@@ -410,35 +450,14 @@
     }
   },
   {
-    "source": "Cardinsider",
-    "title": "Up to 20X MR Points With American Express Reward Xcelerator – January 2027",
-    "link": "https://cardinsider.com/blog/amex-launches-reward-xcelerator-program-earn-20x-10x-rps/",
-    "published": "Thu, 10 Dec 2026 09:10:41 +0000",
-    "summary": "American Express has just introduced its Reward Xcelerator program in India, offering great shopping rewards.",
+    "source": "Economic Times",
+    "title": "Contra mutual funds are making a comeback: 5 things investors must check before investing",
+    "link": "https://economictimes.indiatimes.com/wealth/invest/contra-mutual-funds-are-making-a-comeback-5-things-investors-must-check-before-investing/slideshow/136781630.cms",
+    "published": "Wed, 16 Dec 2026 12:56:59 +0530",
+    "summary": "Several mutual fund houses are launching contra schemes, betting that stocks ignored by the market today could become tomorrow's winners.",
     "card_info": {
-      "card_name": "American Express Credit Card",
-      "bank": "AMEX",
-      "offer_type": null,
-      "cashback_rate": null,
-      "annual_fee": null,
-      "reward_rate": null,
-      "benefits": [],
-      "optimization_tips": [
-        "It can be considered an upgraded and more premium version of the Rewards Multiplier"
-      ],
-      "redemption_info": null,
-      "category": "Reward Points"
-    }
-  },
-  {
-    "source": "Cardinsider",
-    "title": "ICICI Bank iShop Rewards Portal January 2027 Update",
-    "link": "https://cardinsider.com/blog/icici-bank-ishop-rewards-portal/",
-    "published": "Thu, 10 Dec 2026 09:07:52 +0000",
-    "summary": "ICICI Bank has launched its own rewards portal called iShop Rewards 360.",
-    "card_info": {
-      "card_name": "ICICI Bank Credit Card",
-      "bank": "HDFC",
+      "card_name": null,
+      "bank": "AU",
       "offer_type": null,
       "cashback_rate": null,
       "annual_fee": null,
@@ -446,7 +465,26 @@
       "benefits": [],
       "optimization_tips": [],
       "redemption_info": null,
-      "category": "Reward Points"
+      "category": "General Updates"
+    }
+  },
+  {
+    "source": "Economic Times",
+    "title": "SCSS vs senior citizen FD: How much quarterly interest will Rs 30 lakh earn in 5 years?",
+    "link": "https://economictimes.indiatimes.com/wealth/invest/scss-vs-senior-citizen-fd-how-much-quarterly-interest-will-rs-30-lakh-earn-in-5-years/slideshow/136778906.cms",
+    "published": "Wed, 16 Dec 2026 11:10:15 +0530",
+    "summary": "Senior citizens looking to invest Rs 30 lakh for five years and receive quarterly interest income can consider the Senior Citizens' Savings Scheme (SCSS) and bank fixed deposits (FDs).",
+    "card_info": {
+      "card_name": null,
+      "bank": "CITI",
+      "offer_type": null,
+      "cashback_rate": null,
+      "annual_fee": null,
+      "reward_rate": null,
+      "benefits": [],
+      "optimization_tips": [],
+      "redemption_info": null,
+      "category": "General Updates"
     }
   },
   {
@@ -686,44 +724,6 @@
     "card_info": {
       "card_name": "debit card",
       "bank": "SBI",
-      "offer_type": null,
-      "cashback_rate": null,
-      "annual_fee": null,
-      "reward_rate": null,
-      "benefits": [],
-      "optimization_tips": [],
-      "redemption_info": null,
-      "category": "General Updates"
-    }
-  },
-  {
-    "source": "Economic Times",
-    "title": "8th Pay Commission latest news: Could Level 9 employees get over Rs 30k HRA? Check estimates for Levels 7-10",
-    "link": "https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-latest-news-could-level-9-employees-get-over-rs-30k-hra-check-estimates-for-levels-7-10/slideshow/136715943.cms",
-    "published": "Mon, 14 Dec 2026 10:23:35 +0530",
-    "summary": "House rent allowance (HRA) could increase substantially under the 8th Pay Commission, depending on the fitment factor approved by the government.",
-    "card_info": {
-      "card_name": null,
-      "bank": null,
-      "offer_type": null,
-      "cashback_rate": null,
-      "annual_fee": null,
-      "reward_rate": null,
-      "benefits": [],
-      "optimization_tips": [],
-      "redemption_info": null,
-      "category": "General Updates"
-    }
-  },
-  {
-    "source": "Economic Times",
-    "title": "Wedding gift tax rules 2026: What's tax-free for couples?",
-    "link": "https://economictimes.indiatimes.com/wealth/save/wedding-gift-tax-rules-2026-whats-tax-free-for-couples/slideshow/136715670.cms",
-    "published": "Mon, 14 Dec 2026 10:05:55 +0530",
-    "summary": "Cash, gold, shares, a car or even a house: wedding gifts can be valuable.",
-    "card_info": {
-      "card_name": null,
-      "bank": null,
       "offer_type": null,
       "cashback_rate": null,
       "annual_fee": null,
