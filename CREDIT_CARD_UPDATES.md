@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-15 09:40:25 IST
+**Last Updated:** 2026-12-16 05:40:28 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -44,39 +44,40 @@
 
 ---
 
-#### 2. [I have resigned at 52. If I remain unemployed till 58 and retain my EPF corpus, will interest earned be taxable?](https://economictimes.indiatimes.com/wealth/tax/i-have-resigned-at-52-if-i-remain-unemployed-till-58-and-retain-my-epf-corpus-will-interest-earned-be-taxable/articleshow/136749595.cms)
+#### 2. [Saving tax through family? 9 mistakes involving spouse, parents and children that can trigger income tax notices](https://economictimes.indiatimes.com/wealth/tax/saving-tax-through-family-9-mistakes-involving-spouse-parents-and-children-that-can-trigger-income-tax-notices/slideshow/136778642.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Wed, 16 Dec 2026 10:55:40 +0530  
+**🏦 Bank:** AU  
+
+**📝 Summary:** Transferring money to your spouse, gifting investments to parents or paying rent to family members can help optimise taxes.
+
+---
+
+#### 3. [FIIs pour record $17.3 billion into Indian stocks: What changed?](https://economictimes.indiatimes.com/wealth/invest/fii-record-inflows-indian-stock-market-november-2026/slideshow/136776868.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Wed, 16 Dec 2026 09:09:37 +0530  
+
+**📝 Summary:** FIIs invested a record $17.
+
+---
+
+#### 4. [Retirement corpus calculator: Do you really need Rs 1 crore? 5 formulas to calculate your target](https://economictimes.indiatimes.com/wealth/plan/retirement-corpus-calculator-do-you-really-need-rs-1-crore-5-formulas-to-calculate-your-target/slideshow/136754740.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Tue, 15 Dec 2026 15:58:42 +0530  
+
+**📝 Summary:** How much money will I need for retirement.
+
+---
+
+#### 5. [I have resigned at 52. If I remain unemployed till 58 and retain my EPF corpus, will interest earned be taxable?](https://economictimes.indiatimes.com/wealth/tax/i-have-resigned-at-52-if-i-remain-unemployed-till-58-and-retain-my-epf-corpus-will-interest-earned-be-taxable/articleshow/136749595.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Tue, 15 Dec 2026 12:43:07 +0530  
 
 **📝 Summary:** ET Wealth Reader's Query: I am 52 and have resigned from a private organisation after 27 years of service.
-
----
-
-#### 3. [8th Pay Commission news: 5 salary and pension components that may change at 2.1, 2.25 and 2.57 fitment factors](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-news-5-salary-and-pension-components-that-may-change-at-2-1-2-25-and-2-57-fitment-factors/slideshow/136749360.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Tue, 15 Dec 2026 12:24:48 +0530  
-
-**📝 Summary:** The 8th Pay Commission is expected to revise several components of central government employees' salaries and pensioners' payouts.
-
----
-
-#### 4. [How can an SIP calculator help you plan your mutual fund investments?](https://economictimes.indiatimes.com/wealth/invest/how-can-an-sip-calculator-help-you-plan-your-mutual-fund-investments/articleshow/136748728.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Tue, 15 Dec 2026 12:13:33 +0530  
-
-**📝 Summary:** Planning a major financial goal.
-
----
-
-#### 5. [8th Pay Commission: Will employees get 18 months of arrears and up to 40% salary hike? 6 things ICRA estimates](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-will-employees-get-18-months-of-arrears-and-up-to-40-salary-hike-6-things-icra-estimates/slideshow/136747801.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Tue, 15 Dec 2026 11:18:00 +0530  
-
-**📝 Summary:** Central government employees and pensioners could receive 18 months of arrears when the 8th Pay Commission recommendations are implemented, according to rating agency ICRA.
 
 ---
 
@@ -241,6 +242,15 @@
 **💳 Card:** AU Bank Credit Card  
 
 **📝 Summary:** AU Bank credit cardholders can save on their travel bookings through Klook, a platform offering travel activities, tourist attractions, transportation, and experiences across popular destinations w...
+
+---
+
+#### 5. [Micro-retirement: Why people are taking career breaks before 60 &amp; 5 things to check before you go for it](https://economictimes.indiatimes.com/wealth/plan/micro-retirement-meaning-cost-planning-career-breaks/slideshow/136777088.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Wed, 16 Dec 2026 09:24:03 +0530  
+
+**📝 Summary:** What is micro-retirement.
 
 ---
 
