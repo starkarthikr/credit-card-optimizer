@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-17 04:59:24 IST
+**Last Updated:** 2026-12-17 12:34:16 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -44,42 +44,41 @@
 
 ---
 
-#### 2. [Sovereign Gold Bond or Gold ETF? The old answer may cost you in 2026](https://economictimes.indiatimes.com/wealth/invest/sovereign-gold-bond-vs-gold-etf-2026/slideshow/136808633.cms)
+#### 2. [Simplicity Beats Complexity in Investing | Pratik Oswal | Motilal Oswal AMC](https://economictimes.indiatimes.com/wealth/invest/simplicity-beats-complexity-in-investing-pratik-oswal-motilal-oswal-amc/videoshow/136821380.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 17 Dec 2026 09:12:22 +0530  
+**📅 Published:** Thu, 17 Dec 2026 17:51:49 +0530  
 
-**📝 Summary:** SGB vs Gold ETF in 2026: compare availability, interest, new tax rules, liquidity, costs and risks before investing in paper gold.
+**📝 Summary:** Passive investing in India has grown from under 1% a decade ago to nearly 19–20% of mutual fund assets today.
 
 ---
 
-#### 3. [What is a Death File? How one asset list can spare your family confusion](https://economictimes.indiatimes.com/wealth/plan/death-file-asset-information-sheet-family/slideshow/136808329.cms)
+#### 3. [PPF, Sukanya Samriddhi Account holders alert: Govt to share PAN and ITR details with DEA](https://economictimes.indiatimes.com/wealth/tax/ppf-sukanya-samriddhi-account-holders-alert-govt-to-share-pan-and-itr-details-with-dea/slideshow/136814632.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 17 Dec 2026 09:03:08 +0530  
+**📅 Published:** Thu, 17 Dec 2026 13:58:03 +0530  
 
-**📝 Summary:** Credit card update: What is a Death File? How one asset list can spare your family confusion
-
-**✨ Benefits:** Insurance
+**📝 Summary:** If you are an investor in small savings schemes - Public Provident Fund (PPF) or Sukanya Samriddhi Account (SSA) – know that your PAN, income tax data might be shared with the government.
 
 ---
 
-#### 4. [30-year-old with Rs 18 lakh income? This formula tells you how much net worth you should have; learn how it works at other ages](https://economictimes.indiatimes.com/wealth/save/30-year-old-with-rs-18-lakh-income-this-formula-tells-you-how-much-net-worth-you-should-have-learn-how-it-works-at-other-ages/articleshow/136790430.cms)
+#### 4. [8th Pay Commission: Can Level 7 employees get up to Rs 28,000 in HRA? Check calculations at 4 fitment factors](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-can-level-7-employees-get-up-to-rs-28000-in-hra-check-calculations-at-4-fitment-factors/slideshow/136814398.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 17 Dec 2026 07:25:00 +0530  
+**📅 Published:** Thu, 17 Dec 2026 13:45:46 +0530  
+**🏦 Bank:** CITI  
 
-**📝 Summary:** What should be your net worth at any age.
+**📝 Summary:** House rent allowance (HRA) is a major component of central government employees' salaries.
 
 ---
 
-#### 5. [Contra mutual funds are making a comeback: 5 things investors must check before investing](https://economictimes.indiatimes.com/wealth/invest/contra-mutual-funds-are-making-a-comeback-5-things-investors-must-check-before-investing/slideshow/136781630.cms)
+#### 5. [Retired but still investing heavily in stocks? When high equity exposure works and when it can put your savings at risk](https://economictimes.indiatimes.com/wealth/invest/retired-but-still-investing-heavily-in-stocks-when-high-equity-exposure-works-and-when-it-can-put-your-savings-at-risk/slideshow/136810753.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Wed, 16 Dec 2026 12:56:59 +0530  
+**📅 Published:** Thu, 17 Dec 2026 11:18:44 +0530  
 **🏦 Bank:** AU  
 
-**📝 Summary:** Several mutual fund houses are launching contra schemes, betting that stocks ignored by the market today could become tomorrow's winners.
+**📝 Summary:** Three retirees in their 60s and 80s have kept a large part of their wealth in stocks, even after leaving their jobs.
 
 ---
 
