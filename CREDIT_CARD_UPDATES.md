@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-16 23:50:21 IST
+**Last Updated:** 2026-12-17 04:59:24 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -44,42 +44,42 @@
 
 ---
 
-#### 2. [Contra mutual funds are making a comeback: 5 things investors must check before investing](https://economictimes.indiatimes.com/wealth/invest/contra-mutual-funds-are-making-a-comeback-5-things-investors-must-check-before-investing/slideshow/136781630.cms)
+#### 2. [Sovereign Gold Bond or Gold ETF? The old answer may cost you in 2026](https://economictimes.indiatimes.com/wealth/invest/sovereign-gold-bond-vs-gold-etf-2026/slideshow/136808633.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 17 Dec 2026 09:12:22 +0530  
+
+**📝 Summary:** SGB vs Gold ETF in 2026: compare availability, interest, new tax rules, liquidity, costs and risks before investing in paper gold.
+
+---
+
+#### 3. [What is a Death File? How one asset list can spare your family confusion](https://economictimes.indiatimes.com/wealth/plan/death-file-asset-information-sheet-family/slideshow/136808329.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 17 Dec 2026 09:03:08 +0530  
+
+**📝 Summary:** Credit card update: What is a Death File? How one asset list can spare your family confusion
+
+**✨ Benefits:** Insurance
+
+---
+
+#### 4. [30-year-old with Rs 18 lakh income? This formula tells you how much net worth you should have; learn how it works at other ages](https://economictimes.indiatimes.com/wealth/save/30-year-old-with-rs-18-lakh-income-this-formula-tells-you-how-much-net-worth-you-should-have-learn-how-it-works-at-other-ages/articleshow/136790430.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 17 Dec 2026 07:25:00 +0530  
+
+**📝 Summary:** What should be your net worth at any age.
+
+---
+
+#### 5. [Contra mutual funds are making a comeback: 5 things investors must check before investing](https://economictimes.indiatimes.com/wealth/invest/contra-mutual-funds-are-making-a-comeback-5-things-investors-must-check-before-investing/slideshow/136781630.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Wed, 16 Dec 2026 12:56:59 +0530  
 **🏦 Bank:** AU  
 
 **📝 Summary:** Several mutual fund houses are launching contra schemes, betting that stocks ignored by the market today could become tomorrow's winners.
-
----
-
-#### 3. [SCSS vs senior citizen FD: How much quarterly interest will Rs 30 lakh earn in 5 years?](https://economictimes.indiatimes.com/wealth/invest/scss-vs-senior-citizen-fd-how-much-quarterly-interest-will-rs-30-lakh-earn-in-5-years/slideshow/136778906.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 16 Dec 2026 11:10:15 +0530  
-**🏦 Bank:** CITI  
-
-**📝 Summary:** Senior citizens looking to invest Rs 30 lakh for five years and receive quarterly interest income can consider the Senior Citizens' Savings Scheme (SCSS) and bank fixed deposits (FDs).
-
----
-
-#### 4. [Saving tax through family? 9 mistakes involving spouse, parents and children that can trigger income tax notices](https://economictimes.indiatimes.com/wealth/tax/saving-tax-through-family-9-mistakes-involving-spouse-parents-and-children-that-can-trigger-income-tax-notices/slideshow/136778642.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 16 Dec 2026 10:55:40 +0530  
-**🏦 Bank:** AU  
-
-**📝 Summary:** Transferring money to your spouse, gifting investments to parents or paying rent to family members can help optimise taxes.
-
----
-
-#### 5. [FIIs pour record $17.3 billion into Indian stocks: What changed?](https://economictimes.indiatimes.com/wealth/invest/fii-record-inflows-indian-stock-market-november-2026/slideshow/136776868.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 16 Dec 2026 09:09:37 +0530  
-
-**📝 Summary:** FIIs invested a record $17.
 
 ---
 
