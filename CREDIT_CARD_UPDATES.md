@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-17 12:34:16 IST
+**Last Updated:** 2026-12-17 21:52:30 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -44,7 +44,16 @@
 
 ---
 
-#### 2. [Simplicity Beats Complexity in Investing | Pratik Oswal | Motilal Oswal AMC](https://economictimes.indiatimes.com/wealth/invest/simplicity-beats-complexity-in-investing-pratik-oswal-motilal-oswal-amc/videoshow/136821380.cms)
+#### 2. [Exploring the vitality of the process through different market cycles nobody claps for](https://economictimes.indiatimes.com/wealth/invest/exploring-the-vitality-of-the-process-through-different-market-cycles-nobody-claps-for/articleshow/136821730.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 17 Dec 2026 18:27:27 +0530  
+
+**📝 Summary:** Amit Manral of Opulence Wealth argues that investment planning should focus on a disciplined process rather than promised returns.
+
+---
+
+#### 3. [Simplicity Beats Complexity in Investing | Pratik Oswal | Motilal Oswal AMC](https://economictimes.indiatimes.com/wealth/invest/simplicity-beats-complexity-in-investing-pratik-oswal-motilal-oswal-amc/videoshow/136821380.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 17 Dec 2026 17:51:49 +0530  
@@ -53,7 +62,7 @@
 
 ---
 
-#### 3. [PPF, Sukanya Samriddhi Account holders alert: Govt to share PAN and ITR details with DEA](https://economictimes.indiatimes.com/wealth/tax/ppf-sukanya-samriddhi-account-holders-alert-govt-to-share-pan-and-itr-details-with-dea/slideshow/136814632.cms)
+#### 4. [PPF, Sukanya Samriddhi Account holders alert: Govt to share PAN and ITR details with DEA](https://economictimes.indiatimes.com/wealth/tax/ppf-sukanya-samriddhi-account-holders-alert-govt-to-share-pan-and-itr-details-with-dea/slideshow/136814632.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 17 Dec 2026 13:58:03 +0530  
@@ -62,23 +71,13 @@
 
 ---
 
-#### 4. [8th Pay Commission: Can Level 7 employees get up to Rs 28,000 in HRA? Check calculations at 4 fitment factors](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-can-level-7-employees-get-up-to-rs-28000-in-hra-check-calculations-at-4-fitment-factors/slideshow/136814398.cms)
+#### 5. [8th Pay Commission: Can Level 7 employees get up to Rs 28,000 in HRA? Check calculations at 4 fitment factors](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-can-level-7-employees-get-up-to-rs-28000-in-hra-check-calculations-at-4-fitment-factors/slideshow/136814398.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 17 Dec 2026 13:45:46 +0530  
 **🏦 Bank:** CITI  
 
 **📝 Summary:** House rent allowance (HRA) is a major component of central government employees' salaries.
-
----
-
-#### 5. [Retired but still investing heavily in stocks? When high equity exposure works and when it can put your savings at risk](https://economictimes.indiatimes.com/wealth/invest/retired-but-still-investing-heavily-in-stocks-when-high-equity-exposure-works-and-when-it-can-put-your-savings-at-risk/slideshow/136810753.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Thu, 17 Dec 2026 11:18:44 +0530  
-**🏦 Bank:** AU  
-
-**📝 Summary:** Three retirees in their 60s and 80s have kept a large part of their wealth in stocks, even after leaving their jobs.
 
 ---
 
