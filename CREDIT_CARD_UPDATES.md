@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-18 04:24:46 IST
+**Last Updated:** 2026-12-18 12:09:28 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -44,40 +44,41 @@
 
 ---
 
-#### 2. [Exploring the vitality of the process through different market cycles nobody claps for](https://economictimes.indiatimes.com/wealth/invest/exploring-the-vitality-of-the-process-through-different-market-cycles-nobody-claps-for/articleshow/136821730.cms)
+#### 2. [Want up to 7.55% on bank FD? Compare December 2026 rates of SBI, PNB, Canara Bank, and other PSU banks](https://economictimes.indiatimes.com/wealth/invest/want-up-to-7-55-on-bank-fd-compare-december-2026-rates-of-sbi-pnb-canara-bank-and-other-psu-banks/slideshow/136846728.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 17 Dec 2026 18:27:27 +0530  
+**📅 Published:** Fri, 18 Dec 2026 14:46:43 +0530  
+**🏦 Bank:** HDFC  
 
-**📝 Summary:** Amit Manral of Opulence Wealth argues that investment planning should focus on a disciplined process rather than promised returns.
+**📝 Summary:** Following the 50-basis-point (bps) repo rate hike by the Reserve Bank of India (RBI) earlier this month, banks have started passing on the same to depositors.
 
 ---
 
-#### 3. [Simplicity Beats Complexity in Investing | Pratik Oswal | Motilal Oswal AMC](https://economictimes.indiatimes.com/wealth/invest/simplicity-beats-complexity-in-investing-pratik-oswal-motilal-oswal-amc/videoshow/136821380.cms)
+#### 3. [Registered your new home? Don't relax before completing these 6 checks](https://economictimes.indiatimes.com/wealth/real-estate/registered-your-new-home-dont-relax-before-completing-these-6-checks/slideshow/136842882.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 17 Dec 2026 17:51:49 +0530  
+**📅 Published:** Fri, 18 Dec 2026 12:34:38 +0530  
 
-**📝 Summary:** Passive investing in India has grown from under 1% a decade ago to nearly 19–20% of mutual fund assets today.
+**📝 Summary:** Getting your house registered feels like the finish line, but there are still important steps to complete.
 
 ---
 
-#### 4. [PPF, Sukanya Samriddhi Account holders alert: Govt to share PAN and ITR details with DEA](https://economictimes.indiatimes.com/wealth/tax/ppf-sukanya-samriddhi-account-holders-alert-govt-to-share-pan-and-itr-details-with-dea/slideshow/136814632.cms)
+#### 4. [How ULIPs can build long-term wealth in 2026-2027](https://economictimes.indiatimes.com/wealth/invest/how-ulips-can-build-long-term-wealth-in-2026-2027/articleshow/136840145.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 17 Dec 2026 13:58:03 +0530  
+**📅 Published:** Fri, 18 Dec 2026 10:50:01 +0530  
 
-**📝 Summary:** If you are an investor in small savings schemes - Public Provident Fund (PPF) or Sukanya Samriddhi Account (SSA) – know that your PAN, income tax data might be shared with the government.
+**📝 Summary:** ULIPs pair life insurance protection with market-linked investment, potentially supporting long-term wealth goals.
 
 ---
 
-#### 5. [8th Pay Commission: Can Level 7 employees get up to Rs 28,000 in HRA? Check calculations at 4 fitment factors](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-can-level-7-employees-get-up-to-rs-28000-in-hra-check-calculations-at-4-fitment-factors/slideshow/136814398.cms)
+#### 5. [From Bharat Forge, Sona Comstar to Polycab, Dixon: 10 sectors &amp; stocks set to win post India -US trade deal](https://economictimes.indiatimes.com/wealth/invest/from-bharat-forge-sona-comstar-to-polycab-dixon-10-sectors-stocks-set-to-win-post-india-us-trade-deal/slideshow/136840238.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 17 Dec 2026 13:45:46 +0530  
-**🏦 Bank:** CITI  
+**📅 Published:** Fri, 18 Dec 2026 10:40:41 +0530  
+**🏦 Bank:** AU  
 
-**📝 Summary:** House rent allowance (HRA) is a major component of central government employees' salaries.
+**📝 Summary:** A sector-by-sector guide to who gains from the interim deal, from auto parts and power equipment to cables, textiles and EMS.
 
 ---
 
@@ -242,15 +243,6 @@
 **💳 Card:** AU Bank Credit Card  
 
 **📝 Summary:** AU Bank credit cardholders can save on their travel bookings through Klook, a platform offering travel activities, tourist attractions, transportation, and experiences across popular destinations w...
-
----
-
-#### 5. [Micro-retirement: Why people are taking career breaks before 60 &amp; 5 things to check before you go for it](https://economictimes.indiatimes.com/wealth/plan/micro-retirement-meaning-cost-planning-career-breaks/slideshow/136777088.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 16 Dec 2026 09:24:03 +0530  
-
-**📝 Summary:** What is micro-retirement.
 
 ---
 
