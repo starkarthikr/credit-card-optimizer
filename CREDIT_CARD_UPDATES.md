@@ -1,30 +1,8 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-19 04:18:57 IST
+**Last Updated:** 2026-12-19 11:37:58 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
-
-
-### 💵 Annual Fee
-
-#### 1. [ITQ IndusInd Co-Branded Credit Card Launched for Travel Agencies](https://cardinsider.com/blog/itq-indusind-co-branded-credit-card-launched/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 14 Dec 2026 07:00:53 +0000  
-**🏦 Bank:** INDUSIND  
-**💳 Card:** The new credit card  
-**💵 Fee:** ₹1  
-
-**📝 Summary:** IndusInd Bank has launched the ITQ IndusInd Co-branded Credit Card, a business-focused credit card designed exclusively for travel agencies, consolidators and other businesses operating in the trav...
-
-**✨ Benefits:** Insurance
-
-**💡 Optimization Tips:**
-
-- The new credit card aims to simplify business payments by bringing multiple travel-related expenses under a single credit line
-- A key highlight of the card is its unified credit facility, which lets travel businesses manage multiple supplier payments without maintaining separate deposits or payment arrangements
-
----
 
 
 ### 📰 General Updates
@@ -79,52 +57,6 @@
 **🏦 Bank:** AU  
 
 **📝 Summary:** A sector-by-sector guide to who gains from the interim deal, from auto parts and power equipment to cables, textiles and EMS.
-
----
-
-
-### 🎁 New Offer
-
-#### 1. [Up to ₹10,000 Off on Air India Flight Bookings With American Express Credit Cards](https://cardinsider.com/blog/discount-air-india-american-express-credit-cards/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 14 Dec 2026 12:00:31 +0000  
-**🏦 Bank:** AMEX  
-**💳 Card:** American Express Credit Card  
-
-**📝 Summary:** For a limited time, American Express Credit Cardholders can enjoy up to ₹10,000 off on flight bookings with Air India.
-
----
-
-#### 2. [IndiGo Partners with Amazon Prime – Get Complimentary Fast Forward Service on Flight Bookings](https://cardinsider.com/blog/indigo-amazon-prime-complimentary-fast-forward-offer/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Fri, 11 Dec 2026 08:45:06 +0000  
-**💳 Card:** credit card  
-
-**📝 Summary:** IndiGo has partnered with Amazon to offer additional travel benefits to Amazon Prime members.
-
-**✨ Benefits:** Complimentary
-
-**🔄 Redemption:** While BluChips have dynamic redemption rates, partnerships and additional perks like these help strengthen the overall loyalty ecosystem
-
-**💡 Optimization Tips:**
-
-- The unlimited usage feature is another advantage, as eligible members can use the benefit across multiple bookings while their Amazon Full Prime membership remains active
-
----
-
-#### 3. [PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time](https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 10 Dec 2026 10:30:41 +0000  
-**🏦 Bank:** HDFC  
-**💳 Card:** and Ultimo Credit Card  
-**💵 Fee:** ₹499  
-
-**📝 Summary:** PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available w...
-
-**✨ Benefits:** Lounge Access, Complimentary
 
 ---
 
@@ -207,42 +139,6 @@
 **🏦 Bank:** AU  
 
 **📝 Summary:** Most hotel loyalty offers give you a small benefit, including most Marriott offers these days.
-
----
-
-#### 2. [Get Free eSIMs with Visa and Mastercard Credit Cards for Your Next International Trip](https://cardinsider.com/blog/free-esims-visa-mastercard-credit-cards-international-travel/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 14 Dec 2026 04:30:57 +0000  
-**🏦 Bank:** AU  
-**💳 Card:** and Mastercard Credit Card  
-
-**📝 Summary:** Those who frequently travel abroad know how quickly international roaming charges, global data packs, and other connectivity costs can add up.
-
-**✨ Benefits:** Complimentary
-
-**🔄 Redemption:** Follow these simple steps to check your eligibility and redeem your GigSky benefits through the app:
-
----
-
-#### 3. [IndiGo Adds Qatar Airways as New Loyalty Partner (Earn Avios on IndiGo Flights)](https://cardinsider.com/blog/indigo-qatar-airways-partnership-earn-avios-on-indigo-flights/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Fri, 11 Dec 2026 09:00:26 +0000  
-**🏦 Bank:** AMERICAN EXPRESS  
-
-**📝 Summary:** It seems both Air India and IndiGo are adding new loyalty partners left, right and center.
-
----
-
-#### 4. [10% Discount on Klook Bookings with AU Bank Credit Cards](https://cardinsider.com/blog/au-bank-credit-card-klook-discount/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 10 Dec 2026 09:20:03 +0000  
-**🏦 Bank:** AU  
-**💳 Card:** AU Bank Credit Card  
-
-**📝 Summary:** AU Bank credit cardholders can save on their travel bookings through Klook, a platform offering travel activities, tourist attractions, transportation, and experiences across popular destinations w...
 
 ---
 
