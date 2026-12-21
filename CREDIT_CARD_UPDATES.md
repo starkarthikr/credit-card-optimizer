@@ -1,8 +1,30 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-20 21:12:59 IST
+**Last Updated:** 2026-12-21 04:32:18 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
+
+
+### 💵 Annual Fee
+
+#### 1. [ITQ IndusInd Co-Branded Credit Card Launched for Travel Agencies](https://cardinsider.com/blog/itq-indusind-co-branded-credit-card-launched/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 14 Dec 2026 07:00:53 +0000  
+**🏦 Bank:** INDUSIND  
+**💳 Card:** The new credit card  
+**💵 Fee:** ₹1  
+
+**📝 Summary:** IndusInd Bank has launched the ITQ IndusInd Co-branded Credit Card, a business-focused credit card designed exclusively for travel agencies, consolidators and other businesses operating in the trav...
+
+**✨ Benefits:** Insurance
+
+**💡 Optimization Tips:**
+
+- The new credit card aims to simplify business payments by bringing multiple travel-related expenses under a single credit line
+- A key highlight of the card is its unified credit facility, which lets travel businesses manage multiple supplier payments without maintaining separate deposits or payment arrangements
+
+---
 
 
 ### 📰 General Updates
@@ -22,7 +44,35 @@
 
 ---
 
-#### 2. [Want up to 7.55% on bank FD? Compare December 2026 rates of SBI, PNB, Canara Bank, and other PSU banks](https://economictimes.indiatimes.com/wealth/invest/want-up-to-7-55-on-bank-fd-compare-december-2026-rates-of-sbi-pnb-canara-bank-and-other-psu-banks/slideshow/136846728.cms)
+#### 2. [Can't repay your gold loan? 6 things you must know about bank auctions and your rights](https://economictimes.indiatimes.com/wealth/borrow/cant-repay-your-gold-loan-6-things-you-must-know-about-bank-auctions-and-your-rights/slideshow/136910131.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Mon, 21 Dec 2026 09:43:24 +0530  
+**🏦 Bank:** AU  
+
+**📝 Summary:** A gold loan can provide quick cash during a financial emergency.
+
+---
+
+#### 3. [Planning for your child's future? How much to invest monthly for education and marriage goals](https://economictimes.indiatimes.com/wealth/plan/planning-for-your-childs-future-how-much-to-invest-monthly-for-education-and-marriage-goals/articleshow/136857989.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Mon, 21 Dec 2026 06:30:00 +0530  
+
+**📝 Summary:** The purpose of saving for your child’s education is to help them become financially independent.
+
+---
+
+#### 4. [Retirement bucket strategy: Why this popular withdrawal approach may give retirees a false sense of security](https://economictimes.indiatimes.com/wealth/plan/retirement-bucket-strategy-why-this-popular-withdrawal-approach-may-give-retirees-a-false-sense-of-security/articleshow/136857278.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Mon, 21 Dec 2026 06:30:00 +0530  
+
+**📝 Summary:** Bucket strategies can be damaging by giving retirees a false sense of security and tempting them to run higher equity allocations.
+
+---
+
+#### 5. [Want up to 7.55% on bank FD? Compare December 2026 rates of SBI, PNB, Canara Bank, and other PSU banks](https://economictimes.indiatimes.com/wealth/invest/want-up-to-7-55-on-bank-fd-compare-december-2026-rates-of-sbi-pnb-canara-bank-and-other-psu-banks/slideshow/136846728.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Fri, 18 Dec 2026 14:46:43 +0530  
@@ -32,31 +82,49 @@
 
 ---
 
-#### 3. [Registered your new home? Don't relax before completing these 6 checks](https://economictimes.indiatimes.com/wealth/real-estate/registered-your-new-home-dont-relax-before-completing-these-6-checks/slideshow/136842882.cms)
 
-**📡 Source:** Economic Times  
-**📅 Published:** Fri, 18 Dec 2026 12:34:38 +0530  
+### 🎁 New Offer
 
-**📝 Summary:** Getting your house registered feels like the finish line, but there are still important steps to complete.
+#### 1. [Up to ₹10,000 Off on Air India Flight Bookings With American Express Credit Cards](https://cardinsider.com/blog/discount-air-india-american-express-credit-cards/)
 
----
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 14 Dec 2026 12:00:31 +0000  
+**🏦 Bank:** AMEX  
+**💳 Card:** American Express Credit Card  
 
-#### 4. [How ULIPs can build long-term wealth in 2026-2027](https://economictimes.indiatimes.com/wealth/invest/how-ulips-can-build-long-term-wealth-in-2026-2027/articleshow/136840145.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Fri, 18 Dec 2026 10:50:01 +0530  
-
-**📝 Summary:** ULIPs pair life insurance protection with market-linked investment, potentially supporting long-term wealth goals.
+**📝 Summary:** For a limited time, American Express Credit Cardholders can enjoy up to ₹10,000 off on flight bookings with Air India.
 
 ---
 
-#### 5. [From Bharat Forge, Sona Comstar to Polycab, Dixon: 10 sectors &amp; stocks set to win post India -US trade deal](https://economictimes.indiatimes.com/wealth/invest/from-bharat-forge-sona-comstar-to-polycab-dixon-10-sectors-stocks-set-to-win-post-india-us-trade-deal/slideshow/136840238.cms)
+#### 2. [IndiGo Partners with Amazon Prime – Get Complimentary Fast Forward Service on Flight Bookings](https://cardinsider.com/blog/indigo-amazon-prime-complimentary-fast-forward-offer/)
 
-**📡 Source:** Economic Times  
-**📅 Published:** Fri, 18 Dec 2026 10:40:41 +0530  
-**🏦 Bank:** AU  
+**📡 Source:** Cardinsider  
+**📅 Published:** Fri, 11 Dec 2026 08:45:06 +0000  
+**💳 Card:** credit card  
 
-**📝 Summary:** A sector-by-sector guide to who gains from the interim deal, from auto parts and power equipment to cables, textiles and EMS.
+**📝 Summary:** IndiGo has partnered with Amazon to offer additional travel benefits to Amazon Prime members.
+
+**✨ Benefits:** Complimentary
+
+**🔄 Redemption:** While BluChips have dynamic redemption rates, partnerships and additional perks like these help strengthen the overall loyalty ecosystem
+
+**💡 Optimization Tips:**
+
+- The unlimited usage feature is another advantage, as eligible members can use the benefit across multiple bookings while their Amazon Full Prime membership remains active
+
+---
+
+#### 3. [PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time](https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 10 Dec 2026 10:30:41 +0000  
+**🏦 Bank:** HDFC  
+**💳 Card:** and Ultimo Credit Card  
+**💵 Fee:** ₹499  
+
+**📝 Summary:** PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available w...
+
+**✨ Benefits:** Lounge Access, Complimentary
 
 ---
 
@@ -139,6 +207,42 @@
 **🏦 Bank:** AU  
 
 **📝 Summary:** Most hotel loyalty offers give you a small benefit, including most Marriott offers these days.
+
+---
+
+#### 2. [Get Free eSIMs with Visa and Mastercard Credit Cards for Your Next International Trip](https://cardinsider.com/blog/free-esims-visa-mastercard-credit-cards-international-travel/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 14 Dec 2026 04:30:57 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** and Mastercard Credit Card  
+
+**📝 Summary:** Those who frequently travel abroad know how quickly international roaming charges, global data packs, and other connectivity costs can add up.
+
+**✨ Benefits:** Complimentary
+
+**🔄 Redemption:** Follow these simple steps to check your eligibility and redeem your GigSky benefits through the app:
+
+---
+
+#### 3. [IndiGo Adds Qatar Airways as New Loyalty Partner (Earn Avios on IndiGo Flights)](https://cardinsider.com/blog/indigo-qatar-airways-partnership-earn-avios-on-indigo-flights/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Fri, 11 Dec 2026 09:00:26 +0000  
+**🏦 Bank:** AMERICAN EXPRESS  
+
+**📝 Summary:** It seems both Air India and IndiGo are adding new loyalty partners left, right and center.
+
+---
+
+#### 4. [10% Discount on Klook Bookings with AU Bank Credit Cards](https://cardinsider.com/blog/au-bank-credit-card-klook-discount/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 10 Dec 2026 09:20:03 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** AU Bank Credit Card  
+
+**📝 Summary:** AU Bank credit cardholders can save on their travel bookings through Klook, a platform offering travel activities, tourist attractions, transportation, and experiences across popular destinations w...
 
 ---
 
