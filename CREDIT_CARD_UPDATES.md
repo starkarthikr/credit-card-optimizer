@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-21 04:32:18 IST
+**Last Updated:** 2026-12-21 14:31:04 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -44,41 +44,43 @@
 
 ---
 
-#### 2. [Can't repay your gold loan? 6 things you must know about bank auctions and your rights](https://economictimes.indiatimes.com/wealth/borrow/cant-repay-your-gold-loan-6-things-you-must-know-about-bank-auctions-and-your-rights/slideshow/136910131.cms)
+#### 2. [Win iPhone 18 Pro Max, Apple Watch 12, AirPods 5 & Apple Vouchers with ICICI Bank Credit Cards](https://cardinsider.com/blog/icici-bank-credit-card-top-spender-offer/)
 
-**📡 Source:** Economic Times  
-**📅 Published:** Mon, 21 Dec 2026 09:43:24 +0530  
-**🏦 Bank:** AU  
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 21 Dec 2026 11:20:00 +0000  
+**🏦 Bank:** ICICI  
+**💳 Card:** ICICI Bank Credit Card  
 
-**📝 Summary:** A gold loan can provide quick cash during a financial emergency.
-
----
-
-#### 3. [Planning for your child's future? How much to invest monthly for education and marriage goals](https://economictimes.indiatimes.com/wealth/plan/planning-for-your-childs-future-how-much-to-invest-monthly-for-education-and-marriage-goals/articleshow/136857989.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Mon, 21 Dec 2026 06:30:00 +0530  
-
-**📝 Summary:** The purpose of saving for your child’s education is to help them become financially independent.
+**📝 Summary:** As the festive season kicks in, so do the spend-based offers from banks and credit card issuers.
 
 ---
 
-#### 4. [Retirement bucket strategy: Why this popular withdrawal approach may give retirees a false sense of security](https://economictimes.indiatimes.com/wealth/plan/retirement-bucket-strategy-why-this-popular-withdrawal-approach-may-give-retirees-a-false-sense-of-security/articleshow/136857278.cms)
+#### 3. [InvITs vs bonds: What investors need to know before investing](https://economictimes.indiatimes.com/wealth/invest/invits-vs-bonds-what-investors-need-to-know-before-investing/videoshow/136923873.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 21 Dec 2026 06:30:00 +0530  
+**📅 Published:** Mon, 21 Dec 2026 18:49:19 +0530  
 
-**📝 Summary:** Bucket strategies can be damaging by giving retirees a false sense of security and tempting them to run higher equity allocations.
+**📝 Summary:** InvITs offer investors access to infrastructure assets and the potential for regular distributions and capital appreciation.
 
 ---
 
-#### 5. [Want up to 7.55% on bank FD? Compare December 2026 rates of SBI, PNB, Canara Bank, and other PSU banks](https://economictimes.indiatimes.com/wealth/invest/want-up-to-7-55-on-bank-fd-compare-december-2026-rates-of-sbi-pnb-canara-bank-and-other-psu-banks/slideshow/136846728.cms)
+#### 4. [Why Flexibility Matters in Changing Markets: ICICI Prudential Flexi Cap Fund](https://economictimes.indiatimes.com/wealth/invest/why-flexibility-matters-in-changing-markets-icici-prudential-flexi-cap-fund/articleshow/136915256.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Fri, 18 Dec 2026 14:46:43 +0530  
+**📅 Published:** Mon, 21 Dec 2026 17:19:27 +0530  
+**🏦 Bank:** ICICI  
+
+**📝 Summary:** ICICI Prudential Flexi Cap Fund invests across market capitalisations, adjusting exposure as market conditions change.
+
+---
+
+#### 5. [Fixed deposit rates compared: Check latest FD interest rates of SBI, ICICI, PNB, Canara Bank and 7 others](https://economictimes.indiatimes.com/wealth/invest/fixed-deposit-rates-compared-check-latest-fd-interest-rates-of-sbi-icici-pnb-canara-bank-and-7-others/slideshow/136921165.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Mon, 21 Dec 2026 17:15:30 +0530  
 **🏦 Bank:** HDFC  
 
-**📝 Summary:** Following the 50-basis-point (bps) repo rate hike by the Reserve Bank of India (RBI) earlier this month, banks have started passing on the same to depositors.
+**📝 Summary:** Several banks revised their interest rates on fixed deposit (FD) in December 2026, providing higher returns to their depositors on many tenures.
 
 ---
 
@@ -210,7 +212,18 @@
 
 ---
 
-#### 2. [Get Free eSIMs with Visa and Mastercard Credit Cards for Your Next International Trip](https://cardinsider.com/blog/free-esims-visa-mastercard-credit-cards-international-travel/)
+#### 2. [Get 50% Off UAE Tourist Visas and 30% Off Dubai Attractions with JCB Cards](https://cardinsider.com/blog/jcb-uae-visa-dubai-attraction-offers/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 21 Dec 2026 10:50:32 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** when discussing credit card  
+
+**📝 Summary:** While we may not come across the JCB network as frequently when discussing credit cards, it is certainly not one to be overlooked.
+
+---
+
+#### 3. [Get Free eSIMs with Visa and Mastercard Credit Cards for Your Next International Trip](https://cardinsider.com/blog/free-esims-visa-mastercard-credit-cards-international-travel/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Mon, 14 Dec 2026 04:30:57 +0000  
@@ -225,24 +238,13 @@
 
 ---
 
-#### 3. [IndiGo Adds Qatar Airways as New Loyalty Partner (Earn Avios on IndiGo Flights)](https://cardinsider.com/blog/indigo-qatar-airways-partnership-earn-avios-on-indigo-flights/)
+#### 4. [IndiGo Adds Qatar Airways as New Loyalty Partner (Earn Avios on IndiGo Flights)](https://cardinsider.com/blog/indigo-qatar-airways-partnership-earn-avios-on-indigo-flights/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Fri, 11 Dec 2026 09:00:26 +0000  
 **🏦 Bank:** AMERICAN EXPRESS  
 
 **📝 Summary:** It seems both Air India and IndiGo are adding new loyalty partners left, right and center.
-
----
-
-#### 4. [10% Discount on Klook Bookings with AU Bank Credit Cards](https://cardinsider.com/blog/au-bank-credit-card-klook-discount/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 10 Dec 2026 09:20:03 +0000  
-**🏦 Bank:** AU  
-**💳 Card:** AU Bank Credit Card  
-
-**📝 Summary:** AU Bank credit cardholders can save on their travel bookings through Klook, a platform offering travel activities, tourist attractions, transportation, and experiences across popular destinations w...
 
 ---
 
