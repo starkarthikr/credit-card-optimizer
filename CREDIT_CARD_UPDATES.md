@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-22 00:09:49 IST
+**Last Updated:** 2026-12-22 13:39:22 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -55,32 +55,31 @@
 
 ---
 
-#### 3. [InvITs vs bonds: What investors need to know before investing](https://economictimes.indiatimes.com/wealth/invest/invits-vs-bonds-what-investors-need-to-know-before-investing/videoshow/136923873.cms)
+#### 3. [SBI, PNB, Canara Bank and BoB revise lending rates: Check latest MCLR, RLLR and EBLR](https://economictimes.indiatimes.com/wealth/borrow/sbi-pnb-canara-bank-and-bob-revise-lending-rates-check-latest-mclr-rllr-and-eblr/slideshow/136951125.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 21 Dec 2026 18:49:19 +0530  
+**📅 Published:** Tue, 22 Dec 2026 17:43:02 +0530  
+**🏦 Bank:** SBI  
 
-**📝 Summary:** InvITs offer investors access to infrastructure assets and the potential for regular distributions and capital appreciation.
+**📝 Summary:** Several major banks, including the State Bank of India (SBI), Bank of Baroda, Canara Bank and Punjab National Bank (PNB), have revised their lending rates in December 2026.
 
 ---
 
-#### 4. [Why Flexibility Matters in Changing Markets: ICICI Prudential Flexi Cap Fund](https://economictimes.indiatimes.com/wealth/invest/why-flexibility-matters-in-changing-markets-icici-prudential-flexi-cap-fund/articleshow/136915256.cms)
+#### 4. [Can my son living abroad with PR extend his PPF account for another 5 years?](https://economictimes.indiatimes.com/wealth/invest/can-my-son-living-abroad-with-pr-extend-his-ppf-account-for-another-5-years/articleshow/136948329.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 21 Dec 2026 17:19:27 +0530  
-**🏦 Bank:** ICICI  
+**📅 Published:** Tue, 22 Dec 2026 16:12:29 +0530  
 
-**📝 Summary:** ICICI Prudential Flexi Cap Fund invests across market capitalisations, adjusting exposure as market conditions change.
+**📝 Summary:** ET Wealth Reader's Query: My son had opened a Public Provident Fund (PPF) account before he moved abroad, where he has since obtained permanent residency (PR).
 
 ---
 
-#### 5. [Fixed deposit rates compared: Check latest FD interest rates of SBI, ICICI, PNB, Canara Bank and 7 others](https://economictimes.indiatimes.com/wealth/invest/fixed-deposit-rates-compared-check-latest-fd-interest-rates-of-sbi-icici-pnb-canara-bank-and-7-others/slideshow/136921165.cms)
+#### 5. [The idea that had no salesman](https://economictimes.indiatimes.com/wealth/invest/the-idea-that-had-no-salesman/articleshow/136943834.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 21 Dec 2026 17:15:30 +0530  
-**🏦 Bank:** HDFC  
+**📅 Published:** Tue, 22 Dec 2026 13:48:03 +0530  
 
-**📝 Summary:** Several banks revised their interest rates on fixed deposit (FD) in December 2026, providing higher returns to their depositors on many tenures.
+**📝 Summary:** Most financial products are designed first and explained later.
 
 ---
 
@@ -113,20 +112,6 @@
 **💡 Optimization Tips:**
 
 - The unlimited usage feature is another advantage, as eligible members can use the benefit across multiple bookings while their Amazon Full Prime membership remains active
-
----
-
-#### 3. [PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time](https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 10 Dec 2026 10:30:41 +0000  
-**🏦 Bank:** HDFC  
-**💳 Card:** and Ultimo Credit Card  
-**💵 Fee:** ₹499  
-
-**📝 Summary:** PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available w...
-
-**✨ Benefits:** Lounge Access, Complimentary
 
 ---
 
