@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-22 13:39:22 IST
+**Last Updated:** 2026-12-22 22:49:13 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -55,7 +55,16 @@
 
 ---
 
-#### 3. [SBI, PNB, Canara Bank and BoB revise lending rates: Check latest MCLR, RLLR and EBLR](https://economictimes.indiatimes.com/wealth/borrow/sbi-pnb-canara-bank-and-bob-revise-lending-rates-check-latest-mclr-rllr-and-eblr/slideshow/136951125.cms)
+#### 3. [InvITs are not bonds with a better yield. What investors need to understand before buying.](https://economictimes.indiatimes.com/wealth/invest/invits-are-not-bonds-with-a-better-yield-what-investors-need-to-understand-before-buying-/articleshow/136954737.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Tue, 22 Dec 2026 19:59:18 +0530  
+
+**📝 Summary:** In an interview with EconomicTimes.
+
+---
+
+#### 4. [SBI, PNB, Canara Bank and BoB revise lending rates: Check latest MCLR, RLLR and EBLR](https://economictimes.indiatimes.com/wealth/borrow/sbi-pnb-canara-bank-and-bob-revise-lending-rates-check-latest-mclr-rllr-and-eblr/slideshow/136951125.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Tue, 22 Dec 2026 17:43:02 +0530  
@@ -65,21 +74,12 @@
 
 ---
 
-#### 4. [Can my son living abroad with PR extend his PPF account for another 5 years?](https://economictimes.indiatimes.com/wealth/invest/can-my-son-living-abroad-with-pr-extend-his-ppf-account-for-another-5-years/articleshow/136948329.cms)
+#### 5. [Can my son living abroad with PR extend his PPF account for another 5 years?](https://economictimes.indiatimes.com/wealth/invest/can-my-son-living-abroad-with-pr-extend-his-ppf-account-for-another-5-years/articleshow/136948329.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Tue, 22 Dec 2026 16:12:29 +0530  
 
 **📝 Summary:** ET Wealth Reader's Query: My son had opened a Public Provident Fund (PPF) account before he moved abroad, where he has since obtained permanent residency (PR).
-
----
-
-#### 5. [The idea that had no salesman](https://economictimes.indiatimes.com/wealth/invest/the-idea-that-had-no-salesman/articleshow/136943834.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Tue, 22 Dec 2026 13:48:03 +0530  
-
-**📝 Summary:** Most financial products are designed first and explained later.
 
 ---
 
