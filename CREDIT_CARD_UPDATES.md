@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-23 22:39:32 IST
+**Last Updated:** 2026-12-24 05:16:42 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -55,7 +55,17 @@
 
 ---
 
-#### 3. [Leave encashment 2026: Who is eligible to get money for unused leaves and how much?](https://economictimes.indiatimes.com/wealth/legal/will/leave-encashment-2026-new-labour-code-money-in-exchange-for-unused-leave-carry-forward-eligibility-calculation/slideshow/136972998.cms)
+#### 3. [Have you got two PAN cards? Penalty, rules and how to cancel the extra one](https://economictimes.indiatimes.com/wealth/plan/have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel-the-extra-one/slideshow/137002990.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 24 Dec 2026 10:07:06 +0530  
+**💳 Card:** PAN card  
+
+**📝 Summary:** Holding more than one PAN card can cost you ₹10,000 under Section 272B.
+
+---
+
+#### 4. [Leave encashment 2026: Who is eligible to get money for unused leaves and how much?](https://economictimes.indiatimes.com/wealth/legal/will/leave-encashment-2026-new-labour-code-money-in-exchange-for-unused-leave-carry-forward-eligibility-calculation/slideshow/136972998.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Wed, 23 Dec 2026 12:22:00 +0530  
@@ -64,22 +74,12 @@
 
 ---
 
-#### 4. [Indian wedding cost 2026: Average budget hits ₹40.9 lakh, nearly a year's income](https://economictimes.indiatimes.com/wealth/save/indian-wedding-cost-2026-average-budget-hits-40-9-lakh-nearly-a-years-income/slideshow/136972405.cms)
+#### 5. [Indian wedding cost 2026: Average budget hits ₹40.9 lakh, nearly a year's income](https://economictimes.indiatimes.com/wealth/save/indian-wedding-cost-2026-average-budget-hits-40-9-lakh-nearly-a-years-income/slideshow/136972405.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Wed, 23 Dec 2026 11:58:20 +0530  
 
 **📝 Summary:** The big fat Indian wedding is getting more expensive.
-
----
-
-#### 5. [EPF details update online: 7 personal and job details members can correct without visiting EPFO office](https://economictimes.indiatimes.com/wealth/save/epfo-portal-7-personal-and-employment-details-epf-members-can-correct-online-without-visiting-an-epfo-office/slideshow/136971947.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 23 Dec 2026 11:40:16 +0530  
-**🏦 Bank:** AU  
-
-**📝 Summary:** EPF members can correct errors in their personal and employment details through the EPFO member portal without visiting an EPFO office.
 
 ---
 
@@ -230,6 +230,16 @@
 **🏦 Bank:** AMERICAN EXPRESS  
 
 **📝 Summary:** It seems both Air India and IndiGo are adding new loyalty partners left, right and center.
+
+---
+
+#### 5. [Christmas and New Year 2027: 9 smart ways to celebrate without falling into a January debt trap](https://economictimes.indiatimes.com/wealth/save/christmas-and-new-year-2027-9-smart-ways-to-celebrate-without-falling-into-a-january-debt-trap/slideshow/137002644.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 24 Dec 2026 09:51:47 +0530  
+**💳 Card:** hangover when credit card  
+
+**📝 Summary:** December brings celebrations, shopping, parties, travel and gift-giving.
 
 ---
 
