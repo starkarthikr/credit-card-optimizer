@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-24 05:16:42 IST
+**Last Updated:** 2026-12-24 13:26:47 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -55,31 +55,30 @@
 
 ---
 
-#### 3. [Have you got two PAN cards? Penalty, rules and how to cancel the extra one](https://economictimes.indiatimes.com/wealth/plan/have-you-got-two-pan-cards-penalty-rules-and-how-to-cancel-the-extra-one/slideshow/137002990.cms)
+#### 3. [India's Infrastructure Growth: Unlocking Investment &amp; Building a Resilient Future](https://economictimes.indiatimes.com/wealth/invest/indias-infrastructure-growth-unlocking-investment-building-a-resilient-future/videoshow/137010821.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 24 Dec 2026 10:07:06 +0530  
-**💳 Card:** PAN card  
+**📅 Published:** Thu, 24 Dec 2026 15:19:11 +0530  
 
-**📝 Summary:** Holding more than one PAN card can cost you ₹10,000 under Section 272B.
+**📝 Summary:** India's infrastructure ambitions are creating significant opportunities for domestic and international investors.
 
 ---
 
-#### 4. [Leave encashment 2026: Who is eligible to get money for unused leaves and how much?](https://economictimes.indiatimes.com/wealth/legal/will/leave-encashment-2026-new-labour-code-money-in-exchange-for-unused-leave-carry-forward-eligibility-calculation/slideshow/136972998.cms)
+#### 4. [My old employer’s EPF a/c still shows balance despite transferring it to the new employer, what to do?](https://economictimes.indiatimes.com/wealth/save/my-old-employers-epf-a/c-still-shows-balance-despite-transferring-it-to-the-new-employer-what-to-do/articleshow/137006356.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Wed, 23 Dec 2026 12:22:00 +0530  
+**📅 Published:** Thu, 24 Dec 2026 14:30:25 +0530  
 
-**📝 Summary:** If you have some leaves remaining even as 2026 is about to end, here’s some good news for you.
+**📝 Summary:** A reader had asked us about why her old EPF account continued to show balance despite it being transferred to new employer.
 
 ---
 
-#### 5. [Indian wedding cost 2026: Average budget hits ₹40.9 lakh, nearly a year's income](https://economictimes.indiatimes.com/wealth/save/indian-wedding-cost-2026-average-budget-hits-40-9-lakh-nearly-a-years-income/slideshow/136972405.cms)
+#### 5. [Retirement bucket strategy: Is your safe-money plan putting your retirement savings at risk?](https://economictimes.indiatimes.com/wealth/invest/retirement-bucket-strategy-is-your-safe-money-plan-putting-your-retirement-savings-at-risk/slideshow/137004062.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Wed, 23 Dec 2026 11:58:20 +0530  
+**📅 Published:** Thu, 24 Dec 2026 10:59:52 +0530  
 
-**📝 Summary:** The big fat Indian wedding is getting more expensive.
+**📝 Summary:** The bucket strategy is a popular retirement withdrawal approach in which savings are divided into separate portions for short-term expenses, medium-term needs and long-term growth.
 
 ---
 
@@ -94,24 +93,6 @@
 **💳 Card:** American Express Credit Card  
 
 **📝 Summary:** For a limited time, American Express Credit Cardholders can enjoy up to ₹10,000 off on flight bookings with Air India.
-
----
-
-#### 2. [IndiGo Partners with Amazon Prime – Get Complimentary Fast Forward Service on Flight Bookings](https://cardinsider.com/blog/indigo-amazon-prime-complimentary-fast-forward-offer/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Fri, 11 Dec 2026 08:45:06 +0000  
-**💳 Card:** credit card  
-
-**📝 Summary:** IndiGo has partnered with Amazon to offer additional travel benefits to Amazon Prime members.
-
-**✨ Benefits:** Complimentary
-
-**🔄 Redemption:** While BluChips have dynamic redemption rates, partnerships and additional perks like these help strengthen the overall loyalty ecosystem
-
-**💡 Optimization Tips:**
-
-- The unlimited usage feature is another advantage, as eligible members can use the benefit across multiple bookings while their Amazon Full Prime membership remains active
 
 ---
 
@@ -197,7 +178,20 @@
 
 ---
 
-#### 2. [Get 50% Off UAE Tourist Visas and 30% Off Dubai Attractions with JCB Cards](https://cardinsider.com/blog/jcb-uae-visa-dubai-attraction-offers/)
+#### 2. [Visa Cardholders Get Free BookingBash Pro Membership With Up to 50% Off Attractions Worldwide](https://cardinsider.com/blog/visa-bookingbash-pro-membership-offer/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 24 Dec 2026 09:25:20 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** Visa Card  
+
+**📝 Summary:** Visa cardholders can unlock a complimentary BookingBash Pro membership, offering discounts of up to 50% on attractions and experiences across the globe.
+
+**✨ Benefits:** Complimentary
+
+---
+
+#### 3. [Get 50% Off UAE Tourist Visas and 30% Off Dubai Attractions with JCB Cards](https://cardinsider.com/blog/jcb-uae-visa-dubai-attraction-offers/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Mon, 21 Dec 2026 10:50:32 +0000  
@@ -208,7 +202,7 @@
 
 ---
 
-#### 3. [Get Free eSIMs with Visa and Mastercard Credit Cards for Your Next International Trip](https://cardinsider.com/blog/free-esims-visa-mastercard-credit-cards-international-travel/)
+#### 4. [Get Free eSIMs with Visa and Mastercard Credit Cards for Your Next International Trip](https://cardinsider.com/blog/free-esims-visa-mastercard-credit-cards-international-travel/)
 
 **📡 Source:** Cardinsider  
 **📅 Published:** Mon, 14 Dec 2026 04:30:57 +0000  
@@ -220,16 +214,6 @@
 **✨ Benefits:** Complimentary
 
 **🔄 Redemption:** Follow these simple steps to check your eligibility and redeem your GigSky benefits through the app:
-
----
-
-#### 4. [IndiGo Adds Qatar Airways as New Loyalty Partner (Earn Avios on IndiGo Flights)](https://cardinsider.com/blog/indigo-qatar-airways-partnership-earn-avios-on-indigo-flights/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Fri, 11 Dec 2026 09:00:26 +0000  
-**🏦 Bank:** AMERICAN EXPRESS  
-
-**📝 Summary:** It seems both Air India and IndiGo are adding new loyalty partners left, right and center.
 
 ---
 
