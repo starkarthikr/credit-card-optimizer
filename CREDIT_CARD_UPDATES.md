@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-25 13:15:54 IST
+**Last Updated:** 2026-12-25 22:33:49 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -60,7 +60,7 @@
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 24 Dec 2026 15:19:11 +0530  
 
-**📝 Summary:** Credit card update: India's Infrastructure Growth: Unlocking Investment &amp; Building a Resilient Future
+**📝 Summary:** India's infrastructure ambitions are creating significant opportunities for domestic and international investors.
 
 ---
 
