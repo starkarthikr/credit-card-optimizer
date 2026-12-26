@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-25 22:33:49 IST
+**Last Updated:** 2026-12-26 04:58:24 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -55,7 +55,17 @@
 
 ---
 
-#### 3. [India's Infrastructure Growth: Unlocking Investment &amp; Building a Resilient Future](https://economictimes.indiatimes.com/wealth/invest/indias-infrastructure-growth-unlocking-investment-building-a-resilient-future/videoshow/137010821.cms)
+#### 3. [If I lend Rs 30 lakh to my daughter-in-law, will there be any income tax implications for either of us?](https://economictimes.indiatimes.com/wealth/tax/if-i-lend-rs-30-lakh-to-my-daughter-in-law-will-there-be-any-income-tax-implications-for-either-of-us/articleshow/137015357.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Sat, 26 Dec 2026 08:10:00 +0530  
+**🏦 Bank:** AU  
+
+**📝 Summary:** ET Wealth Reader's Query: My daughter-in-law needs Rs 30 lakh to buy a plot.
+
+---
+
+#### 4. [India's Infrastructure Growth: Unlocking Investment &amp; Building a Resilient Future](https://economictimes.indiatimes.com/wealth/invest/indias-infrastructure-growth-unlocking-investment-building-a-resilient-future/videoshow/137010821.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 24 Dec 2026 15:19:11 +0530  
@@ -64,21 +74,12 @@
 
 ---
 
-#### 4. [My old employer’s EPF a/c still shows balance despite transferring it to the new employer, what to do?](https://economictimes.indiatimes.com/wealth/save/my-old-employers-epf-a/c-still-shows-balance-despite-transferring-it-to-the-new-employer-what-to-do/articleshow/137006356.cms)
+#### 5. [My old employer’s EPF a/c still shows balance despite transferring it to the new employer, what to do?](https://economictimes.indiatimes.com/wealth/save/my-old-employers-epf-a/c-still-shows-balance-despite-transferring-it-to-the-new-employer-what-to-do/articleshow/137006356.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 24 Dec 2026 14:30:25 +0530  
 
 **📝 Summary:** A reader had asked us about why her old EPF account continued to show balance despite it being transferred to new employer.
-
----
-
-#### 5. [Retirement bucket strategy: Is your safe-money plan putting your retirement savings at risk?](https://economictimes.indiatimes.com/wealth/invest/retirement-bucket-strategy-is-your-safe-money-plan-putting-your-retirement-savings-at-risk/slideshow/137004062.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Thu, 24 Dec 2026 10:59:52 +0530  
-
-**📝 Summary:** The bucket strategy is a popular retirement withdrawal approach in which savings are divided into separate portions for short-term expenses, medium-term needs and long-term growth.
 
 ---
 
