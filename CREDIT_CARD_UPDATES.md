@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-26 04:58:24 IST
+**Last Updated:** 2026-12-26 12:36:40 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -55,7 +55,18 @@
 
 ---
 
-#### 3. [If I lend Rs 30 lakh to my daughter-in-law, will there be any income tax implications for either of us?](https://economictimes.indiatimes.com/wealth/tax/if-i-lend-rs-30-lakh-to-my-daughter-in-law-will-there-be-any-income-tax-implications-for-either-of-us/articleshow/137015357.cms)
+#### 3. [Financial changes from January  2027: New banking rules, SMS alerts, compensation for digital fraud, credit card charges, tax changes and more](https://economictimes.indiatimes.com/wealth/invest/financial-changes-from-january-2027-new-banking-rules-sms-alerts-compensation-for-digital-fraud-credit-card-charges-tax-changes-and-more/articleshow/137054098.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Sat, 26 Dec 2026 16:32:24 +0530  
+**🏦 Bank:** AU  
+**💳 Card:** credit card  
+
+**📝 Summary:** From January 2027, customers will see banking changes involving alerts, compensation and fees.
+
+---
+
+#### 4. [If I lend Rs 30 lakh to my daughter-in-law, will there be any income tax implications for either of us?](https://economictimes.indiatimes.com/wealth/tax/if-i-lend-rs-30-lakh-to-my-daughter-in-law-will-there-be-any-income-tax-implications-for-either-of-us/articleshow/137015357.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Sat, 26 Dec 2026 08:10:00 +0530  
@@ -65,21 +76,12 @@
 
 ---
 
-#### 4. [India's Infrastructure Growth: Unlocking Investment &amp; Building a Resilient Future](https://economictimes.indiatimes.com/wealth/invest/indias-infrastructure-growth-unlocking-investment-building-a-resilient-future/videoshow/137010821.cms)
+#### 5. [India's Infrastructure Growth: Unlocking Investment &amp; Building a Resilient Future](https://economictimes.indiatimes.com/wealth/invest/indias-infrastructure-growth-unlocking-investment-building-a-resilient-future/videoshow/137010821.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 24 Dec 2026 15:19:11 +0530  
 
 **📝 Summary:** India's infrastructure ambitions are creating significant opportunities for domestic and international investors.
-
----
-
-#### 5. [My old employer’s EPF a/c still shows balance despite transferring it to the new employer, what to do?](https://economictimes.indiatimes.com/wealth/save/my-old-employers-epf-a/c-still-shows-balance-despite-transferring-it-to-the-new-employer-what-to-do/articleshow/137006356.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Thu, 24 Dec 2026 14:30:25 +0530  
-
-**📝 Summary:** A reader had asked us about why her old EPF account continued to show balance despite it being transferred to new employer.
 
 ---
 
