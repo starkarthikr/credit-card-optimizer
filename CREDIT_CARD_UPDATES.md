@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-28 05:13:30 IST
+**Last Updated:** 2026-12-28 15:48:47 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -35,40 +35,56 @@
 
 ---
 
-#### 2. [Grandson's property rights: Ancestral or self-acquired, can you claim a share?](https://economictimes.indiatimes.com/wealth/legal/will/grandson-rights-grandfather-property-india/slideshow/137096560.cms)
+#### 2. [Win iPhone 18 Pro Max, Apple Watch 12, AirPods 5 & Apple Vouchers with ICICI Bank Credit Cards](https://cardinsider.com/blog/icici-bank-credit-card-top-spender-offer/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 21 Dec 2026 11:20:00 +0000  
+**🏦 Bank:** ICICI  
+**💳 Card:** ICICI Bank Credit Card  
+
+**📝 Summary:** As the festive season kicks in, so do the spend-based offers from banks and credit card issuers.
+
+---
+
+#### 3. [CM Kamal Yojana: Who can get ₹20,000 assistance and a ₹10 lakh interest-free loan? How to apply](https://economictimes.indiatimes.com/wealth/save/cm-kamal-yojana-who-can-get-20000-assistance-and-a-10-lakh-interest-free-loan-how-to-apply/slideshow/137101232.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 28 Dec 2026 09:36:19 +0530  
+**📅 Published:** Mon, 28 Dec 2026 12:50:32 +0530  
 **🏦 Bank:** AU  
 
-**📝 Summary:** Can a grandson claim his grandfather's property.
+**📝 Summary:** Uttar Pradesh Chief Minister Yogi Adityanath has launched the CM Kamal Yojana, also known as the Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana.
 
 ---
 
-#### 3. [TCS, HUL, Asian Paints among India's biggest wealth destroyers of 2021-26](https://economictimes.indiatimes.com/wealth/invest/tcs-hul-asian-paints-among-indias-biggest-wealth-destroyers-of-2021-26/slideshow/137096405.cms)
+#### 4. [Budget 2027: 5 key income-tax issues the government must address, from clubbing rules to the Black Money Act](https://economictimes.indiatimes.com/wealth/tax/budget-2027-5-key-income-tax-issues-the-government-must-address-from-clubbing-rules-to-the-black-money-act/articleshow/137100592.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 28 Dec 2026 09:25:54 +0530  
+**📅 Published:** Mon, 28 Dec 2026 12:46:34 +0530  
 
-**📝 Summary:** Motilal Oswal's 31st Annual Wealth Creation Study (2021-26) found that companies destroyed Rs 9.
+**📝 Summary:** Budget 2027 should revisit the clubbing of income from assets gifted to daughters-in-law, extend healthcare deductions to senior citizens under the new tax regime, allow updated returns after scrut...
 
 ---
 
-#### 4. [5 career resolutions to ditch in 2027: Rethink your goals for better growth](https://economictimes.indiatimes.com/wealth/earn/5-career-resolutions-to-ditch-in-2027-rethink-your-goals-for-better-growth/articleshow/137042801.cms)
+#### 5. [5 retirement myths wealthy Indians still believe (and what the numbers say)](https://economictimes.indiatimes.com/wealth/save/5-retirement-myths-wealthy-indians-still-believe-and-what-the-numbers-say/slideshow/137099773.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 28 Dec 2026 06:30:00 +0530  
+**📅 Published:** Mon, 28 Dec 2026 12:00:13 +0530  
 
-**📝 Summary:** As 2026 unfolds, workers can measure whether their achievements have turned effort, time, pay growth, and career decisions into meaningful returns.
+**📝 Summary:** Spending doesn't halve at 60, rent isn't a pension, and FDs can lose to inflation.
 
 ---
 
-#### 5. [Holiday season: Why meaningful giving matters more than the ritual of gifting](https://economictimes.indiatimes.com/wealth/spend/holiday-season-why-meaningful-giving-matters-more-than-the-ritual-of-gifting/articleshow/137042336.cms)
 
-**📡 Source:** Economic Times  
-**📅 Published:** Mon, 28 Dec 2026 06:30:00 +0530  
+### 🎁 New Offer
 
-**📝 Summary:** The one simplification that has caught on is to allow the recipient to choose whatever they wish.
+#### 1. [Up to ₹10,000 Off on Air India Flight Bookings With American Express Credit Cards](https://cardinsider.com/blog/discount-air-india-american-express-credit-cards/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 14 Dec 2026 12:00:31 +0000  
+**🏦 Bank:** AMEX  
+**💳 Card:** American Express Credit Card  
+
+**📝 Summary:** For a limited time, American Express Credit Cardholders can enjoy up to ₹10,000 off on flight bookings with Air India.
 
 ---
 
@@ -154,23 +170,37 @@
 
 ---
 
-#### 2. [10 best Christmas holiday destinations around the world that look straight out of a fairytale](https://economictimes.indiatimes.com/wealth/plan/10-best-christmas-holiday-destinations-around-the-world-that-look-straight-out-of-a-fairytale/slideshow/137031778.cms)
+#### 2. [Visa Cardholders Get Free BookingBash Pro Membership With Up to 50% Off Attractions Worldwide](https://cardinsider.com/blog/visa-bookingbash-pro-membership-offer/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 24 Dec 2026 09:25:20 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** Visa Card  
+
+**📝 Summary:** Visa cardholders can unlock a complimentary BookingBash Pro membership, offering discounts of up to 50% on attractions and experiences across the globe.
+
+**✨ Benefits:** Complimentary
+
+---
+
+#### 3. [Get 50% Off UAE Tourist Visas and 30% Off Dubai Attractions with JCB Cards](https://cardinsider.com/blog/jcb-uae-visa-dubai-attraction-offers/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 21 Dec 2026 10:50:32 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** when discussing credit card  
+
+**📝 Summary:** While we may not come across the JCB network as frequently when discussing credit cards, it is certainly not one to be overlooked.
+
+---
+
+#### 4. [10 best Christmas holiday destinations around the world that look straight out of a fairytale](https://economictimes.indiatimes.com/wealth/plan/10-best-christmas-holiday-destinations-around-the-world-that-look-straight-out-of-a-fairytale/slideshow/137031778.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Fri, 25 Dec 2026 08:59:38 +0530  
 **🏦 Bank:** AU  
 
 **📝 Summary:** Imagine waking up to snow-covered villages, walking through streets glowing with Christmas lights or sipping hot chocolate beside a beautifully decorated Christmas tree.
-
----
-
-#### 3. [Christmas and New Year 2027: 9 smart ways to celebrate without falling into a January debt trap](https://economictimes.indiatimes.com/wealth/save/christmas-and-new-year-2027-9-smart-ways-to-celebrate-without-falling-into-a-january-debt-trap/slideshow/137002644.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Thu, 24 Dec 2026 09:51:47 +0530  
-**💳 Card:** hangover when credit card  
-
-**📝 Summary:** December brings celebrations, shopping, parties, travel and gift-giving.
 
 ---
 
