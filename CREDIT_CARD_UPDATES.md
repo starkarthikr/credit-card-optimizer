@@ -1,21 +1,8 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-29 01:33:26 IST
+**Last Updated:** 2026-12-29 14:41:36 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
-
-
-### ⚠️ Devaluation
-
-#### 1. [Credit card devaluations: More benefit cuts expected in 2027; should you reassess your card?](https://economictimes.indiatimes.com/wealth/spend/credit-card-devaluations-more-benefit-cuts-expected-in-2027-should-you-reassess-your-card/articleshow/137041781.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Mon, 28 Dec 2026 06:30:00 +0530  
-**💳 Card:** Credit card  
-
-**📝 Summary:** Credit card changes in 2026: Choose credit cards for their utility, not their perceived prestige.
-
----
 
 
 ### 📰 General Updates
@@ -46,31 +33,31 @@
 
 ---
 
-#### 3. [CM Kamal Yojana: Who can get ₹20,000 assistance and a ₹10 lakh interest-free loan? How to apply](https://economictimes.indiatimes.com/wealth/save/cm-kamal-yojana-who-can-get-20000-assistance-and-a-10-lakh-interest-free-loan-how-to-apply/slideshow/137101232.cms)
+#### 3. [EPF SWP: Over Rs 1 lakh monthly retirement income with Rs 25,000 basic salary?](https://economictimes.indiatimes.com/wealth/invest/epf-swp-over-rs-1-lakh-monthly-retirement-income-with-rs-25000-basic-salary/videoshow/137142610.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 28 Dec 2026 12:50:32 +0530  
-**🏦 Bank:** AU  
+**📅 Published:** Tue, 29 Dec 2026 19:15:01 +0530  
 
-**📝 Summary:** Uttar Pradesh Chief Minister Yogi Adityanath has launched the CM Kamal Yojana, also known as the Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana.
+**📝 Summary:** Can you really get a monthly income of over Rs 1 lakh with EPF SWP.
 
 ---
 
-#### 4. [Budget 2027: 5 key income-tax issues the government must address, from clubbing rules to the Black Money Act](https://economictimes.indiatimes.com/wealth/tax/budget-2027-5-key-income-tax-issues-the-government-must-address-from-clubbing-rules-to-the-black-money-act/articleshow/137100592.cms)
+#### 4. [I'm 21. Can I build Rs 50 lakh corpus in 10 years with SIPs, stocks, gold and silver ETFs?](https://economictimes.indiatimes.com/wealth/invest/im-21-can-i-build-rs-50-lakh-corpus-in-10-years-with-sips-stocks-gold-and-silver-etfs/articleshow/137133322.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 28 Dec 2026 12:46:34 +0530  
+**📅 Published:** Tue, 29 Dec 2026 14:02:19 +0530  
 
-**📝 Summary:** Budget 2027 should revisit the clubbing of income from assets gifted to daughters-in-law, extend healthcare deductions to senior citizens under the new tax regime, allow updated returns after scrut...
+**📝 Summary:** ET Wealth Reader's Query: I am 21, targeting Rs 50 lakh over the next 10 years.
 
 ---
 
-#### 5. [5 retirement myths wealthy Indians still believe (and what the numbers say)](https://economictimes.indiatimes.com/wealth/save/5-retirement-myths-wealthy-indians-still-believe-and-what-the-numbers-say/slideshow/137099773.cms)
+#### 5. [Aadhaar Update Deadline 2027: UIDAI announces 3 important dates for email, document and biometric updates](https://economictimes.indiatimes.com/wealth/save/aadhaar-update-deadline-2027-uidai-announces-3-important-dates-for-email-document-and-biometric-updates/slideshow/137133017.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Mon, 28 Dec 2026 12:00:13 +0530  
+**📅 Published:** Tue, 29 Dec 2026 13:42:11 +0530  
+**💳 Card:** Aadhaar card  
 
-**📝 Summary:** Spending doesn't halve at 60, rent isn't a pension, and FDs can lose to inflation.
+**📝 Summary:** The Ministry of Electronics and Information Technology (MeitY) has reminded Aadhaar cardholders of three important deadlines related to updating their details.
 
 ---
 
@@ -191,16 +178,6 @@
 **💳 Card:** when discussing credit card  
 
 **📝 Summary:** While we may not come across the JCB network as frequently when discussing credit cards, it is certainly not one to be overlooked.
-
----
-
-#### 4. [10 best Christmas holiday destinations around the world that look straight out of a fairytale](https://economictimes.indiatimes.com/wealth/plan/10-best-christmas-holiday-destinations-around-the-world-that-look-straight-out-of-a-fairytale/slideshow/137031778.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Fri, 25 Dec 2026 08:59:38 +0530  
-**🏦 Bank:** AU  
-
-**📝 Summary:** Imagine waking up to snow-covered villages, walking through streets glowing with Christmas lights or sipping hot chocolate beside a beautifully decorated Christmas tree.
 
 ---
 
