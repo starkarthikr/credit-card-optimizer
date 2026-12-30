@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-29 23:12:35 IST
+**Last Updated:** 2026-12-30 05:26:00 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -33,31 +33,31 @@
 
 ---
 
-#### 3. [EPF SWP: Over Rs 1 lakh monthly retirement income with Rs 25,000 basic salary?](https://economictimes.indiatimes.com/wealth/invest/epf-swp-over-rs-1-lakh-monthly-retirement-income-with-rs-25000-basic-salary/videoshow/137142610.cms)
+#### 3. [Why Indians now buy their first home at 40, not 36: How prices, inflation and later marriages changed the timeline](https://economictimes.indiatimes.com/wealth/save/indians-buying-homes-at-40-square-yards-report/slideshow/137158155.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Wed, 30 Dec 2026 09:47:13 +0530  
+**🏦 Bank:** CITI  
+
+**📝 Summary:** The median homebuyer age in India has risen from 36 to 40 in a decade.
+
+---
+
+#### 4. [Have a gold loan? 8 new RBI rules on valuation, loan limits and repayment you should know](https://economictimes.indiatimes.com/wealth/borrow/rbi-gold-loan-rules-2026-valuation-loan-limits-repayment/slideshow/137157840.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Wed, 30 Dec 2026 09:28:29 +0530  
+
+**📝 Summary:** Credit card update: Have a gold loan? 8 new RBI rules on valuation, loan limits and repayment you should know
+
+---
+
+#### 5. [EPF SWP: Over Rs 1 lakh monthly retirement income with Rs 25,000 basic salary?](https://economictimes.indiatimes.com/wealth/invest/epf-swp-over-rs-1-lakh-monthly-retirement-income-with-rs-25000-basic-salary/videoshow/137142610.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Tue, 29 Dec 2026 19:15:01 +0530  
 
 **📝 Summary:** Can you really get a monthly income of over Rs 1 lakh with EPF SWP.
-
----
-
-#### 4. [I'm 21. Can I build Rs 50 lakh corpus in 10 years with SIPs, stocks, gold and silver ETFs?](https://economictimes.indiatimes.com/wealth/invest/im-21-can-i-build-rs-50-lakh-corpus-in-10-years-with-sips-stocks-gold-and-silver-etfs/articleshow/137133322.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Tue, 29 Dec 2026 14:02:19 +0530  
-
-**📝 Summary:** ET Wealth Reader's Query: I am 21, targeting Rs 50 lakh over the next 10 years.
-
----
-
-#### 5. [Aadhaar Update Deadline 2027: UIDAI announces 3 important dates for email, document and biometric updates](https://economictimes.indiatimes.com/wealth/save/aadhaar-update-deadline-2027-uidai-announces-3-important-dates-for-email-document-and-biometric-updates/slideshow/137133017.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Tue, 29 Dec 2026 13:42:11 +0530  
-**💳 Card:** Aadhaar card  
-
-**📝 Summary:** The Ministry of Electronics and Information Technology (MeitY) has reminded Aadhaar cardholders of three important deadlines related to updating their details.
 
 ---
 
