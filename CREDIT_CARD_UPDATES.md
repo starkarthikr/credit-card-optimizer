@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-30 13:49:03 IST
+**Last Updated:** 2026-12-30 23:21:53 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -22,7 +22,18 @@
 
 ---
 
-#### 2. [Bank cyber fraud wipes out your balance? Who is liable and can you get your money back?](https://economictimes.indiatimes.com/wealth/save/bank-cyber-fraud-wipes-out-your-balance-who-is-liable-and-can-you-get-your-money-back/slideshow/137164144.cms)
+#### 2. [Win iPhone 18 Pro Max, Apple Watch 12, AirPods 5 & Apple Vouchers with ICICI Bank Credit Cards](https://cardinsider.com/blog/icici-bank-credit-card-top-spender-offer/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 21 Dec 2026 11:20:00 +0000  
+**🏦 Bank:** ICICI  
+**💳 Card:** ICICI Bank Credit Card  
+
+**📝 Summary:** As the festive season kicks in, so do the spend-based offers from banks and credit card issuers.
+
+---
+
+#### 3. [Bank cyber fraud wipes out your balance? Who is liable and can you get your money back?](https://economictimes.indiatimes.com/wealth/save/bank-cyber-fraud-wipes-out-your-balance-who-is-liable-and-can-you-get-your-money-back/slideshow/137164144.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Wed, 30 Dec 2026 14:08:18 +0530  
@@ -32,7 +43,7 @@
 
 ---
 
-#### 3. [Roast your 2026 finances: 8 warning signs your money management needs a reality check](https://economictimes.indiatimes.com/wealth/plan/roast-your-2026-finances-money-management-mistakes/slideshow/137162154.cms)
+#### 4. [Roast your 2026 finances: 8 warning signs your money management needs a reality check](https://economictimes.indiatimes.com/wealth/plan/roast-your-2026-finances-money-management-mistakes/slideshow/137162154.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Wed, 30 Dec 2026 12:46:37 +0530  
@@ -41,7 +52,7 @@
 
 ---
 
-#### 4. [New money rules from January 1: Banking rules, fraud compensation, credit card charges and more](https://economictimes.indiatimes.com/wealth/invest/new-money-rules-from-january-1-banking-rules-fraud-compensation-credit-card-charges-and-more/slideshow/137161831.cms)
+#### 5. [New money rules from January 1: Banking rules, fraud compensation, credit card charges and more](https://economictimes.indiatimes.com/wealth/invest/new-money-rules-from-january-1-banking-rules-fraud-compensation-credit-card-charges-and-more/slideshow/137161831.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Wed, 30 Dec 2026 12:33:33 +0530  
@@ -52,12 +63,23 @@
 
 ---
 
-#### 5. [Income tax changes in 2026: 5 major updates taxpayers should know](https://economictimes.indiatimes.com/wealth/tax/income-tax-changes-in-2026-5-major-updates-taxpayers-should-know/slideshow/137158941.cms)
 
-**📡 Source:** Economic Times  
-**📅 Published:** Wed, 30 Dec 2026 10:34:20 +0530  
+### 🎁 New Offer
 
-**📝 Summary:** Your income-tax slabs and rates remained unchanged in 2026, but several important rules around taxation and compliance changed.
+#### 1. [FREE Flipkart E-Gift Vouchers on Online Spends in Foreign Currency with SBI Credit Cards](https://cardinsider.com/blog/exclusive-e-gift-vouchers-on-online-spends-in-foreign-currency-with-sbi-credit-cards/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Wed, 30 Dec 2026 11:30:22 +0000  
+**🏦 Bank:** SBI  
+**💳 Card:** with SBI Credit Card  
+
+**📝 Summary:** SBI Card is one of India&#8217;s leading credit card issuers, offering a wide range of cards to cater to different customer segments.
+
+**✨ Benefits:** Complimentary
+
+**💡 Optimization Tips:**
+
+- If you frequently make international transactions using your SBI Credit Card, this offer presents a good opportunity to maximize the value of your foreign currency spends while earning additional rewards
 
 ---
 
@@ -140,6 +162,41 @@
 **🏦 Bank:** AU  
 
 **📝 Summary:** Most hotel loyalty offers give you a small benefit, including most Marriott offers these days.
+
+---
+
+#### 2. [YES BANK Credit Cards to Charge a 1% Fee on International Refunds From February 2027](https://cardinsider.com/blog/yes-bank-credit-card-international-refund-charges/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Wed, 30 Dec 2026 12:30:35 +0000  
+**🏦 Bank:** ICICI  
+**💳 Card:** YES BANK Credit Card  
+
+**📝 Summary:** YES BANK has announced changes to the charges applicable to international refund transactions made on its credit cards.
+
+---
+
+#### 3. [Visa Cardholders Get Free BookingBash Pro Membership With Up to 50% Off Attractions Worldwide](https://cardinsider.com/blog/visa-bookingbash-pro-membership-offer/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Thu, 24 Dec 2026 09:25:20 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** Visa Card  
+
+**📝 Summary:** Visa cardholders can unlock a complimentary BookingBash Pro membership, offering discounts of up to 50% on attractions and experiences across the globe.
+
+**✨ Benefits:** Complimentary
+
+---
+
+#### 4. [Get 50% Off UAE Tourist Visas and 30% Off Dubai Attractions with JCB Cards](https://cardinsider.com/blog/jcb-uae-visa-dubai-attraction-offers/)
+
+**📡 Source:** Cardinsider  
+**📅 Published:** Mon, 21 Dec 2026 10:50:32 +0000  
+**🏦 Bank:** AU  
+**💳 Card:** when discussing credit card  
+
+**📝 Summary:** While we may not come across the JCB network as frequently when discussing credit cards, it is certainly not one to be overlooked.
 
 ---
 
