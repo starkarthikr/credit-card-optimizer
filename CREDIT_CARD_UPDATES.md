@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-30 05:26:00 IST
+**Last Updated:** 2026-12-30 13:49:03 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -22,56 +22,42 @@
 
 ---
 
-#### 2. [Win iPhone 18 Pro Max, Apple Watch 12, AirPods 5 & Apple Vouchers with ICICI Bank Credit Cards](https://cardinsider.com/blog/icici-bank-credit-card-top-spender-offer/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 21 Dec 2026 11:20:00 +0000  
-**🏦 Bank:** ICICI  
-**💳 Card:** ICICI Bank Credit Card  
-
-**📝 Summary:** As the festive season kicks in, so do the spend-based offers from banks and credit card issuers.
-
----
-
-#### 3. [Why Indians now buy their first home at 40, not 36: How prices, inflation and later marriages changed the timeline](https://economictimes.indiatimes.com/wealth/save/indians-buying-homes-at-40-square-yards-report/slideshow/137158155.cms)
+#### 2. [Bank cyber fraud wipes out your balance? Who is liable and can you get your money back?](https://economictimes.indiatimes.com/wealth/save/bank-cyber-fraud-wipes-out-your-balance-who-is-liable-and-can-you-get-your-money-back/slideshow/137164144.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Wed, 30 Dec 2026 09:47:13 +0530  
-**🏦 Bank:** CITI  
+**📅 Published:** Wed, 30 Dec 2026 14:08:18 +0530  
+**🏦 Bank:** AXIS  
 
-**📝 Summary:** The median homebuyer age in India has risen from 36 to 40 in a decade.
+**📝 Summary:** Over the past few weeks, several banks have reported cyber incidents, including breaches, fraud, unauthorised transactions, and temporary shutdowns of digital services.
 
 ---
 
-#### 4. [Have a gold loan? 8 new RBI rules on valuation, loan limits and repayment you should know](https://economictimes.indiatimes.com/wealth/borrow/rbi-gold-loan-rules-2026-valuation-loan-limits-repayment/slideshow/137157840.cms)
+#### 3. [Roast your 2026 finances: 8 warning signs your money management needs a reality check](https://economictimes.indiatimes.com/wealth/plan/roast-your-2026-finances-money-management-mistakes/slideshow/137162154.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Wed, 30 Dec 2026 09:28:29 +0530  
+**📅 Published:** Wed, 30 Dec 2026 12:46:37 +0530  
 
-**📝 Summary:** Credit card update: Have a gold loan? 8 new RBI rules on valuation, loan limits and repayment you should know
+**📝 Summary:** Roast your 2026 finances with these 8 warning signs of poor money management.
 
 ---
 
-#### 5. [EPF SWP: Over Rs 1 lakh monthly retirement income with Rs 25,000 basic salary?](https://economictimes.indiatimes.com/wealth/invest/epf-swp-over-rs-1-lakh-monthly-retirement-income-with-rs-25000-basic-salary/videoshow/137142610.cms)
+#### 4. [New money rules from January 1: Banking rules, fraud compensation, credit card charges and more](https://economictimes.indiatimes.com/wealth/invest/new-money-rules-from-january-1-banking-rules-fraud-compensation-credit-card-charges-and-more/slideshow/137161831.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Tue, 29 Dec 2026 19:15:01 +0530  
+**📅 Published:** Wed, 30 Dec 2026 12:33:33 +0530  
+**🏦 Bank:** AU  
+**💳 Card:** credit card  
 
-**📝 Summary:** Can you really get a monthly income of over Rs 1 lakh with EPF SWP.
+**📝 Summary:** From January 1, 2027, banks will not be required to send SMS alerts for electronic banking transactions of ₹500 and below.
 
 ---
 
+#### 5. [Income tax changes in 2026: 5 major updates taxpayers should know](https://economictimes.indiatimes.com/wealth/tax/income-tax-changes-in-2026-5-major-updates-taxpayers-should-know/slideshow/137158941.cms)
 
-### 🎁 New Offer
+**📡 Source:** Economic Times  
+**📅 Published:** Wed, 30 Dec 2026 10:34:20 +0530  
 
-#### 1. [Up to ₹10,000 Off on Air India Flight Bookings With American Express Credit Cards](https://cardinsider.com/blog/discount-air-india-american-express-credit-cards/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 14 Dec 2026 12:00:31 +0000  
-**🏦 Bank:** AMEX  
-**💳 Card:** American Express Credit Card  
-
-**📝 Summary:** For a limited time, American Express Credit Cardholders can enjoy up to ₹10,000 off on flight bookings with Air India.
+**📝 Summary:** Your income-tax slabs and rates remained unchanged in 2026, but several important rules around taxation and compliance changed.
 
 ---
 
@@ -154,30 +140,6 @@
 **🏦 Bank:** AU  
 
 **📝 Summary:** Most hotel loyalty offers give you a small benefit, including most Marriott offers these days.
-
----
-
-#### 2. [Visa Cardholders Get Free BookingBash Pro Membership With Up to 50% Off Attractions Worldwide](https://cardinsider.com/blog/visa-bookingbash-pro-membership-offer/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 24 Dec 2026 09:25:20 +0000  
-**🏦 Bank:** AU  
-**💳 Card:** Visa Card  
-
-**📝 Summary:** Visa cardholders can unlock a complimentary BookingBash Pro membership, offering discounts of up to 50% on attractions and experiences across the globe.
-
-**✨ Benefits:** Complimentary
-
----
-
-#### 3. [Get 50% Off UAE Tourist Visas and 30% Off Dubai Attractions with JCB Cards](https://cardinsider.com/blog/jcb-uae-visa-dubai-attraction-offers/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 21 Dec 2026 10:50:32 +0000  
-**🏦 Bank:** AU  
-**💳 Card:** when discussing credit card  
-
-**📝 Summary:** While we may not come across the JCB network as frequently when discussing credit cards, it is certainly not one to be overlooked.
 
 ---
 
