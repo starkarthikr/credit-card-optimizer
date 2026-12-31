@@ -1,8 +1,20 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-30 23:21:53 IST
+**Last Updated:** 2026-12-31 05:27:49 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
+
+
+### 🏆 Best Card
+
+#### 1. [Gold loan vs personal loan in 2026: Which saved you more money on a ₹1 lakh loan?](https://economictimes.indiatimes.com/wealth/borrow/gold-loan-vs-personal-loan-cost-comparison-2026/slideshow/137187102.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 31 Dec 2026 08:57:33 +0530  
+
+**📝 Summary:** Gold loan vs personal loan in 2026: Find out how much you could save on a ₹1 lakh loan, compare interest rates, processing fees, repayment tenures and risks before borrowing.
+
+---
 
 
 ### 📰 General Updates
@@ -33,33 +45,30 @@
 
 ---
 
-#### 3. [Bank cyber fraud wipes out your balance? Who is liable and can you get your money back?](https://economictimes.indiatimes.com/wealth/save/bank-cyber-fraud-wipes-out-your-balance-who-is-liable-and-can-you-get-your-money-back/slideshow/137164144.cms)
+#### 3. [Mutual funds in 2026: Small-caps lead returns, large-caps stage a comeback and SIFs emerge](https://economictimes.indiatimes.com/wealth/invest/mutual-funds-in-2026-small-caps-lead-returns-large-caps-stage-a-comeback-and-sifs-emerge/slideshow/137188107.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Wed, 30 Dec 2026 14:08:18 +0530  
-**🏦 Bank:** AXIS  
+**📅 Published:** Thu, 31 Dec 2026 10:03:14 +0530  
 
-**📝 Summary:** Over the past few weeks, several banks have reported cyber incidents, including breaches, fraud, unauthorised transactions, and temporary shutdowns of digital services.
+**📝 Summary:** The year 2026 tested mutual fund investors as the market correction continued.
 
 ---
 
-#### 4. [Roast your 2026 finances: 8 warning signs your money management needs a reality check](https://economictimes.indiatimes.com/wealth/plan/roast-your-2026-finances-money-management-mistakes/slideshow/137162154.cms)
+#### 4. [7 money habits financially successful people build in their 20s and 30s](https://economictimes.indiatimes.com/wealth/plan/7-money-habits-to-build-wealth-in-your-20s-and-30s/slideshow/137187315.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Wed, 30 Dec 2026 12:46:37 +0530  
+**📅 Published:** Thu, 31 Dec 2026 09:09:41 +0530  
 
-**📝 Summary:** Roast your 2026 finances with these 8 warning signs of poor money management.
+**📝 Summary:** Discover 7 smart money habits to build wealth in your 20s and 30s, from saving and early investing to managing debt, insurance and financial planning.
 
 ---
 
-#### 5. [New money rules from January 1: Banking rules, fraud compensation, credit card charges and more](https://economictimes.indiatimes.com/wealth/invest/new-money-rules-from-january-1-banking-rules-fraud-compensation-credit-card-charges-and-more/slideshow/137161831.cms)
+#### 5. [Start 2027 right: 5 SIP and investing resolutions you should make now](https://economictimes.indiatimes.com/wealth/invest/mutual-fund-investment-resolutions-2027/slideshow/137186748.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Wed, 30 Dec 2026 12:33:33 +0530  
-**🏦 Bank:** AU  
-**💳 Card:** credit card  
+**📅 Published:** Thu, 31 Dec 2026 08:33:03 +0530  
 
-**📝 Summary:** From January 1, 2027, banks will not be required to send SMS alerts for electronic banking transactions of ₹500 and below.
+**📝 Summary:** Make smarter mutual fund investments in 2027 with five resolutions covering financial goals, emergency funds, portfolio diversification, fund selection and SIP discipline.
 
 ---
 
