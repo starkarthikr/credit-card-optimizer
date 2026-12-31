@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-31 05:27:49 IST
+**Last Updated:** 2026-12-31 14:00:42 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -45,7 +45,17 @@
 
 ---
 
-#### 3. [Mutual funds in 2026: Small-caps lead returns, large-caps stage a comeback and SIFs emerge](https://economictimes.indiatimes.com/wealth/invest/mutual-funds-in-2026-small-caps-lead-returns-large-caps-stage-a-comeback-and-sifs-emerge/slideshow/137188107.cms)
+#### 3. [EPFO 3.0 rollout: Can you withdraw PF money through UPI and ATMs from early 2027? What to expect](https://economictimes.indiatimes.com/wealth/save/epfo-3-0-rollout-can-you-withdraw-pf-money-through-upi-and-atms-from-early-2027-what-to-expect/slideshow/137191805.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 31 Dec 2026 12:33:47 +0530  
+**🏦 Bank:** AU  
+
+**📝 Summary:** After several major PF reforms in 2026, the Employees' Provident Fund Organisation (EPFO) is yet to launch its ambitious EPFO 3.
+
+---
+
+#### 4. [Mutual funds in 2026: Small-caps lead returns, large-caps stage a comeback and SIFs emerge](https://economictimes.indiatimes.com/wealth/invest/mutual-funds-in-2026-small-caps-lead-returns-large-caps-stage-a-comeback-and-sifs-emerge/slideshow/137188107.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 31 Dec 2026 10:03:14 +0530  
@@ -54,21 +64,12 @@
 
 ---
 
-#### 4. [7 money habits financially successful people build in their 20s and 30s](https://economictimes.indiatimes.com/wealth/plan/7-money-habits-to-build-wealth-in-your-20s-and-30s/slideshow/137187315.cms)
+#### 5. [7 money habits financially successful people build in their 20s and 30s](https://economictimes.indiatimes.com/wealth/plan/7-money-habits-to-build-wealth-in-your-20s-and-30s/slideshow/137187315.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Thu, 31 Dec 2026 09:09:41 +0530  
 
 **📝 Summary:** Discover 7 smart money habits to build wealth in your 20s and 30s, from saving and early investing to managing debt, insurance and financial planning.
-
----
-
-#### 5. [Start 2027 right: 5 SIP and investing resolutions you should make now](https://economictimes.indiatimes.com/wealth/invest/mutual-fund-investment-resolutions-2027/slideshow/137186748.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Thu, 31 Dec 2026 08:33:03 +0530  
-
-**📝 Summary:** Make smarter mutual fund investments in 2027 with five resolutions covering financial goals, emergency funds, portfolio diversification, fund selection and SIP discipline.
 
 ---
 
