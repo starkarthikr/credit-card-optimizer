@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2026-12-31 23:14:59 IST
+**Last Updated:** 2027-01-01 05:48:40 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -45,31 +45,31 @@
 
 ---
 
-#### 3. [EPFO 3.0 rollout: Can you withdraw PF money through UPI and ATMs from early 2027? What to expect](https://economictimes.indiatimes.com/wealth/save/epfo-3-0-rollout-can-you-withdraw-pf-money-through-upi-and-atms-from-early-2027-what-to-expect/slideshow/137191805.cms)
+#### 3. [Are you financially ready for 2027? Take this 10-point money test to check your financial health](https://economictimes.indiatimes.com/wealth/earn/are-you-financially-ready-for-2027-take-this-10-point-money-test-to-check-your-financial-health/slideshow/137187708.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 31 Dec 2026 12:33:47 +0530  
+**📅 Published:** Fri, 01 Jan 2027 09:30:00 +0530  
+
+**📝 Summary:** A new year is a good time to check whether your finances are on track.
+
+---
+
+#### 4. [Is AI coming for your job? These 5 occupations face the biggest automation risk; 3 skills could protect your career](https://economictimes.indiatimes.com/wealth/plan/is-ai-coming-for-your-job-these-5-occupations-face-the-biggest-automation-risk-3-skills-could-protect-your-career/slideshow/137199863.cms)
+
+**📡 Source:** Economic Times  
+**📅 Published:** Fri, 01 Jan 2027 07:01:00 +0530  
 **🏦 Bank:** AU  
 
-**📝 Summary:** After several major PF reforms in 2026, the Employees' Provident Fund Organisation (EPFO) is yet to launch its ambitious EPFO 3.
+**📝 Summary:** There has been a lot of chatter around artificial intelligence taking our jobs.
 
 ---
 
-#### 4. [Mutual funds in 2026: Small-caps lead returns, large-caps stage a comeback and SIFs emerge](https://economictimes.indiatimes.com/wealth/invest/mutual-funds-in-2026-small-caps-lead-returns-large-caps-stage-a-comeback-and-sifs-emerge/slideshow/137188107.cms)
+#### 5. [New Year bank holiday, January 1, 2027: Are banks open or closed today on New Year’s Day?](https://economictimes.indiatimes.com/wealth/save/new-year-bank-holiday-january-1-2027-are-banks-open-or-closed-today-on-new-years-day/articleshow/137199488.cms)
 
 **📡 Source:** Economic Times  
-**📅 Published:** Thu, 31 Dec 2026 10:03:14 +0530  
+**📅 Published:** Fri, 01 Jan 2027 07:00:00 +0530  
 
-**📝 Summary:** The year 2026 tested mutual fund investors as the market correction continued.
-
----
-
-#### 5. [7 money habits financially successful people build in their 20s and 30s](https://economictimes.indiatimes.com/wealth/plan/7-money-habits-to-build-wealth-in-your-20s-and-30s/slideshow/137187315.cms)
-
-**📡 Source:** Economic Times  
-**📅 Published:** Thu, 31 Dec 2026 09:09:41 +0530  
-
-**📝 Summary:** Discover 7 smart money habits to build wealth in your 20s and 30s, from saving and early investing to managing debt, insurance and financial planning.
+**📝 Summary:** Banks will close in eight states and territories on January 1, 2027, for New Year’s Day.
 
 ---
 
