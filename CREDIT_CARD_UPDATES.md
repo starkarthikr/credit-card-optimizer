@@ -1,6 +1,6 @@
 # 💳 Credit Card Optimizer - India
 
-**Last Updated:** 2027-01-01 23:21:06 IST
+**Last Updated:** 2027-01-02 05:16:05 IST
 
 ## 🎯 Latest Offers & Updates (Last 7 Days)
 
@@ -34,18 +34,7 @@
 
 ---
 
-#### 2. [Win iPhone 18 Pro Max, Apple Watch 12, AirPods 5 & Apple Vouchers with ICICI Bank Credit Cards](https://cardinsider.com/blog/icici-bank-credit-card-top-spender-offer/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 21 Dec 2026 11:20:00 +0000  
-**🏦 Bank:** ICICI  
-**💳 Card:** ICICI Bank Credit Card  
-
-**📝 Summary:** As the festive season kicks in, so do the spend-based offers from banks and credit card issuers.
-
----
-
-#### 3. [Are you financially ready for 2027? Take this 10-point money test to check your financial health](https://economictimes.indiatimes.com/wealth/earn/are-you-financially-ready-for-2027-take-this-10-point-money-test-to-check-your-financial-health/slideshow/137187708.cms)
+#### 2. [Are you financially ready for 2027? Take this 10-point money test to check your financial health](https://economictimes.indiatimes.com/wealth/earn/are-you-financially-ready-for-2027-take-this-10-point-money-test-to-check-your-financial-health/slideshow/137187708.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Fri, 01 Jan 2027 09:30:00 +0530  
@@ -54,7 +43,7 @@
 
 ---
 
-#### 4. [Is AI coming for your job? These 5 occupations face the biggest automation risk; 3 skills could protect your career](https://economictimes.indiatimes.com/wealth/plan/is-ai-coming-for-your-job-these-5-occupations-face-the-biggest-automation-risk-3-skills-could-protect-your-career/slideshow/137199863.cms)
+#### 3. [Is AI coming for your job? These 5 occupations face the biggest automation risk; 3 skills could protect your career](https://economictimes.indiatimes.com/wealth/plan/is-ai-coming-for-your-job-these-5-occupations-face-the-biggest-automation-risk-3-skills-could-protect-your-career/slideshow/137199863.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Fri, 01 Jan 2027 07:01:00 +0530  
@@ -64,7 +53,7 @@
 
 ---
 
-#### 5. [New Year bank holiday, January 1, 2027: Are banks open or closed today on New Year’s Day?](https://economictimes.indiatimes.com/wealth/save/new-year-bank-holiday-january-1-2027-are-banks-open-or-closed-today-on-new-years-day/articleshow/137199488.cms)
+#### 4. [New Year bank holiday, January 1, 2027: Are banks open or closed today on New Year’s Day?](https://economictimes.indiatimes.com/wealth/save/new-year-bank-holiday-january-1-2027-are-banks-open-or-closed-today-on-new-years-day/articleshow/137199488.cms)
 
 **📡 Source:** Economic Times  
 **📅 Published:** Fri, 01 Jan 2027 07:00:00 +0530  
@@ -73,23 +62,13 @@
 
 ---
 
+#### 5. [EPFO 3.0 rollout: Can you withdraw PF money through UPI and ATMs from early 2027? What to expect](https://economictimes.indiatimes.com/wealth/save/epfo-3-0-rollout-can-you-withdraw-pf-money-through-upi-and-atms-from-early-2027-what-to-expect/slideshow/137191805.cms)
 
-### 🎁 New Offer
+**📡 Source:** Economic Times  
+**📅 Published:** Thu, 31 Dec 2026 12:33:47 +0530  
+**🏦 Bank:** AU  
 
-#### 1. [FREE Flipkart E-Gift Vouchers on Online Spends in Foreign Currency with SBI Credit Cards](https://cardinsider.com/blog/exclusive-e-gift-vouchers-on-online-spends-in-foreign-currency-with-sbi-credit-cards/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Wed, 30 Dec 2026 11:30:22 +0000  
-**🏦 Bank:** SBI  
-**💳 Card:** with SBI Credit Card  
-
-**📝 Summary:** SBI Card is one of India&#8217;s leading credit card issuers, offering a wide range of cards to cater to different customer segments.
-
-**✨ Benefits:** Complimentary
-
-**💡 Optimization Tips:**
-
-- If you frequently make international transactions using your SBI Credit Card, this offer presents a good opportunity to maximize the value of your foreign currency spends while earning additional rewards
+**📝 Summary:** After several major PF reforms in 2026, the Employees' Provident Fund Organisation (EPFO) is yet to launch its ambitious EPFO 3.
 
 ---
 
@@ -172,41 +151,6 @@
 **🏦 Bank:** AU  
 
 **📝 Summary:** Most hotel loyalty offers give you a small benefit, including most Marriott offers these days.
-
----
-
-#### 2. [YES BANK Credit Cards to Charge a 1% Fee on International Refunds From February 2027](https://cardinsider.com/blog/yes-bank-credit-card-international-refund-charges/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Wed, 30 Dec 2026 12:30:35 +0000  
-**🏦 Bank:** ICICI  
-**💳 Card:** YES BANK Credit Card  
-
-**📝 Summary:** YES BANK has announced changes to the charges applicable to international refund transactions made on its credit cards.
-
----
-
-#### 3. [Visa Cardholders Get Free BookingBash Pro Membership With Up to 50% Off Attractions Worldwide](https://cardinsider.com/blog/visa-bookingbash-pro-membership-offer/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Thu, 24 Dec 2026 09:25:20 +0000  
-**🏦 Bank:** AU  
-**💳 Card:** Visa Card  
-
-**📝 Summary:** Visa cardholders can unlock a complimentary BookingBash Pro membership, offering discounts of up to 50% on attractions and experiences across the globe.
-
-**✨ Benefits:** Complimentary
-
----
-
-#### 4. [Get 50% Off UAE Tourist Visas and 30% Off Dubai Attractions with JCB Cards](https://cardinsider.com/blog/jcb-uae-visa-dubai-attraction-offers/)
-
-**📡 Source:** Cardinsider  
-**📅 Published:** Mon, 21 Dec 2026 10:50:32 +0000  
-**🏦 Bank:** AU  
-**💳 Card:** when discussing credit card  
-
-**📝 Summary:** While we may not come across the JCB network as frequently when discussing credit cards, it is certainly not one to be overlooked.
 
 ---
 
